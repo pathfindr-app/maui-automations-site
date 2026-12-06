@@ -3,7 +3,7 @@ export function HermesStackSection() {
     <section id="hermes-stack" className="section-block">
       <div className="section-head">
         <div>
-          <p className="eyebrow">04 · The Hermes Stack</p>
+          <p className="eyebrow">05 · Under the Hood · The Hermes Stack</p>
           <h2>
             AI changes every month. <em>Your business shouldn’t break when it does.</em>
           </h2>

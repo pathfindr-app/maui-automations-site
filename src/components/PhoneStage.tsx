@@ -34,9 +34,9 @@ type PhoneStageProps = {
 }
 
 const CHAPTERS = [
-  { id: 0, code: '01', label: 'Send a Photo', start: 0.35, end: 2.2 },
-  { id: 1, code: '02', label: 'Tap to Publish', start: 2.3, end: 5.0 },
-  { id: 2, code: '03', label: 'Reviews & Ads', start: 5.2, end: 10.0 },
+  { id: 0, code: '01', label: 'Square & Stock', start: 0.4, end: 3.3 },
+  { id: 1, code: '02', label: 'Staff Coverage', start: 3.45, end: 6.5 },
+  { id: 2, code: '03', label: '5 → 7 Day Hours', start: 6.65, end: 10.0 },
 ]
 
 export function PhoneStage({
@@ -67,8 +67,8 @@ export function PhoneStage({
     if (!vid) return
     const onTimeUpdate = () => {
       const t = vid.currentTime
-      if (t < 2.2 || t > 9.45) setActiveChapter(0)
-      else if (t < 5.0) setActiveChapter(1)
+      if (t < 3.3 || t > 9.45) setActiveChapter(0)
+      else if (t < 6.5) setActiveChapter(1)
       else setActiveChapter(2)
     }
     vid.addEventListener('timeupdate', onTimeUpdate)

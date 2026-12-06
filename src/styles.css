@@ -2588,3 +2588,489 @@ ol {
     scroll-behavior: auto !important;
   }
 }
+
+/* ===========================
+   SECTION 01: CHAOS -> ORDER ANIMATION
+   =========================== */
+.chaos-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.chaos-hint {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+
+.chaos-stage {
+  position: relative;
+  border-radius: 22px;
+  border: 1px solid var(--line-strong);
+  background: radial-gradient(70% 60% at 50% 85%, rgba(201, 166, 107, 0.06), transparent 72%), var(--surface);
+  padding: 24px;
+  overflow: hidden;
+  min-height: 490px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chaos-bus-lines {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  top: 66%;
+  bottom: 92px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease 0.25s;
+}
+
+.chaos-stage.is-organized .chaos-bus-lines {
+  opacity: 1;
+}
+
+.chaos-bus-lines i {
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(52, 211, 153, 0.1), rgba(52, 211, 153, 0.55));
+}
+
+.chaos-field {
+  position: relative;
+  height: 335px;
+  width: 100%;
+}
+
+.chaos-node {
+  position: absolute;
+  width: 28.5%;
+  padding: 13px 15px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  background: #17171c;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
+  transition:
+    left 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    top 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s ease,
+    background 0.45s ease;
+}
+
+.chaos-stage.is-organized .chaos-node {
+  border-color: rgba(52, 211, 153, 0.28);
+  background: #14171a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.chaos-node-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chaos-node-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f59e0b;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+.chaos-stage.is-organized .chaos-node-dot {
+  background: var(--ok);
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.18);
+}
+
+.chaos-node strong {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.chaos-node small {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: rgba(245, 158, 11, 0.82);
+  transition: color 0.4s ease;
+}
+
+.chaos-stage.is-organized .chaos-node small {
+  color: rgba(167, 243, 208, 0.85);
+}
+
+.central-chat-dock {
+  position: relative;
+  z-index: 4;
+  margin-top: 12px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: rgba(9, 9, 11, 0.72);
+  opacity: 0.45;
+  transform: translateY(6px);
+  transition: opacity 0.55s ease, transform 0.55s ease, border-color 0.55s ease;
+}
+
+.central-chat-dock.active {
+  opacity: 1;
+  transform: none;
+  border-color: rgba(201, 166, 107, 0.48);
+  background: #0d0f13;
+}
+
+.central-chat-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.dock-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ok);
+}
+
+.central-chat-meta b {
+  margin-left: auto;
+  color: var(--accent);
+}
+
+.central-chat-bar {
+  margin-top: 10px;
+  padding: 10px 12px 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, 0.035);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.central-chat-prompt {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.central-chat-send {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #09090b;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* ===========================
+   SECTION 03: GENERIC AI AD VS CUSTOM BRAND SYSTEM
+   =========================== */
+.brand-compare-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.muted-tag {
+  color: var(--ink-soft);
+}
+
+.bad-badge,
+.good-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  flex-shrink: 0;
+}
+
+.bad-badge {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--ink-soft);
+}
+
+.good-badge {
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  background: rgba(52, 211, 153, 0.12);
+  color: var(--ok);
+}
+
+/* Intentionally generic 1-prompt AI ad mockup to contrast against real custom brand layout */
+.slop-ad-card {
+  padding: 28px 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2e1a47 0%, #16304b 55%, #12362f 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  min-height: 292px;
+  justify-content: center;
+}
+
+.slop-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #fde68a;
+}
+
+.slop-headline {
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  line-height: 1.2;
+  color: #ffffff;
+  max-width: 22ch;
+}
+
+.slop-sub {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.74);
+  max-width: 36ch;
+  line-height: 1.5;
+}
+
+.slop-cta {
+  margin-top: 4px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #a855f7, #06b6d4);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Crisp custom brand layout frame using real photography */
+.custom-brand-panel {
+  border-color: rgba(201, 166, 107, 0.3);
+}
+
+.branded-post-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  background: #141210;
+}
+
+.branded-post-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.branded-post-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bp-corner-mark {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 10px;
+  background: rgba(14, 13, 11, 0.82);
+  border: 1px solid rgba(245, 243, 238, 0.2);
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  color: #f5f3ee;
+}
+
+.branded-post-bar {
+  padding: 16px 18px;
+  background: #f5f1e8;
+  color: #141210;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.bp-kicker {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  color: #7c6240;
+}
+
+.branded-post-bar h4 {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1.05;
+  color: #141210;
+}
+
+.branded-post-bar p {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  color: rgba(20, 18, 16, 0.72);
+}
+
+.bp-index {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: rgba(20, 18, 16, 0.45);
+}
+
+.post-variant-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.variant-chip {
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.variant-chip.active {
+  border-color: var(--accent);
+  background: rgba(201, 166, 107, 0.15);
+  color: var(--ink);
+}
+
+.compare-bullets {
+  padding-left: 18px;
+  display: grid;
+  gap: 9px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.compare-bullets.good li::marker {
+  color: var(--ok);
+}
+
+/* ===========================
+   SECTION 06: DIRECT SUPPORT / SMALL ROSTER
+   =========================== */
+.partnership-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 44px;
+  align-items: start;
+}
+
+.partnership-lead h2 {
+  margin-top: 12px;
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  max-width: 16ch;
+}
+
+.partnership-lead h2 em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  color: #f3e4c6;
+}
+
+.partnership-copy {
+  margin-top: 18px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--ink-muted);
+  max-width: 52ch;
+}
+
+.partnership-cards {
+  display: grid;
+  gap: 14px;
+}
+
+.p-card {
+  padding: 22px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.p-card span {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.p-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+
+.p-card p {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .brand-compare-grid,
+  .partnership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chaos-field {
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .chaos-node {
+    position: static;
+    width: auto;
+    transform: none !important;
+  }
+
+  .chaos-bus-lines {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .chaos-field {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

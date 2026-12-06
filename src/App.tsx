@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { buildBlueprint, type Blueprint, type BlueprintInput } from './blueprint.mjs'
+import { ChaosToOrderSection } from './components/ChaosToOrderSection'
 import { CustomModelsSection } from './components/CustomModelsSection'
 import { HermesStackSection } from './components/HermesStackSection'
 import { MissionControlSection } from './components/MissionControlSection'
 import { OperationsGridSection } from './components/OperationsGridSection'
+import { PartnershipSection } from './components/PartnershipSection'
 import { PhoneStage, type PhoneMode, type Question } from './components/PhoneStage'
 
 type SpeechRecognitionLike = {
@@ -298,7 +300,7 @@ function App() {
 
   return (
     <div className="site-root">
-      {/* Minimal Architectural Header */}
+      {/* Ultra-Minimal Header */}
       <header className="site-header">
         <div className="container header-inner">
           <a href="#top" className="brand-wordmark" aria-label="Stay Automatic home">
@@ -306,19 +308,9 @@ function App() {
             <span>Stay</span> Automatic
           </a>
 
-          <nav className="site-nav" aria-label="Primary navigation">
-            <a href="#mission-control">Mission Control</a>
-            <a href="#custom-models">Custom Models</a>
-            <a href="#capabilities">Capabilities</a>
-            <a href="#hermes-stack">Hermes Stack</a>
-          </nav>
-
           <div className="header-actions">
-            <a href="tel:8082507337" className="phone-link">
-              {contactPhone}
-            </a>
             <a href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`} className="nav-cta">
-              Book a walkthrough
+              Book a Walkthrough
             </a>
           </div>
         </div>
@@ -331,18 +323,19 @@ function App() {
             <div className="hero-copy">
               <div className="hero-kicker">
                 <span className="kicker-dot" aria-hidden="true" />
-                Websites · Marketing · Daily Operations
+                Websites · Real Photography · Business Operations
               </div>
 
               <h1>
-                Your website, and the <em>modern backbone</em> behind it.
+                One place to run <em>every part</em> of your business.
               </h1>
 
               <p className="hero-lede">
-                We build your new website and bring everything that runs your business—photos,
-                social media, Google Business, customer reviews, ads, and logins—into one simple
-                chat and dashboard. Send a message from your phone, tap approve, and your whole
-                business stays current.
+                We build your website and bring every moving piece of your business—Square &amp;
+                Stripe, inventory, staff scheduling, email, social media, Google Business, reviews,
+                and logins—into one organized interface powered by a single chat. Less stress,
+                cleaner operations, and direct support from someone who actually knows your
+                business.
               </p>
 
               <div className="hero-buttons">
@@ -358,22 +351,22 @@ function App() {
                   href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
                   className="btn-secondary"
                 >
-                  Talk through your business
+                  Book a Walkthrough
                 </a>
               </div>
 
               <div className="hero-proof-strip">
                 <div>
-                  <strong>Text like a manager</strong>
-                  <span>Run updates from a normal chat with one-tap buttons</span>
+                  <strong>One central home</strong>
+                  <span>Website, sales, staff, socials &amp; logins organized together</span>
                 </div>
                 <div>
-                  <strong>One clean dashboard</strong>
-                  <span>Website, socials, reviews, ads &amp; logins in one place</span>
+                  <strong>Real photos &amp; brand</strong>
+                  <span>On-site photography + consistent layouts every time</span>
                 </div>
                 <div>
-                  <strong>Built to stay ahead</strong>
-                  <span>Modern digital infrastructure that never goes stale</span>
+                  <strong>Direct support</strong>
+                  <span>Small client roster—work directly with who built it</span>
                 </div>
               </div>
             </div>
@@ -402,12 +395,14 @@ function App() {
           </div>
         </section>
 
-        {/* SECTION 01: INTERACTIVE MISSION CONTROL */}
+        {/* MAIN SECTIONS */}
         <div className="container">
+          <ChaosToOrderSection />
           <MissionControlSection />
           <CustomModelsSection />
           <OperationsGridSection />
           <HermesStackSection />
+          <PartnershipSection />
         </div>
 
         {/* FINAL CTA */}

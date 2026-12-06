@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-type VerticalKey = 'nursery' | 'restaurant' | 'trades'
+type VerticalKey = 'nursery' | 'charter' | 'restaurant'
 
 type QuickCommand = {
   id: string
@@ -16,10 +16,9 @@ type VerticalProfile = {
   businessName: string
   domain: string
   vaultCount: number
-  siteUpdate: string
-  gmbStatus: string
-  adMetrics: { spend: string; roas: string; conversions: string; summary: string }
-  review: { author: string; text: string; draftReply: string }
+  squareSummary: { sales: string; orders: string; alert: string }
+  hoursStatus: string
+  staffNote: { title: string; detail: string; actionLabel: string; doneLabel: string }
   commands: QuickCommand[]
 }
 
@@ -29,136 +28,130 @@ const PROFILES: Record<VerticalKey, VerticalProfile> = {
     businessName: 'Upcountry Botanical Nursery',
     domain: 'upcountrynursery.com',
     vaultCount: 11,
-    siteUpdate: '18 new Monstera, Plumeria & terracotta arrivals synced',
-    gmbStatus: 'Hours, weekend workshop & 6 new photos verified live',
-    adMetrics: {
-      spend: '$310',
-      roas: '4.1×',
-      conversions: '94 store visits',
-      summary: 'Weekend citrus & tropical plant ads beat last month’s cost-per-visit by 31%.',
+    squareSummary: {
+      sales: '$2,840',
+      orders: '64 Square orders today',
+      alert: 'Low stock: 4" Terracotta Pots (6 left) · Monstera 3gal (2 left)',
     },
-    review: {
-      author: 'Malia K. · Google (5★)',
-      text: 'So glad the new owners took over—everything is healthy, labeled, and the new website actually shows what is in stock.',
-      draftReply:
-        'Mahalo Malia! We just unloaded fresh monstera and dwarf citrus this morning—see you next weekend.',
+    hoursStatus: 'Mon–Sun 8am–5pm (7 days) live on Website, Google, IG & FB',
+    staffNote: {
+      title: 'Shift Coverage · Susan called off (10am–5pm)',
+      detail: 'Kai (available all day) and Elena (available after 11am) marked open on the roster.',
+      actionLabel: 'Text Kai to Cover',
+      doneLabel: '✓ Text Sent to Kai',
     },
     commands: [
       {
-        id: 'drop',
-        label: 'Publish New Shipment',
-        prompt: 'Turn these 3 greenhouse bench photos into our brand look and push to Website + Instagram + Google.',
-        reply: 'Matched to your store’s lighting and photo look. Website arrivals grid updated, Instagram carousel queued, Google Business post live.',
-        statusBadge: '3 channels synced',
-        affectedChannel: 'Website · IG · Google Business',
-      },
-      {
         id: 'hours',
-        label: 'Update Holiday Hours',
-        prompt: 'Set Saturday hours to 8am–3pm everywhere and add a banner for the potting workshop.',
-        reply: 'Updated website header banner, Google Business Profile special hours, and pinned Facebook note.',
-        statusBadge: 'Hours synced',
-        affectedChannel: 'Website · Google · Meta',
+        label: '5 Days → 7 Days Open',
+        prompt: 'Update our website, Google listing, and all social channels—we are open 7 days a week now instead of 5.',
+        reply: 'Updated Mon–Sun 8am–5pm across your website header/footer, Google Business Profile, Instagram bio, and Facebook page.',
+        statusBadge: '4 channels synced',
+        affectedChannel: 'Website · Google · Instagram · Facebook',
       },
       {
-        id: 'ads',
-        label: 'Analyze Local Ads',
-        prompt: 'Which ad creative drove the most weekend foot traffic, and should we shift budget?',
-        reply: 'Terracotta Monstera carousel drove 68% of direction taps at $2.80/visit. Ready to shift +$40/wk from generic brand ad.',
-        statusBadge: 'Budget brief ready',
-        affectedChannel: 'Meta Ads · Google Ads',
+        id: 'staff',
+        label: 'Cover Staff Call-Off',
+        prompt: 'Susan’s calling off today. We need to get somebody in.',
+        reply: 'Checked team availability: Kai is free all day and Elena is free after 11am. Ready to text Kai first—just tap approve.',
+        statusBadge: '2 staff available',
+        affectedChannel: 'Scheduling · Team SMS',
+      },
+      {
+        id: 'square',
+        label: 'Square & Inventory',
+        prompt: 'How did Square look today, and is anything running low?',
+        reply: '$2,840 across 64 orders (+18% vs last Saturday). Low stock flagged on 4" Terracotta Pots (6 left) and Monstera 3gal (2 left).',
+        statusBadge: '2 items low',
+        affectedChannel: 'Square POS · Inventory',
+      },
+    ],
+  },
+  charter: {
+    label: 'Snorkel & Dive Charter',
+    businessName: 'South Maui Reef Charters',
+    domain: 'southmauicharters.com',
+    vaultCount: 13,
+    squareSummary: {
+      sales: '$6,420',
+      orders: '38 Stripe bookings today',
+      alert: 'Morning Molokini trip full · 4 seats open on 1pm Turtle Reef charter',
+    },
+    hoursStatus: 'Check-in times, swell notes & real Maui photos synced everywhere',
+    staffNote: {
+      title: 'Crew Coverage · Deckhand Mike called off (6:30am boat)',
+      detail: 'Keoni (USCG certified, available tomorrow morning) is open on the crew calendar.',
+      actionLabel: 'Text Keoni to Cover',
+      doneLabel: '✓ Text Sent to Keoni',
+    },
+    commands: [
+      {
+        id: 'photo',
+        label: 'Real Photo Branded Post',
+        prompt: 'Turn this real photo from this morning’s Molokini run into a branded post for the 4 afternoon seats.',
+        reply: 'Framed your real boat photo in your exact house typography & layout—no fake AI Maui stock. Ready for IG, Facebook & website banner.',
+        statusBadge: 'Brand layout ready',
+        affectedChannel: 'Website · Instagram · Facebook',
+      },
+      {
+        id: 'staff',
+        label: 'Cover Crew Call-Off',
+        prompt: 'Mike’s calling off for tomorrow’s early boat. Who’s certified and available?',
+        reply: 'Keoni is USCG-current and marked open for tomorrow 6am–2pm. Want me to send him a text to confirm?',
+        statusBadge: '1 crew match',
+        affectedChannel: 'Crew Roster · SMS',
+      },
+      {
+        id: 'stripe',
+        label: 'Stripe & Seat Report',
+        prompt: 'Give me today’s Stripe bookings and tomorrow’s open seats.',
+        reply: '$6,420 collected across 38 bookings. Tomorrow: 7am Molokini is sold out; 4 seats left on the 1pm Turtle Reef sail.',
+        statusBadge: '92% booked',
+        affectedChannel: 'Stripe · Booking Manifest',
       },
     ],
   },
   restaurant: {
-    label: 'Restaurant & Food',
+    label: 'Restaurant & Cafe',
     businessName: 'North Shore Provisions',
     domain: 'northshoreprovisions.com',
     vaultCount: 14,
-    siteUpdate: 'Tonight’s fresh catch & seasonal menu live on site',
-    gmbStatus: 'Menu photos & Friday patio hours synced',
-    adMetrics: {
-      spend: '$420',
-      roas: '5.2×',
-      conversions: '138 table clicks',
-      summary: 'Sunset plate photography trained on your real dishes outperformed stock creatives 3.4×.',
+    squareSummary: {
+      sales: '$4,190',
+      orders: '112 Square tickets today',
+      alert: 'Fresh ono down to 5 portions · Cold brew keg low for morning rush',
     },
-    review: {
-      author: 'Devon R. · Google (5★)',
-      text: 'The ono special looked exactly like the photo on Instagram. Best dinner we had on the island.',
-      draftReply:
-        'Thanks Devon! Chef runs the fresh catch nightly based on the morning boats—glad you caught the ono.',
+    hoursStatus: '7-day summer hours & nightly catch live on Website, Google & Yelp',
+    staffNote: {
+      title: 'Shift Coverage · Server Hannah called off (4pm–10pm)',
+      detail: 'Noah and Maya both marked Friday evening available on this week’s schedule.',
+      actionLabel: 'Text Noah & Maya',
+      doneLabel: '✓ Coverage Texts Sent',
     },
     commands: [
       {
-        id: 'special',
-        label: 'Post Nightly Special',
-        prompt: 'Grade this kitchen pass photo of the seared ahi and update the site specials + Instagram story.',
-        reply: 'Applied your house photo look. Live on website specials and ready for 4pm Instagram post.',
-        statusBadge: 'Menu + Social live',
-        affectedChannel: 'Website · IG · Google Business',
+        id: 'hours',
+        label: 'Update Weekly Hours',
+        prompt: 'We’re opening Mondays now—update the website, Google, Instagram, and Facebook to 7 days a week.',
+        reply: 'All four channels updated to Open Daily 11am–9pm with a fresh “Now Open Mondays” site banner.',
+        statusBadge: '4 channels synced',
+        affectedChannel: 'Website · Google · IG · FB',
       },
       {
-        id: 'reviews',
-        label: 'Triage Reviews',
-        prompt: 'Summarize this week’s Google and Yelp reviews and draft responses in our tone.',
-        reply: '6 new 5★ reviews, 1 mention of patio wait time. Brand-voice replies drafted and queued for 1-tap approval.',
-        statusBadge: '7 drafts ready',
-        affectedChannel: 'Google · Yelp',
+        id: 'staff',
+        label: 'Cover Dinner Shift',
+        prompt: 'Hannah’s calling off tonight’s dinner shift. Who can come in?',
+        reply: 'Noah and Maya both listed Friday evening availability. Tap to text Noah first or message both.',
+        statusBadge: '2 staff available',
+        affectedChannel: 'Scheduling · Team SMS',
       },
       {
-        id: 'ads',
-        label: 'Ad ROI Check',
-        prompt: 'How are our tourist geo-fenced ads converting this week?',
-        reply: 'Airport-to-Paia radius ads averaged $1.90 per menu view and 138 reservation taps. No wasted spend detected.',
-        statusBadge: 'Campaign healthy',
-        affectedChannel: 'Meta Ads · Google Local',
-      },
-    ],
-  },
-  trades: {
-    label: 'Local Trades',
-    businessName: 'Pacific Ridge Roofing',
-    domain: 'pacificridgeroofing.com',
-    vaultCount: 9,
-    siteUpdate: '4 completed Kihei & Haiku project galleries published',
-    gmbStatus: 'Service areas & before/after project shots synced',
-    adMetrics: {
-      spend: '$680',
-      roas: '6.4×',
-      conversions: '19 quote leads',
-      summary: 'Real job-site photo sets beat generic contractor ads by 47% on qualified quote requests.',
-    },
-    review: {
-      author: 'Greg T. · Google (5★)',
-      text: 'Fastest estimate process we dealt with. Clear photos, exact schedule, zero runaround.',
-      draftReply:
-        'Appreciate the trust Greg! Reach out anytime you need a seasonal inspection.',
-    },
-    commands: [
-      {
-        id: 'gallery',
-        label: 'Publish Job Gallery',
-        prompt: 'Clean up today’s standing-seam roof photos and post a case study to our website and Google Business.',
-        reply: 'Consistent framing and daylight balance applied. Published to /projects and Google Business updates.',
-        statusBadge: 'Gallery live',
-        affectedChannel: 'Website · Google Business',
-      },
-      {
-        id: 'leads',
-        label: 'Morning Lead Queue',
-        prompt: 'Show all overnight quote inquiries from the website, texts, and email in one list.',
-        reply: '4 new inquiries consolidated with address, roof type, and draft callback SMS ready for approval.',
-        statusBadge: '4 leads organized',
-        affectedChannel: 'Website · SMS · Gmail',
-      },
-      {
-        id: 'ads',
-        label: 'Search Ads Audit',
-        prompt: 'Check Google Local Services spend and flag any out-of-area clicks.',
-        reply: 'Blocked 11 off-island search terms automatically. Cost per qualified quote dropped from $51 to $35.',
-        statusBadge: 'Spend optimized',
-        affectedChannel: 'Google Ads',
+        id: 'square',
+        label: 'Square & 86 Check',
+        prompt: 'How’s Square looking tonight and what’s running low?',
+        reply: '$4,190 across 112 tickets (+14% vs last Friday). Fresh ono has 5 portions remaining; cold brew keg flagged for morning prep.',
+        statusBadge: 'Inventory updated',
+        affectedChannel: 'Square POS · Kitchen Prep',
       },
     ],
   },
@@ -166,11 +159,11 @@ const PROFILES: Record<VerticalKey, VerticalProfile> = {
 
 export function MissionControlSection() {
   const [vertical, setVertical] = useState<VerticalKey>('nursery')
-  const [activeCommandId, setActiveCommandId] = useState<string>('drop')
-  const [reviewApproved, setReviewApproved] = useState<Record<VerticalKey, boolean>>({
+  const [activeCommandId, setActiveCommandId] = useState<string>('hours')
+  const [staffSent, setStaffSent] = useState<Record<VerticalKey, boolean>>({
     nursery: false,
+    charter: false,
     restaurant: false,
-    trades: false,
   })
 
   const profile = PROFILES[vertical]
@@ -186,20 +179,19 @@ export function MissionControlSection() {
     <section id="mission-control" className="section-block">
       <div className="section-head">
         <div>
-          <p className="eyebrow">01 · Mission Control &amp; Single Chat</p>
+          <p className="eyebrow">02 · Your Central Dashboard</p>
           <h2>
-            Everything that runs the business, <em>on one screen.</em>
+            Sales, inventory, staff, and website <em>on one calm screen.</em>
           </h2>
         </div>
         <p className="section-lede">
-          Instead of bouncing between twelve tabs, scattered logins, and sticky notes, your team gets
-          one calm command desk—a single chat interface backed by deterministic action menus and a
-          centralized account vault.
+          Check your Square or Stripe numbers, catch low inventory before you run out, cover a
+          last-minute shift call-off, or change your hours everywhere at once—from the same screen
+          or chat thread.
         </p>
       </div>
 
-      {/* Industry Switcher */}
-      <div className="mc-switcher" role="tablist" aria-label="Preview Mission Control by business type">
+      <div className="mc-switcher" role="tablist" aria-label="Preview dashboard by business type">
         {(Object.keys(PROFILES) as VerticalKey[]).map((key) => (
           <button
             key={key}
@@ -214,7 +206,6 @@ export function MissionControlSection() {
         ))}
       </div>
 
-      {/* Realistic Mission Control Workspace Frame */}
       <div className="mc-frame">
         <div className="mc-chrome">
           <div className="mc-window-dots" aria-hidden="true">
@@ -229,20 +220,20 @@ export function MissionControlSection() {
             <span className="mc-domain">{profile.domain}</span>
           </div>
           <div className="mc-chrome-meta">
-            <span>{profile.vaultCount} business accounts connected</span>
+            <span>{profile.vaultCount} logins &amp; accounts organized</span>
             <span className="mc-stack-pill">All Systems Live</span>
           </div>
         </div>
 
         <div className="mc-body">
-          {/* Left Pane: Single Chat + Deterministic Menus */}
+          {/* Left Pane: Single Chat + One-Tap Actions */}
           <div className="mc-chat-pane">
             <div className="mc-pane-label">
-              <span>SINGLE CHAT &amp; DETERMINISTIC MENUS</span>
+              <span>SINGLE CHAT &amp; ONE-TAP MENUS</span>
               <b>Owner Control</b>
             </div>
 
-            <div className="mc-quick-menu" aria-label="Deterministic actions">
+            <div className="mc-quick-menu" aria-label="Common actions">
               {profile.commands.map((cmd) => (
                 <button
                   key={cmd.id}
@@ -258,12 +249,12 @@ export function MissionControlSection() {
 
             <div className="mc-transcript">
               <div className="mc-bubble owner">
-                <small>Owner</small>
+                <small>You</small>
                 <p>{activeCommand.prompt}</p>
               </div>
               <div className="mc-bubble operator">
                 <div className="mc-op-head">
-                  <small>Stay Automatic Operator</small>
+                  <small>Business Manager</small>
                   <span>{activeCommand.statusBadge}</span>
                 </div>
                 <p>{activeCommand.reply}</p>
@@ -272,54 +263,48 @@ export function MissionControlSection() {
             </div>
           </div>
 
-          {/* Right Pane: Live Operations Tiles */}
+          {/* Right Pane: Live Business Tiles */}
           <div className="mc-ops-pane">
             <div className="mc-ops-grid">
               <div className="mc-card">
                 <div className="mc-card-top">
-                  <span>Website &amp; Google Business</span>
-                  <b className="status-ok">Synced</b>
+                  <span>Square / Stripe &amp; Inventory</span>
+                  <b className="status-ok">Live</b>
                 </div>
-                <p className="mc-card-main">{profile.siteUpdate}</p>
-                <small className="mc-card-sub">{profile.gmbStatus}</small>
+                <div className="mc-stat-row">
+                  <div>
+                    <strong>{profile.squareSummary.sales}</strong>
+                    <small>{profile.squareSummary.orders}</small>
+                  </div>
+                </div>
+                <small className="mc-card-sub">{profile.squareSummary.alert}</small>
               </div>
 
               <div className="mc-card">
                 <div className="mc-card-top">
-                  <span>Paid Ads &amp; Analysis (7d)</span>
-                  <b className="status-accent">{profile.adMetrics.roas} ROAS</b>
+                  <span>Website, Google &amp; Socials</span>
+                  <b className="status-accent">Synced</b>
                 </div>
-                <div className="mc-stat-row">
-                  <div>
-                    <strong>{profile.adMetrics.spend}</strong>
-                    <small>Spend</small>
-                  </div>
-                  <div>
-                    <strong>{profile.adMetrics.conversions}</strong>
-                    <small>Tracked results</small>
-                  </div>
-                </div>
-                <small className="mc-card-sub">{profile.adMetrics.summary}</small>
+                <p className="mc-card-main">{profile.hoursStatus}</p>
+                <small className="mc-card-sub">
+                  Change hours, specials, or announcements once—every channel updates together.
+                </small>
               </div>
 
               <div className="mc-card mc-card-wide">
                 <div className="mc-card-top">
-                  <span>Review Radar · {profile.review.author}</span>
+                  <span>{profile.staffNote.title}</span>
                   <button
                     type="button"
-                    className={`mc-approve-btn ${reviewApproved[vertical] ? 'approved' : ''}`}
+                    className={`mc-approve-btn ${staffSent[vertical] ? 'approved' : ''}`}
                     onClick={() =>
-                      setReviewApproved((prev) => ({ ...prev, [vertical]: !prev[vertical] }))
+                      setStaffSent((prev) => ({ ...prev, [vertical]: !prev[vertical] }))
                     }
                   >
-                    {reviewApproved[vertical] ? '✓ Reply Published' : 'Approve Draft Reply'}
+                    {staffSent[vertical] ? profile.staffNote.doneLabel : profile.staffNote.actionLabel}
                   </button>
                 </div>
-                <p className="mc-review-text">“{profile.review.text}”</p>
-                <div className="mc-draft-box">
-                  <small>Drafted in your voice:</small>
-                  <p>{profile.review.draftReply}</p>
-                </div>
+                <p className="mc-review-text">{profile.staffNote.detail}</p>
               </div>
             </div>
           </div>
