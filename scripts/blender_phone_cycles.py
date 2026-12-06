@@ -386,12 +386,10 @@ def setup_cycles_and_compositor():
     scene.cycles.use_adaptive_sampling = True
     scene.cycles.adaptive_threshold = 0.025
     scene.cycles.use_denoising = True
+    scene.cycles.denoiser = "OPENIMAGEDENOISE"
     scene.cycles.denoising_input_passes = "RGB_ALBEDO_NORMAL"
-    if device_set and prefs.compute_device_type == "OPTIX":
-        try:
-            scene.cycles.denoiser = "OPTIX"
-        except Exception:
-            pass
+    if hasattr(scene.cycles, "denoising_use_gpu"):
+        scene.cycles.denoising_use_gpu = True
     scene.cycles.max_bounces = 4
     scene.cycles.diffuse_bounces = 1
     scene.cycles.glossy_bounces = 2
