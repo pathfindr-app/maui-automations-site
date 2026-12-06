@@ -1,5 +1,6 @@
 node_modules/
 dist/
+scratch_blender/
 qa/onboarding/
 .DS_Store
 *.local
