@@ -34,9 +34,8 @@ type PhoneStageProps = {
 }
 
 const CHAPTERS = [
-  { id: 0, code: '01', label: 'Square & Stock', start: 0.4, end: 3.3 },
-  { id: 1, code: '02', label: 'Staff Coverage', start: 3.45, end: 6.5 },
-  { id: 2, code: '03', label: '5 → 7 Day Hours', start: 6.65, end: 10.0 },
+  { id: 0, code: '01', label: 'Website & Hours', start: 0.4, end: 7.4 },
+  { id: 1, code: '02', label: 'Staff Coverage', start: 7.6, end: 15.0 },
 ]
 
 export function PhoneStage({
@@ -67,9 +66,8 @@ export function PhoneStage({
     if (!vid) return
     const onTimeUpdate = () => {
       const t = vid.currentTime
-      if (t < 3.3 || t > 9.45) setActiveChapter(0)
-      else if (t < 6.5) setActiveChapter(1)
-      else setActiveChapter(2)
+      if (t < 7.4 || t > 14.35) setActiveChapter(0)
+      else setActiveChapter(1)
     }
     vid.addEventListener('timeupdate', onTimeUpdate)
     return () => vid.removeEventListener('timeupdate', onTimeUpdate)
@@ -143,7 +141,7 @@ export function PhoneStage({
           className={`scene-pill setup-pill ${mode !== 'demo' ? 'active' : ''}`}
           onClick={onStartSetup}
         >
-          <span>04</span>
+          <span>03</span>
           Map Your System
         </button>
       </div>

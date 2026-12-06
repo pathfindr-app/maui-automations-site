@@ -7,6 +7,7 @@ import { MissionControlSection } from './components/MissionControlSection'
 import { OperationsGridSection } from './components/OperationsGridSection'
 import { PartnershipSection } from './components/PartnershipSection'
 import { PhoneStage, type PhoneMode, type Question } from './components/PhoneStage'
+import { PricingEstimatorSection } from './components/PricingEstimatorSection'
 
 type SpeechRecognitionLike = {
   continuous: boolean
@@ -331,11 +332,9 @@ function App() {
               </h1>
 
               <p className="hero-lede">
-                We build your website and bring every moving piece of your business—Square &amp;
-                Stripe, inventory, staff scheduling, email, social media, Google Business, reviews,
-                and logins—into one organized interface powered by a single chat. Less stress,
-                cleaner operations, and direct support from someone who actually knows your
-                business.
+                We build your website and give you one simple Business Manager chat with full
+                control over it—connecting your hours, staff scheduling, real photography, socials,
+                reviews, and logins into a single calm interface with direct personal support.
               </p>
 
               <div className="hero-buttons">
@@ -402,6 +401,7 @@ function App() {
           <CustomModelsSection />
           <OperationsGridSection />
           <HermesStackSection />
+          <PricingEstimatorSection />
           <PartnershipSection />
         </div>
 

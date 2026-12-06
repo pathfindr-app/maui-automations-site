@@ -1,48 +1,48 @@
+import { ChatPulseIcon, HandshakeHeartIcon, SparkStarIcon } from './BrandIcons'
+
 export function PartnershipSection() {
   return (
     <section id="partnership" className="section-block">
       <div className="partnership-grid">
         <div className="partnership-lead">
-          <p className="eyebrow">06 · Direct Support, Small Roster</p>
+          <p className="eyebrow">07 · Small Roster, Direct Support</p>
           <h2>
-            We don’t want a thousand clients. <em>We want the right ones.</em>
+            Not a 1,000-client agency. <em>A real local partner.</em>
           </h2>
           <p className="partnership-copy">
-            Most software companies sell you a login and disappear into a support ticket queue.
-            Stay Automatic is built the opposite way: we keep our client roster intentionally small,
-            partnering with business owners we genuinely align with and share interests with.
-          </p>
-          <p className="partnership-copy">
-            When something changes in your business, you aren’t explaining yourself to a stranger.
-            You have a direct line to someone who actually knows your operation, listens carefully,
-            and keeps your systems running smoothly week after week.
+            We keep our roster small on purpose—working with owners we genuinely align with so you
+            always have direct support from the person who actually built your system and knows your
+            business.
           </p>
         </div>
 
         <div className="partnership-cards">
           <div className="p-card">
-            <span>01 · HIGHER PRODUCTIVITY</span>
-            <strong>Less busywork, more real work</strong>
-            <p>
-              Cut out the hours spent chasing webmasters, re-uploading hours, checking five apps,
-              and formatting posts from scratch.
-            </p>
+            <div className="ops-icon-box small">
+              <SparkStarIcon size={18} />
+            </div>
+            <div>
+              <strong>Higher productivity</strong>
+              <p>Zero time wasted chasing webmasters, re-typing hours, or juggling nine apps.</p>
+            </div>
           </div>
           <div className="p-card">
-            <span>02 · LOWER STRESS</span>
-            <strong>Know everything is handled</strong>
-            <p>
-              Reviews watched, low inventory flagged, shifts covered, and accounts organized—so
-              nothing slips through the cracks on a busy weekend.
-            </p>
+            <div className="ops-icon-box small">
+              <HandshakeHeartIcon size={18} />
+            </div>
+            <div>
+              <strong>Lower daily stress</strong>
+              <p>Total organization across logins, shifts, reviews, and marketing—nothing dropped.</p>
+            </div>
           </div>
           <div className="p-card">
-            <span>03 · REAL DIRECT SUPPORT</span>
-            <strong>A partner who actually listens</strong>
-            <p>
-              Direct human support from the person who built your website and tools, evolving your
-              setup right alongside your business.
-            </p>
+            <div className="ops-icon-box small">
+              <ChatPulseIcon size={18} />
+            </div>
+            <div>
+              <strong>Direct human line</strong>
+              <p>No ticket queues. Talk directly to someone who listens and evolves your tools with you.</p>
+            </div>
           </div>
         </div>
       </div>

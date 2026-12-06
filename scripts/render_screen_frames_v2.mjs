@@ -6,7 +6,7 @@ import { chromium } from 'playwright'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const OUT_DIR = path.join(ROOT, 'scratch_blender', 'screen_frames_v2')
-const TOTAL_FRAMES = 240 // 10.0 seconds @ 24fps
+const TOTAL_FRAMES = 360 // 15.0 seconds @ 24fps — calm, unhurried, super easy to read
 
 async function main() {
   await fs.rm(OUT_DIR, { recursive: true, force: true })
@@ -139,12 +139,12 @@ async function main() {
   .tg-viewport {
     position: relative;
     overflow: hidden;
-    padding: 12px 12px 0;
+    padding: 14px 12px 0;
   }
   .tg-thread {
     display: flex;
     flex-direction: column;
-    gap: 11px;
+    gap: 12px;
     will-change: transform;
   }
   .date-pill {
@@ -160,12 +160,12 @@ async function main() {
   .msg-group {
     display: flex;
     flex-direction: column;
-    width: 314px;
+    width: 316px;
     max-width: 88%;
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(12px);
   }
-  .msg-group.out { align-self: flex-end; width: 288px; }
+  .msg-group.out { align-self: flex-end; width: 294px; }
   .msg-group.in { align-self: flex-start; }
 
   .bubble {
@@ -183,73 +183,42 @@ async function main() {
     border-bottom-left-radius: 5px;
   }
   .bubble-text {
-    padding: 10px 13px 9px;
-    font-size: 13.8px;
-    line-height: 1.4;
+    padding: 11px 14px 10px;
+    font-size: 14.2px;
+    line-height: 1.42;
     color: #f5f7fa;
   }
   .bubble-text b { font-weight: 650; color: #ffffff; }
   .meta {
     float: right;
     margin-left: 10px;
-    margin-top: 4px;
+    margin-top: 5px;
     font-size: 10.5px;
     color: rgba(255, 255, 255, 0.52);
   }
-  .out .meta { color: rgba(190, 224, 255, 0.75); }
+  .out .meta { color: rgba(190, 224, 255, 0.76); }
 
-  /* Structured Square / Inventory Card inside Bubble */
-  .report-box {
-    margin: 7px 0 6px;
-    padding: 9px 11px;
-    border-radius: 10px;
-    background: rgba(11, 18, 27, 0.72);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-  }
-  .report-top {
-    display: flex;
-    justify-content: space-between;
-    font-size: 11px;
-    font-weight: 600;
-    color: #7cc4fa;
-    margin-bottom: 6px;
-  }
-  .report-top span:last-child { color: #6ee7b7; }
-  .report-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    padding-bottom: 7px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-  }
-  .report-grid strong { display: block; font-size: 17px; color: #ffffff; letter-spacing: -0.02em; }
-  .report-grid small { display: block; font-size: 10.5px; color: rgba(255, 255, 255, 0.56); }
-  .low-stock {
-    margin-top: 7px;
-    font-size: 12px;
-    color: #fcd34d;
-    line-height: 1.38;
-  }
-
-  /* Staff / Channel list inside Bubble */
   .info-list {
-    margin: 7px 0 5px;
+    margin: 8px 0 6px;
     display: grid;
-    gap: 5px;
+    gap: 6px;
   }
   .info-row {
-    padding: 7px 9px;
-    border-radius: 8px;
+    padding: 8px 10px;
+    border-radius: 9px;
     background: rgba(106, 178, 242, 0.09);
     border-left: 2.5px solid #6ab2f2;
-    font-size: 12.6px;
-    line-height: 1.35;
+    font-size: 13px;
+    line-height: 1.38;
+  }
+  .info-row.ok {
+    background: rgba(52, 211, 153, 0.1);
+    border-left-color: #34d399;
   }
   .info-row b { color: #ffffff; }
 
-  /* Authentic Telegram Inline Buttons */
   .inline-kb {
-    margin-top: 5px;
+    margin-top: 6px;
     display: grid;
     gap: 5px;
     width: 100%;
@@ -257,15 +226,15 @@ async function main() {
   .kb-row { display: grid; gap: 5px; }
   .kb-row.cols-2 { grid-template-columns: 1fr 1fr; }
   .kb-btn {
-    height: 36px;
+    height: 38px;
     padding: 0 10px;
     border-radius: 10px;
-    background: rgba(34, 49, 66, 0.92);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(34, 49, 66, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.07);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 12.4px;
+    font-size: 12.8px;
     font-weight: 550;
     color: #e9f1f8;
   }
@@ -343,11 +312,11 @@ async function main() {
       <div class="tg-thread" id="thread">
         <div class="date-pill">Today</div>
 
-        <!-- SCENARIO 1: Square Report + Inventory Tracking -->
+        <!-- SCENARIO 1 (0s - 7.6s): Full Website + Google + Socials Control -->
         <div class="msg-group out" id="m1">
           <div class="bubble">
             <div class="bubble-text">
-              How did Square look today? Anything running low?
+              We’re open 7 days a week now instead of 5. Update our website, Google listing, and socials?
               <span class="meta">9:41 ✓✓</span>
             </div>
           </div>
@@ -356,34 +325,34 @@ async function main() {
         <div class="msg-group in" id="m2">
           <div class="bubble">
             <div class="bubble-text">
-              Here’s today’s Square snapshot &amp; stock check:
-              <div class="report-box">
-                <div class="report-top">
-                  <span>SQUARE POS · TODAY</span>
-                  <span>+18% vs last Sat</span>
-                </div>
-                <div class="report-grid">
-                  <div><strong>$2,840</strong><small>Gross sales</small></div>
-                  <div><strong>64</strong><small>Completed orders</small></div>
-                </div>
-                <div class="low-stock">
-                  Low stock: <b>4" Terracotta Pots</b> (6 left) · <b>Monstera 3gal</b> (2 left)
-                </div>
+              Ready to set <b>Open Daily · 8am–5pm</b> everywhere:
+              <div class="info-list">
+                <div class="info-row ok"><b>Website</b> — Header, footer &amp; hours page</div>
+                <div class="info-row"><b>Google + Socials</b> — Listing, IG &amp; Facebook</div>
               </div>
-              Want me to draft the vendor reorder?
+              Push all updates live?
               <span class="meta">9:41</span>
             </div>
           </div>
           <div class="inline-kb">
             <div class="kb-row cols-2">
-              <div class="kb-btn" id="btnReorder">Draft Reorder</div>
-              <div class="kb-btn">Full Report</div>
+              <div class="kb-btn" id="btnPublish">Update All 4</div>
+              <div class="kb-btn">Preview Site</div>
             </div>
           </div>
         </div>
 
-        <!-- SCENARIO 2: Susan Calling Off -> Text Available Staff -->
-        <div class="msg-group out" id="m3">
+        <div class="msg-group in" id="m3">
+          <div class="bubble">
+            <div class="bubble-text">
+              <b>Done ✓</b> — Your website, Google listing, Instagram &amp; Facebook now show 7 days a week.
+              <span class="meta">9:41</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENARIO 2 (7.8s - 15.0s): Staff Call-Off Coverage -->
+        <div class="msg-group out" id="m4">
           <div class="bubble">
             <div class="bubble-text">
               Susan’s calling off today. We need to get somebody in.
@@ -392,7 +361,7 @@ async function main() {
           </div>
         </div>
 
-        <div class="msg-group in" id="m4">
+        <div class="msg-group in" id="m5">
           <div class="bubble">
             <div class="bubble-text">
               Checked availability for today’s 10am–5pm shift:
@@ -400,7 +369,7 @@ async function main() {
                 <div class="info-row"><b>Kai</b> — marked free all day</div>
                 <div class="info-row"><b>Elena</b> — marked free after 11am</div>
               </div>
-              Would you like me to send them a text?
+              Want me to send them a text?
               <span class="meta">9:42</span>
             </div>
           </div>
@@ -412,35 +381,10 @@ async function main() {
           </div>
         </div>
 
-        <!-- SCENARIO 3: 5 Days -> 7 Days Open Across Website, Google & Socials -->
-        <div class="msg-group out" id="m5">
-          <div class="bubble">
-            <div class="bubble-text">
-              Update our website, Google listing, and all socials—we’re open 7 days a week now instead of 5.
-              <span class="meta">9:43 ✓✓</span>
-            </div>
-          </div>
-        </div>
-
         <div class="msg-group in" id="m6">
           <div class="bubble">
             <div class="bubble-text">
-              Ready to set <b>Open Daily 8am–5pm</b> across your Website, Google Business, Instagram &amp; Facebook. Push everywhere?
-              <span class="meta">9:43</span>
-            </div>
-          </div>
-          <div class="inline-kb">
-            <div class="kb-row cols-2">
-              <div class="kb-btn" id="btnHours">Update All 4</div>
-              <div class="kb-btn">Preview First</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="msg-group in" id="m7">
-          <div class="bubble">
-            <div class="bubble-text">
-              <b>Done ✓</b> — Website, Google, Instagram &amp; Facebook now show 7 days a week.
+              <b>Sent ✓</b> — Kai replied “On my way, I’ve got 10–5 covered.”
               <span class="meta">9:43</span>
             </div>
           </div>
@@ -474,47 +418,43 @@ async function main() {
     };
 
     window.setTime = (t) => {
-      // t in [0, 10.0) seconds
+      // Unhurried 15.0s loop — ~7.5s per scenario so every message is effortless to read
       const thread = document.getElementById('thread');
       const status = document.getElementById('botStatus');
-      const loopFade = t > 9.45 ? 1 - smooth(9.45, 9.95, t) : 1;
+      const loopFade = t > 14.3 ? 1 - smooth(14.3, 14.95, t) : 1;
 
       const msgs = [
-        ['m1', 0.0, 0.3],
-        ['m2', 0.65, 1.05],
-        ['m3', 3.25, 3.65],
-        ['m4', 4.05, 4.45],
-        ['m5', 6.45, 6.85],
-        ['m6', 7.25, 7.65],
-        ['m7', 8.55, 8.95],
+        ['m1', 0.0, 0.45],
+        ['m2', 1.15, 1.65],
+        ['m3', 4.35, 4.85],
+        ['m4', 7.35, 7.85],
+        ['m5', 8.75, 9.25],
+        ['m6', 11.75, 12.25],
       ];
       msgs.forEach(([id, s, e]) => {
         const el = document.getElementById(id);
         const a = smooth(s, e, t) * loopFade;
         el.style.opacity = a;
-        el.style.transform = \`translateY(\${(1 - a) * 14}px)\`;
+        el.style.transform = \`translateY(\${(1 - a) * 12}px)\`;
       });
 
-      if (t >= 0.32 && t < 0.65) status.textContent = 'checking Square…';
-      else if (t >= 3.65 && t < 4.05) status.textContent = 'checking schedule…';
-      else if (t >= 6.85 && t < 7.25) status.textContent = 'preparing updates…';
-      else if (t >= 8.20 && t < 8.55) status.textContent = 'updating 4 channels…';
+      if (t >= 0.55 && t < 1.15) status.textContent = 'preparing website update…';
+      else if (t >= 3.85 && t < 4.35) status.textContent = 'publishing to 4 channels…';
+      else if (t >= 8.05 && t < 8.75) status.textContent = 'checking schedule…';
+      else if (t >= 11.20 && t < 11.75) status.textContent = 'texting Kai…';
       else status.textContent = 'online';
 
-      // Smooth upward scrolling to frame each scenario cleanly in the viewport
-      const s1 = smooth(3.25, 4.2, t) * 292;
-      const s2 = smooth(6.45, 7.4, t) * 265;
-      const s3 = smooth(8.45, 8.95, t) * 34;
-      const reset = t > 9.45 ? (1 - smooth(9.45, 9.98, t)) : 1;
-      thread.style.transform = \`translateY(\${-(s1 + s2 + s3) * reset}px)\`;
+      // One calm, gentle scroll transition between Scenario 1 and Scenario 2 (zero frantic jumping)
+      const scrollToS2 = smooth(7.2, 8.6, t) * 435;
+      const reset = t > 14.3 ? (1 - smooth(14.3, 14.98, t)) : 1;
+      thread.style.transform = \`translateY(\${-scrollToS2 * reset}px)\`;
 
-      // Interactive inline Telegram button tap highlights
       const setBtn = (id, label, doneLabel, pressStart, doneStart) => {
         const b = document.getElementById(id);
         if (t >= pressStart && t < doneStart) {
           b.className = 'kb-btn pressed';
           b.textContent = label;
-        } else if (t >= doneStart && t < 9.5) {
+        } else if (t >= doneStart && t < 14.4) {
           b.className = 'kb-btn done';
           b.textContent = doneLabel;
         } else {
@@ -523,9 +463,8 @@ async function main() {
         }
       };
 
-      setBtn('btnReorder', 'Draft Reorder', '✓ Reorder Drafted', 2.20, 2.50);
-      setBtn('btnTextKai', 'Text Kai First', '✓ Texted Kai', 5.35, 5.65);
-      setBtn('btnHours', 'Update All 4', '✓ Updated All 4', 7.95, 8.25);
+      setBtn('btnPublish', 'Update All 4', '✓ Updated All 4', 3.45, 3.85);
+      setBtn('btnTextKai', 'Text Kai First', '✓ Texted Kai', 10.80, 11.20);
     };
   </script>
 </body>
@@ -535,17 +474,17 @@ async function main() {
   await page.evaluate(() => document.fonts.ready)
 
   for (let i = 0; i < TOTAL_FRAMES; i++) {
-    const t = (i / TOTAL_FRAMES) * 10.0
+    const t = (i / TOTAL_FRAMES) * 15.0
     await page.evaluate((sec) => window.setTime(sec), t)
     const frameFile = path.join(OUT_DIR, `frame_${String(i + 1).padStart(4, '0')}.png`)
     await page.screenshot({ path: frameFile, type: 'png' })
-    if ((i + 1) % 60 === 0) {
-      console.log(`Rendered Telegram v3 frame ${i + 1}/${TOTAL_FRAMES}`)
+    if ((i + 1) % 90 === 0) {
+      console.log(`Rendered slow Telegram frame ${i + 1}/${TOTAL_FRAMES}`)
     }
   }
 
   await browser.close()
-  console.log('Done rendering 3x Retina Telegram Business Manager frames:', OUT_DIR)
+  console.log('Done rendering 15s calm Telegram Business Manager frames:', OUT_DIR)
 }
 
 main().catch((err) => {
