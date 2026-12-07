@@ -465,10 +465,77 @@ export function MissionControlSection() {
         </p>
       </div>
 
-      {/* High-Readability Warm Editorial Paper Command Center */}
-      <div className="cc-shell">
-        {/* Left Charcoal Sidebar */}
-        <aside className="cc-sidebar" aria-label="Merlin Command Center views">
+      {/* Clearly Framed Interactive Demo Stage */}
+      <div className="demo-stage-frame">
+        <div className="demo-stage-bar">
+          <span className="demo-stage-id">
+            <i className="demo-live-dot" aria-hidden="true" />
+            INTERACTIVE DEMO // SAMPLE CLIENT: UPCOUNTRY BOTANICAL
+          </span>
+          <span className="demo-stage-hint">Tap tabs, systems &amp; actions ↓</span>
+        </div>
+
+        <div className="demo-stage-inner cc-demo-inner">
+          {/* High-Readability Warm Editorial Paper Command Center */}
+          <div className="cc-shell">
+            {/* Compact Native Mobile App Header + 4-Tab Nav (shows on <= 860px) */}
+            <div className="cc-mobile-bar" aria-label="Mobile Command Center navigation">
+              <div className="cc-mobile-top">
+                <div className="cc-brand-title">
+                  <MerlinEmblem size={17} />
+                  <strong>Merlin Command</strong>
+                  <span className="cc-mobile-client">· Upcountry Botanical</span>
+                </div>
+                <button type="button" className="cc-mobile-reset" onClick={resetDemo}>
+                  Reset
+                </button>
+              </div>
+              <div className="cc-mobile-tabs" role="tablist">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={view === 'today'}
+                  className={`cc-mob-tab ${view === 'today' ? 'active' : ''}`}
+                  onClick={() => setView('today')}
+                >
+                  <span>Today</span>
+                  {activeItems.length > 0 && <b className="cc-count warn">{activeItems.length}</b>}
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={view === 'systems'}
+                  className={`cc-mob-tab ${view === 'systems' ? 'active' : ''}`}
+                  onClick={() => setView('systems')}
+                >
+                  <span>Systems</span>
+                  <b className="cc-count">{liveSystemsCount}</b>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={view === 'publishing'}
+                  className={`cc-mob-tab ${view === 'publishing' ? 'active' : ''}`}
+                  onClick={() => setView('publishing')}
+                >
+                  <span>Metrics</span>
+                  <b className="cc-count ok">+24%</b>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={view === 'chat'}
+                  className={`cc-mob-tab ${view === 'chat' ? 'active' : ''}`}
+                  onClick={() => setView('chat')}
+                >
+                  <span>Chat</span>
+                  <b className="cc-count ok">Live</b>
+                </button>
+              </div>
+            </div>
+
+            {/* Left Charcoal Sidebar (Desktop) */}
+            <aside className="cc-sidebar" aria-label="Merlin Command Center views">
           <div className="cc-brand">
             <div className="cc-brand-title">
               <MerlinEmblem size={20} />
@@ -1028,11 +1095,18 @@ export function MissionControlSection() {
                   aria-label="Message Merlin"
                 />
                 <button type="submit" className="cc-primary-btn">
-                  Send to Merlin
+                  Send
                 </button>
               </form>
             </div>
           )}
+        </div>
+      </div>
+        </div>
+
+        <div className="demo-stage-foot">
+          <span>SAMPLE CLIENT BUILD</span>
+          <span>Every Stay Automatic client gets their own private Merlin dashboard wired to their real tools.</span>
         </div>
       </div>
     </section>

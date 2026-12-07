@@ -35,7 +35,15 @@ export function PhoneStage() {
   }
 
   return (
-    <div className="phone-stage">
+    <div className="phone-stage demo-stage-frame phone-demo-frame">
+      <div className="demo-stage-bar">
+        <span className="demo-stage-id">
+          <i className="demo-live-dot" aria-hidden="true" />
+          LIVE DEMO // MERLIN ON YOUR PHONE
+        </span>
+        <span className="demo-stage-hint">Tap 01–04 to jump</span>
+      </div>
+
       <div className="blender-cinema-wrap">
         <video
           ref={videoRef}

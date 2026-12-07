@@ -6051,3 +6051,646 @@ ol {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* =========================================================================
+   v6 DEMO-VS-EXPLAINER STAGE FRAMING + NATIVE MOBILE UX OVERHAUL
+   ========================================================================= */
+
+/* Reusable Recessed Interactive Demo Stage Frame */
+.demo-stage-frame {
+  border: 1px solid rgba(212, 176, 120, 0.3);
+  border-radius: 6px;
+  background:
+    linear-gradient(180deg, rgba(212, 176, 120, 0.05) 0%, rgba(12, 12, 16, 0.94) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 64px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.phone-demo-frame {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.phone-demo-frame .demo-stage-bar {
+  width: 100%;
+}
+
+.phone-demo-frame .index-rail {
+  margin-top: 0;
+  border-bottom: 0;
+}
+
+.demo-stage-bar {
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(212, 176, 120, 0.22);
+  background: rgba(20, 18, 16, 0.96);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.demo-stage-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  color: #f3e4c6;
+}
+
+.demo-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.75);
+  flex-shrink: 0;
+}
+
+.demo-stage-hint {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  color: rgba(245, 243, 238, 0.56);
+  white-space: nowrap;
+}
+
+.demo-stage-inner {
+  padding: 18px;
+}
+
+.demo-stage-inner.cc-demo-inner {
+  padding: 14px;
+}
+
+.demo-stage-foot {
+  padding: 10px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(14, 13, 12, 0.92);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 14px;
+  font-size: 0.74rem;
+  color: rgba(245, 243, 238, 0.54);
+}
+
+.demo-stage-foot span:first-child {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  color: #d4b078;
+}
+
+/* Desktop vs Mobile short labels for single-row folder tabs */
+.lbl-mobile {
+  display: none;
+}
+
+/* Hide mobile Command Center bar on desktop */
+.cc-mobile-bar {
+  display: none;
+}
+
+/* Prevent awkward mid-phrase wrapping inside Command Center headers */
+.cc-link-btn,
+.cc-panel-head h4 span,
+.cc-chart-legend span {
+  white-space: nowrap;
+}
+
+/* =========================================================================
+   TABLET & MOBILE LAYOUT (<= 860px) — NATIVE MOBILE COMMAND CENTER
+   ========================================================================= */
+@media (max-width: 860px) {
+  .container {
+    width: min(1240px, 100% - 28px);
+  }
+
+  .demo-stage-inner,
+  .demo-stage-inner.cc-demo-inner {
+    padding: 10px;
+  }
+
+  .demo-stage-bar {
+    padding: 9px 12px;
+  }
+
+  .demo-stage-id {
+    font-size: 0.61rem;
+    letter-spacing: 0.06em;
+  }
+
+  .demo-stage-hint {
+    font-size: 0.6rem;
+  }
+
+  /* Swap desktop sidebar for compact mobile app top bar (~92px instead of ~400px!) */
+  .cc-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .cc-sidebar {
+    display: none;
+  }
+
+  .cc-mobile-bar {
+    display: grid;
+    gap: 10px;
+    padding: 12px 12px 10px;
+    background: #181715;
+    color: #f4efe6;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .cc-mobile-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .cc-mobile-top .cc-brand-title {
+    font-size: 0.86rem;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .cc-mobile-client {
+    font-size: 0.72rem;
+    font-weight: 400;
+    color: rgba(244, 239, 230, 0.56);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .cc-mobile-reset {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 3px;
+    background: transparent;
+    color: #e6c68f;
+    padding: 4px 8px;
+    font-family: var(--mono);
+    font-size: 0.64rem;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .cc-mobile-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .cc-mob-tab {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.04);
+    color: rgba(244, 239, 230, 0.76);
+    padding: 8px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    cursor: pointer;
+    min-height: 50px;
+  }
+
+  .cc-mob-tab.active {
+    background: rgba(217, 119, 87, 0.28);
+    border-color: rgba(217, 119, 87, 0.72);
+    color: #ffffff;
+  }
+
+  .cc-canvas {
+    padding: 16px 14px;
+  }
+
+  .cc-greeting {
+    margin-bottom: 14px;
+    gap: 10px;
+  }
+
+  .cc-greeting h3 {
+    font-size: 1.55rem;
+  }
+
+  .cc-greeting p {
+    font-size: 0.8rem;
+  }
+
+  .cc-greeting .cc-primary-btn {
+    width: 100%;
+    justify-content: center;
+    height: 38px;
+  }
+
+  /* Crisp 2x2 KPI Grid on Mobile instead of 4 giant stacked blocks! */
+  .cc-kpi-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .cc-kpi {
+    padding: 11px 12px;
+  }
+
+  .cc-kpi strong {
+    font-size: 1.24rem;
+  }
+
+  .cc-kpi span {
+    font-size: 0.76rem;
+  }
+
+  .cc-kpi small {
+    font-size: 0.68rem;
+  }
+
+  .cc-delta-up {
+    font-size: 0.66rem;
+  }
+
+  .cc-split {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cc-panel-head {
+    padding: 12px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .cc-action-row {
+    padding: 12px 14px;
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .cc-date-col {
+    padding-right: 8px;
+  }
+
+  /* Connected Systems Mobile Accordion — Zero 3-Line Title Squish! */
+  .cc-sys-trigger {
+    padding: 12px 12px;
+    grid-template-columns: 30px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 8px 10px;
+    align-items: start;
+  }
+
+  .cc-sys-logo {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 2px;
+  }
+
+  .cc-sys-main {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .cc-sys-main strong {
+    font-size: 0.88rem;
+  }
+
+  .cc-sys-account {
+    font-size: 0.66rem;
+  }
+
+  .cc-sys-main > span {
+    font-size: 0.76rem;
+    line-height: 1.38;
+  }
+
+  .cc-sys-right {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: space-between;
+    padding-top: 8px;
+    border-top: 1px dashed #ece6dc;
+  }
+
+  .cc-sys-drawer {
+    padding: 12px;
+  }
+
+  .cc-live-metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .cc-lm-cell {
+    padding: 7px 8px;
+  }
+
+  .cc-lm-cell b {
+    font-size: 0.78rem;
+  }
+
+  .cc-drawer-actions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+
+  /* Website & Channels Metrics on Mobile */
+  .cc-tf-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cc-tf-tab {
+    padding: 8px 6px;
+    text-align: center;
+  }
+
+  .cc-chart-panel .cc-panel-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .cc-chart-panel .cc-panel-head h4 {
+    font-size: 0.86rem;
+    line-height: 1.3;
+  }
+
+  .cc-bar-chart {
+    padding: 14px 10px 12px;
+    gap: 6px;
+  }
+
+  .cc-bar-readout b {
+    font-size: 0.66rem;
+  }
+
+  .cc-bar-readout small {
+    font-size: 0.58rem;
+  }
+
+  .cc-bar-track {
+    height: 88px;
+  }
+
+  .cc-bar-label {
+    font-size: 0.64rem;
+  }
+
+  .cc-ch-card {
+    padding: 14px 12px;
+  }
+
+  .cc-ch-mini-stats {
+    gap: 6px;
+  }
+
+  .cc-ch-mini-stats b {
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .cc-page-row {
+    grid-template-columns: minmax(0, 1.15fr) minmax(44px, 0.75fr) 38px;
+    gap: 6px;
+  }
+
+  .cc-msg {
+    max-width: 92%;
+  }
+
+  .cc-chat-form {
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+  }
+
+  .cc-chat-form input {
+    height: 40px;
+    padding: 0 11px;
+    font-size: 0.82rem;
+  }
+
+  .cc-chat-form button {
+    height: 40px;
+    padding: 0 14px;
+    font-size: 0.8rem;
+  }
+}
+
+/* =========================================================================
+   SMALL MOBILE POLISH (<= 640px) — FOLDERS, HERO, CABINET & CLOSING CTA
+   ========================================================================= */
+@media (max-width: 640px) {
+  .header-inner {
+    height: 54px;
+    gap: 12px;
+  }
+
+  .brand-wordmark {
+    font-size: 0.92rem;
+    gap: 8px;
+  }
+
+  .nav-cta {
+    height: 34px;
+    padding: 0 12px;
+    font-size: 0.76rem;
+  }
+
+  .hero-section {
+    padding: 18px 0 34px;
+  }
+
+  .hero-grid {
+    gap: 24px;
+  }
+
+  .hero-copy h1 {
+    margin-top: 12px;
+    font-size: 2.15rem;
+    line-height: 1.05;
+  }
+
+  .hero-lede {
+    margin-top: 14px;
+    font-size: 0.94rem;
+    line-height: 1.56;
+  }
+
+  .hero-buttons {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    justify-content: center;
+    height: 44px;
+  }
+
+  .hero-proof-strip {
+    margin-top: 20px;
+    padding-top: 14px;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .hero-proof-strip > div {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    column-gap: 8px;
+    align-items: baseline;
+  }
+
+  .hero-proof-strip small {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+
+  /* Clean 2x2 Phone Index Rail on Mobile */
+  .index-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .index-tab:nth-child(1),
+  .index-tab:nth-child(2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .index-tab:nth-child(2) {
+    border-right: 0;
+  }
+
+  .section-block {
+    padding: 46px 0;
+  }
+
+  .section-head {
+    margin-bottom: 22px;
+    gap: 12px;
+  }
+
+  /* Single-Row Folder Ear Tabs on Section 01 & Section 03 — NEVER wrap to 2 rows! */
+  .lbl-desktop {
+    display: none;
+  }
+
+  .lbl-mobile {
+    display: inline;
+  }
+
+  .chaos-folder-bar,
+  .proof-folder-tabs-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px;
+    padding-left: 0;
+  }
+
+  .folder-ear-tab {
+    justify-content: center;
+    padding: 8px 6px 7px;
+    font-size: 0.7rem;
+    gap: 5px;
+    white-space: nowrap;
+  }
+
+  .proof-folder-ear {
+    margin-left: 0;
+    font-size: 0.6rem;
+    padding: 7px 10px 6px;
+  }
+
+  .proof-body {
+    padding: 16px 14px;
+  }
+
+  .folder-sheet {
+    padding: 18px 16px;
+  }
+
+  /* Section 05 Physical Filing Cabinet — Clean 2x2 Index Grid Above Sheet (ZERO Overlap/Clipping!) */
+  .cabinet-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    padding: 0;
+    margin-bottom: 10px;
+  }
+
+  .cabinet-folder-tab {
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 4px;
+    padding: 10px 11px;
+    transform: none !important;
+  }
+
+  .cabinet-folder-tab.active {
+    border-color: #d97757;
+    box-shadow: inset 3px 0 0 #d97757;
+  }
+
+  .cabinet-folder-tab strong {
+    font-size: 0.78rem;
+  }
+
+  .cabinet-sheet-head,
+  .cabinet-sheet-body,
+  .cabinet-sheet-foot {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .cabinet-sheet-body {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    gap: 18px;
+  }
+
+  /* Closing CTA — Zero Padding Breach on 390px and narrower */
+  .closing-section {
+    padding: 34px 0 56px;
+  }
+
+  .closing-card {
+    padding: 26px 18px 24px;
+  }
+
+  .closing-actions {
+    width: 100%;
+  }
+
+  .closing-direct {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 10px;
+    font-size: 0.76rem;
+    text-align: center;
+    word-break: break-word;
+  }
+}
