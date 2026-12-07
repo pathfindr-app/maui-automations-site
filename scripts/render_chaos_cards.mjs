@@ -12,6 +12,7 @@ const CARDS = [
   { id: 'website', label: 'Website', sub: 'Update hours', icon: 'M3 5h18v14H3z M3 9h18' },
   { id: 'webmaster', label: 'Webmaster', sub: 'Waiting…', icon: 'M12 6v6l4 2 M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z' },
   { id: 'payments', label: 'Payments', sub: 'Square / Stripe', icon: 'M3 7h18v10H3z M3 11h18' },
+  { id: 'finances', label: 'Finances', sub: 'P&L + Square', icon: 'M3 7h18v10H3z M3 11h18 M12 14h4' },
   { id: 'socials', label: 'Socials', sub: 'Post overdue', icon: 'M4 8h16v11H4z M9 5h6l1 3H8z' },
   { id: 'marketing', label: 'Marketing', sub: 'Ad spend?', icon: 'M4 18l5-6 4 3 7-8 M16 7h4v4' },
   { id: 'taxes', label: 'Taxes', sub: 'Receipts', icon: 'M6 3h12v18l-3-2-3 2-3-2-3 2V3z M9 8h6 M9 12h6' },

@@ -17,7 +17,7 @@ SCREEN_DIR = os.environ.get("SCREEN_DIR", os.path.join(ROOT, "scratch_blender", 
 OUT_DIR = os.environ.get("OUT_DIR", os.path.join(ROOT, "scratch_blender", "cycles_frames"))
 os.makedirs(OUT_DIR, exist_ok=True)
 
-TOTAL_FRAMES = 432
+TOTAL_FRAMES = 576
 FPS = 24
 RES_X = 1080
 RES_Y = 1350
