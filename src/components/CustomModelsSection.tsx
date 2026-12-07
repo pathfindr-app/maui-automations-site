@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { CameraLensIcon } from './BrandIcons'
 
 type ChannelFormat = 'instagram' | 'tiktok' | 'website'
 
@@ -7,6 +8,7 @@ const FORMATS: Record<
   {
     label: string
     ratioClass: string
+    imgPosition: string
     kicker: string
     headline: string
     sub: string
@@ -16,6 +18,7 @@ const FORMATS: Record<
   instagram: {
     label: 'Instagram (4:5)',
     ratioClass: 'fmt-ig',
+    imgPosition: '56% 72%',
     kicker: 'NORTH SHORE MAUI · FRIDAY SPECIAL',
     headline: 'Garlic Shrimp & Fresh Catch',
     sub: 'Grilled to order on butcher paper · Open till 7pm',
@@ -24,17 +27,19 @@ const FORMATS: Record<
   tiktok: {
     label: 'TikTok / Reels (9:16)',
     ratioClass: 'fmt-tt',
+    imgPosition: '58% 76%',
     kicker: 'TODAY AT THE TRUCK',
     headline: 'Fresh Off The Grill',
     sub: 'Real Maui shrimp & tacos · Pull up till 7pm',
-    badge: 'AUTO-FORMATTED REEL',
+    badge: 'AUTO-FORMATTED 9:16',
   },
   website: {
     label: 'Website Banner (16:9)',
     ratioClass: 'fmt-web',
+    imgPosition: '56% 74%',
     kicker: 'NOW SERVING · OPEN 7 DAYS',
     headline: 'Local Garlic Shrimp & Island Fish Tacos',
-    sub: 'Updated straight from one photo & message · 11am–7pm daily',
+    sub: 'Formatted from one photo & one sentence · 11am–7pm daily',
     badge: 'LIVE ON SITE',
   },
 }
@@ -47,16 +52,16 @@ export function CustomModelsSection() {
     <section id="custom-models" className="section-block">
       <div className="section-head">
         <div>
-          <p className="eyebrow">03 · Real Photo, Video &amp; Brand Systems</p>
+          <p className="eyebrow">03 · Experienced Marketers &amp; Real Photography</p>
           <h2>
-            Professional photographers &amp; marketers—<em>automated for your feed.</em>
+            Real photography meets <em>a model trained on your brand.</em>
           </h2>
         </div>
         <p className="section-lede">
-          We bring a real background in professional photography, videography, and marketing—not
-          generic prompt templates. We shoot authentic content for your business, then lock your
-          fonts and layout into a system where <strong>one real photo + one sentence</strong>{' '}
-          outputs ready-to-post assets for Instagram, TikTok, and your website.
+          We’re experienced marketers with a real background in professional photography and
+          videography—that’s what I actually do, ensuring customers get an accurate look at your
+          real business and products. Then we train a controlled brand model on your existing
+          language, fonts, aesthetics, and real photos so every post looks unmistakably yours.
         </p>
       </div>
 
@@ -65,16 +70,16 @@ export function CustomModelsSection() {
         <div className="craft-panel slop-panel">
           <div className="panel-top">
             <div>
-              <span className="panel-tag muted-tag">1-PROMPT “MAKE ME A FOOD TRUCK AD”</span>
-              <h3>Same generic AI slop everyone posts</h3>
+              <span className="panel-tag muted-tag">STANDARD 1-PROMPT FOOD TRUCK AD</span>
+              <h3>Looks identical to every other feed</h3>
             </div>
-            <span className="bad-badge">Forgettable</span>
+            <span className="bad-badge">Generic</span>
           </div>
 
           <div className="slop-photo-card">
             <img
               src="./generated/foodtruck-ai-slop.jpg"
-              alt="Overly glossy generic neon AI food truck image"
+              alt="Generic over-glossy neon AI food truck image"
             />
             <div className="slop-photo-overlay">
               <span className="slop-badge">✨ NOW OPEN! ✨</span>
@@ -85,22 +90,22 @@ export function CustomModelsSection() {
           </div>
 
           <ul className="compare-bullets bad">
-            <li>Plastic-looking AI food &amp; fake neon trucks customers immediately distrust</li>
-            <li>Same cheesy italicized headlines and random fonts as every competitor</li>
+            <li>Ask any generic AI for a food truck ad and it spits out the exact same glossy look</li>
+            <li>Random fonts, cheesy italics, and zero connection to what your actual food looks like</li>
           </ul>
         </div>
 
-        {/* RIGHT: Stay Automatic 1 Photo + 1 Idea -> Instagram, TikTok & Website */}
+        {/* RIGHT: 1 Good Real Picture -> Controlled Brand Model Across Every Platform */}
         <div className="craft-panel custom-brand-panel">
           <div className="panel-top">
             <div>
-              <span className="panel-tag">1 REAL PHOTO + 1 IDEA → EVERY CHANNEL</span>
-              <h3>Your real shoot. Same fonts &amp; layout—every time.</h3>
+              <span className="panel-tag">YOUR CUSTOM-TRAINED BRAND MODEL</span>
+              <h3>Send 1 real photo + your idea → formatted everywhere</h3>
             </div>
-            <span className="good-badge">Photo + Video</span>
+            <span className="good-badge">Controlled</span>
           </div>
 
-          <div className="format-switcher" role="tablist" aria-label="Preview multi-channel output formats">
+          <div className="format-switcher" role="tablist" aria-label="Preview multi-channel formats">
             {(Object.keys(FORMATS) as ChannelFormat[]).map((key) => (
               <button
                 key={key}
@@ -119,7 +124,8 @@ export function CustomModelsSection() {
             <div className="branded-post-media">
               <img
                 src="./generated/foodtruck-real-shoot.jpg"
-                alt="Authentic editorial Maui food truck photography of grilled garlic shrimp and fish tacos"
+                alt="Real editorial Maui food truck photo of grilled garlic shrimp and fish tacos"
+                style={{ objectPosition: active.imgPosition }}
               />
               <span className="bp-corner-mark">{active.badge}</span>
             </div>
@@ -133,10 +139,18 @@ export function CustomModelsSection() {
             </div>
           </div>
 
-          <ul className="compare-bullets good">
-            <li>We shoot real photo &amp; video on-site—or brand the quick snaps you text us</li>
-            <li>Auto-formats consistently for Instagram, TikTok/Reels, Google &amp; your website</li>
-          </ul>
+          {/* Practical Quick Composition Guide for Owners (Food Trucks / Nurseries / Shops) */}
+          <div className="comp-guide-strip">
+            <div className="comp-guide-head">
+              <CameraLensIcon size={16} />
+              <strong>Quick Shoot Guide — take a clean photo &amp; your agent handles the rest</strong>
+            </div>
+            <div className="comp-guide-steps">
+              <span><b>01</b> Use natural shade or window light</span>
+              <span><b>02</b> Shoot slightly above eye-level on the dish</span>
+              <span><b>03</b> Leave breathing room for headlines</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

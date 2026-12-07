@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 
 const PHASES = [
-  { id: 0, code: '01', label: 'Daily Disruptions', time: 1.5 },
-  { id: 1, code: '02', label: 'Snapping Into Order', time: 4.5 },
-  { id: 2, code: '03', label: 'One Calm Chat', time: 6.8 },
+  { id: 0, code: '01', label: 'Busywork Hits', time: 1.15 },
+  { id: 1, code: '02', label: 'Bot Steps In', time: 5.2 },
+  { id: 2, code: '03', label: 'Tasks Knocked Out', time: 7.4 },
 ]
 
 export function ChaosToOrderSection() {
@@ -15,8 +15,8 @@ export function ChaosToOrderSection() {
     if (!vid) return
     const onTime = () => {
       const t = vid.currentTime
-      if (t < 3.6 || t > 9.3) setPhase(0)
-      else if (t < 5.6) setPhase(1)
+      if (t < 4.5 || t > 11.1) setPhase(0)
+      else if (t < 6.0) setPhase(1)
       else setPhase(2)
     }
     vid.addEventListener('timeupdate', onTime)
@@ -36,15 +36,15 @@ export function ChaosToOrderSection() {
     <section id="chaos-to-order" className="section-block">
       <div className="section-head">
         <div>
-          <p className="eyebrow">01 · Scattered Chaos → One Calm System</p>
+          <p className="eyebrow">01 · From Disrupted to Done</p>
           <h2>
-            Every ping disrupting your day, <em>organized behind one chat.</em>
+            Stop getting hit by busywork. <em>Let your system knock it out.</em>
           </h2>
         </div>
         <p className="section-lede">
-          Email, website edits, webmasters, payments, socials, ads, taxes, staff scheduling, and
-          inventory shouldn’t pull you away from your actual work every ten minutes. We pull them
-          all into one quiet place—say what you need, and it’s done.
+          Every ping—hours updates, social posts, staff call-offs, reviews, ads, and logins—pulls
+          you out of real work. Your Stay Automatic companion steps in, organizes the noise, and
+          actually clears the tasks for you.
         </p>
       </div>
 
@@ -59,7 +59,7 @@ export function ChaosToOrderSection() {
             playsInline
             preload="auto"
             poster="./video/stay-automatic-chaos-order-poster.jpg"
-            aria-label="3D Blender animation showing scattered business tasks disrupting a business owner, then organizing cleanly into one central chat system"
+            aria-label="3D Blender Cycles animation of floating glass tasks bouncing off a business owner's head, then a helper bot stepping in to knock each task out"
           >
             <source src="./video/stay-automatic-chaos-order.webm" type="video/webm" />
             <source src="./video/stay-automatic-chaos-order.mp4" type="video/mp4" />
