@@ -6224,9 +6224,13 @@ ol {
   }
 
   .cc-mobile-top .cc-brand-title {
-    font-size: 0.86rem;
+    font-size: 0.84rem;
     gap: 6px;
     min-width: 0;
+  }
+
+  .cc-mobile-top .cc-brand-title strong {
+    white-space: nowrap;
   }
 
   .cc-mobile-client {
