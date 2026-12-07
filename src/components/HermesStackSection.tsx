@@ -1,68 +1,75 @@
 import { useState } from 'react'
-import {
-  ChatPulseIcon,
-  LayersStackIcon,
-  SparkStarIcon,
-  VaultKeyIcon,
-} from './BrandIcons'
+import { MerlinEmblem } from './RealBrandLogos'
 
 type HarnessKey = 'skills' | 'models' | 'agents' | 'lock'
 
 const HARNESS_FEATURES: {
   id: HarnessKey
+  tabCode: string
   label: string
-  tagline: string
+  dossierId: string
   headline: string
   copy: string
   highlights: string[]
-  icon: 'spark' | 'layers' | 'chat' | 'vault'
+  diagramCaption: string
 }[] = [
   {
     id: 'skills',
+    tabCode: '01',
     label: 'Automatic Skills',
-    tagline: 'HERMES CUSTOM HARNESS',
-    headline: 'Your routines become reusable skills your system never forgets.',
-    copy: 'Every time you approve a website update, a weekend promo layout, or a shift coverage text, your custom harness remembers your exact rules, tone, and formatting—turning repeat work into one-tap skills.',
-    highlights: ['Learns your brand copy & voice', 'Exact approval gates before anything publishes', 'Zero prompt re-typing for you or staff'],
-    icon: 'spark',
+    dossierId: 'MERLIN // DOSSIER 01 — REUSABLE SKILLS',
+    headline: 'Your routines become reusable skills Merlin never forgets.',
+    copy: 'Every time you approve a website update, a weekly financial & inventory check, a brand layout, or a shift coverage text, Merlin encodes your exact rules, voice, and guardrails—turning repeat work into one-tap skills.',
+    highlights: [
+      'Remembers your exact brand copy, fonts & approval rules',
+      'Human-in-the-loop tap before anything publishes or orders',
+      'Zero prompt re-typing for you or your managers',
+    ],
+    diagramCaption: 'APPROVAL → SKILL FILE → 1-TAP REPEAT EXECUTION',
   },
   {
     id: 'models',
-    label: 'Any Model — Even Local',
-    tagline: 'MODEL FREEDOM & PRIVACY',
+    tabCode: '02',
+    label: 'Any Model (Even Local)',
+    dossierId: 'MERLIN // DOSSIER 02 — MODEL FREEDOM',
     headline: 'Swap frontier models anytime—or run private local models on your own gear.',
-    copy: 'AI changes every month. Because we build your own custom harness on the Hermes stack, you are never trapped inside one company’s app. Plug in Claude, Gemini, OpenAI, or local open-weight models seamlessly.',
-    highlights: ['Swap in better models without rebuilding tools', 'Optional local models for total data privacy', 'No single-vendor lock-in'],
-    icon: 'layers',
+    copy: 'AI improves every month. Because Merlin runs on your own custom Hermes harness, you are never trapped inside one company’s app. Route tasks to Claude, Gemini, OpenAI, or private local open-weight models seamlessly.',
+    highlights: [
+      'Upgrade to better models without rebuilding a single workflow',
+      'Optional local models for private financials & customer data',
+      'Zero single-vendor lock-in or surprise subscription traps',
+    ],
+    diagramCaption: 'MERLIN HARNESS → CLAUDE / GEMINI / OPENAI / LOCAL GPU',
   },
   {
     id: 'agents',
-    label: 'Agent-to-Agent Teamwork',
-    tagline: 'MULTI-AGENT COORDINATION',
-    headline: 'One chat for you—specialized agents working together behind it.',
-    copy: 'You talk to one Business Manager. Underneath, your custom harness coordinates specialized agents for website edits, multi-platform social formatting, review monitoring, ads, and team scheduling.',
-    highlights: ['Marketing agent formats IG, TikTok & Web', 'Ops agent tracks schedule & coverage', 'Everything reports back to one thread'],
-    icon: 'chat',
+    tabCode: '03',
+    label: 'Agent Teamwork',
+    dossierId: 'MERLIN // DOSSIER 03 — MULTI-AGENT COORDINATION',
+    headline: 'One calm chat for you—specialized agents coordinating underneath.',
+    copy: 'You only ever message Merlin. Behind the scenes, your harness coordinates specialized sub-agents for website deploys, Square & Stripe financial digests, multi-platform social framing, reviews, and staff scheduling.',
+    highlights: [
+      'Brand agent formats real photos for IG, TikTok & Website',
+      'Finance & inventory agent watches Square, Stripe & stock levels',
+      'Ops agent handles shift call-offs and reports back in one thread',
+    ],
+    diagramCaption: 'ONE MERLIN THREAD ↔ WEB · BRAND · FINANCE · STAFF AGENTS',
   },
   {
     id: 'lock',
-    label: 'Version-Locked Stability',
-    tagline: 'ZERO SILENT BREAKAGE',
-    headline: 'Lock what works so provider tweaks or throttling never disrupt your week.',
-    copy: 'Big AI platforms silently tweak behavior, tighten rules, or throttle intelligence overnight. Your harness lets us pin critical workflows to an exact tested version so Tuesday morning works just like last month.',
-    highlights: ['Pinned model versions for production flows', 'Insulated from surprise provider changes', 'Full audit trail of every action taken'],
-    icon: 'vault',
+    tabCode: '04',
+    label: 'Version-Locked',
+    dossierId: 'MERLIN // DOSSIER 04 — ZERO SILENT BREAKAGE',
+    headline: 'Pin what works so overnight provider tweaks never break your week.',
+    copy: 'Big AI platforms silently tweak behavior, tighten rules, or throttle quality overnight. Your Merlin harness pins mission-critical workflows to an exact tested version so Tuesday morning works identically to last month.',
+    highlights: [
+      'Pinned model & tool versions for production operations',
+      'Insulated from surprise provider updates or throttling',
+      'Full readable audit log of every action Merlin takes',
+    ],
+    diagramCaption: 'PRODUCTION WORKFLOWS PINNED · FULL AUDIT LEDGER',
   },
 ]
-
-function HarnessIcon({ kind }: { kind: 'spark' | 'layers' | 'chat' | 'vault' }) {
-  switch (kind) {
-    case 'spark': return <SparkStarIcon size={18} />
-    case 'layers': return <LayersStackIcon size={18} />
-    case 'chat': return <ChatPulseIcon size={18} />
-    case 'vault': return <VaultKeyIcon size={18} />
-  }
-}
 
 export function HermesStackSection() {
   const [selected, setSelected] = useState<HarnessKey>('skills')
@@ -72,58 +79,74 @@ export function HermesStackSection() {
     <section id="hermes-stack" className="section-block">
       <div className="section-head compact-head">
         <div>
-          <p className="eyebrow">05 · Your Own Custom AI Harness</p>
+          <p className="eyebrow">05 // INSIDE MERLIN · YOUR CUSTOM AI HARNESS</p>
           <h2>
             Built for how AI actually evolves—<em>not taped to one chatbot.</em>
           </h2>
         </div>
         <p className="section-lede">
-          Under the hood, we build every client their own custom Hermes harness: automatic skills,
-          swappable cloud or local models, and agents that talk to each other behind one simple
-          chat.
+          Under the hood, Merlin runs on your own custom Hermes harness: automatic skills, swappable
+          cloud or local models, and agents that work together behind one calm interface.
         </p>
       </div>
 
-      {/* Warm Claude-Inspired Editorial Feature Explorer (zero boxy flowcharts!) */}
-      <div className="harness-editorial">
-        <div className="harness-tabs" role="tablist" aria-label="Custom AI harness capabilities">
-          {HARNESS_FEATURES.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              role="tab"
-              aria-selected={selected === item.id}
-              className={`harness-tab ${selected === item.id ? 'active' : ''}`}
-              onClick={() => setSelected(item.id)}
-            >
-              <span className="harness-tab-icon">
-                <HarnessIcon kind={item.icon} />
-              </span>
-              <strong>{item.label}</strong>
-            </button>
-          ))}
+      {/* Physical Studio Filing Cabinet — Real Protruding Folder Tabs */}
+      <div className="merlin-cabinet">
+        <div className="cabinet-tabs" role="tablist" aria-label="Merlin harness architecture dossiers">
+          {HARNESS_FEATURES.map((item) => {
+            const isSelected = selected === item.id
+            return (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={isSelected}
+                className={`cabinet-folder-tab ${isSelected ? 'active' : ''}`}
+                onClick={() => setSelected(item.id)}
+              >
+                <span className="cab-num">TAB {item.tabCode}</span>
+                <strong>{item.label}</strong>
+              </button>
+            )
+          })}
         </div>
 
-        <div className="harness-stage" key={active.id}>
-          <div className="harness-stage-top">
-            <span className="harness-kicker">{active.tagline}</span>
-            <div className="harness-logos">
+        <div className="cabinet-sheet" key={active.id}>
+          <div className="cabinet-sheet-head">
+            <div className="cabinet-id-block">
+              <MerlinEmblem size={20} />
+              <span>{active.dossierId}</span>
+            </div>
+            <div className="cabinet-logos">
               <img src="./logos/hermes-agent.svg" alt="Hermes" title="Hermes Harness" />
               <img src="./logos/anthropic.svg" alt="Claude" title="Claude" />
               <img src="./logos/openai.svg" alt="OpenAI" title="OpenAI" />
-              <span className="harness-local-pill">Local Models</span>
+              <span className="cabinet-local-stamp">LOCAL MODELS</span>
             </div>
           </div>
 
-          <h3>{active.headline}</h3>
-          <p>{active.copy}</p>
+          <div className="cabinet-sheet-body">
+            <div className="cabinet-main-copy">
+              <h3>{active.headline}</h3>
+              <p>{active.copy}</p>
+            </div>
 
-          <div className="harness-highlights">
-            {active.highlights.map((h) => (
-              <div key={h} className="harness-hl-chip">
-                <span>✓</span> {h}
-              </div>
-            ))}
+            <div className="cabinet-checklist">
+              <span className="cabinet-list-label">SPECIFICATION NOTES</span>
+              <ul>
+                {active.highlights.map((h, i) => (
+                  <li key={h}>
+                    <b>0{i + 1}</b>
+                    <span>{h}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="cabinet-sheet-foot">
+            <span className="cabinet-diagram-line">{active.diagramCaption}</span>
+            <span className="cabinet-rev">MERLIN // REV 2.4 · OWNED BY CLIENT</span>
           </div>
         </div>
       </div>

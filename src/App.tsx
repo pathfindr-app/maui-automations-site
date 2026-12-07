@@ -4,6 +4,7 @@ import { HermesStackSection } from './components/HermesStackSection'
 import { MissionControlSection } from './components/MissionControlSection'
 import { OperationsGridSection } from './components/OperationsGridSection'
 import { PhoneStage } from './components/PhoneStage'
+import { MerlinEmblem } from './components/RealBrandLogos'
 
 function App() {
   const contactEmail = 'kylericketts@protonmail.com'
@@ -11,11 +12,13 @@ function App() {
 
   return (
     <div className="site-root">
-      {/* Ultra-Minimal Header */}
+      {/* Ultra-Minimal Architectural Header */}
       <header className="site-header">
         <div className="container header-inner">
           <a href="#top" className="brand-wordmark" aria-label="Stay Automatic home">
-            <span className="brand-mark" aria-hidden="true" />
+            <span className="brand-mark-emblem" aria-hidden="true">
+              <MerlinEmblem size={18} />
+            </span>
             <span>Stay</span> Automatic
           </a>
 
@@ -24,7 +27,7 @@ function App() {
               href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
               className="nav-cta"
             >
-              Book a Walkthrough
+              Book a Walkthrough <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
@@ -36,8 +39,8 @@ function App() {
           <div className="container hero-grid">
             <div className="hero-copy">
               <div className="hero-kicker">
-                <span className="kicker-dot" aria-hidden="true" />
-                Websites · Real Photography · Business Operations
+                <span className="kicker-rule" aria-hidden="true" />
+                <span>00 // WEBSITES · REAL PHOTOGRAPHY · MERLIN AI</span>
               </div>
 
               <h1>
@@ -45,9 +48,10 @@ function App() {
               </h1>
 
               <p className="hero-lede">
-                We build your website and give you one simple Business Manager with full control
-                over it—connecting your hours, real photography, social media, staff scheduling,
-                reviews, and logins into a single calm interface with direct local support.
+                We build your website and pair it with <strong>Merlin</strong>—your single Business
+                Manager connecting website updates, Square &amp; Stripe finances, inventory alerts,
+                real photography, social media, and staff scheduling into one calm interface with
+                direct local support.
               </p>
 
               <div className="hero-buttons">
@@ -58,20 +62,23 @@ function App() {
                   Book a Walkthrough <span>→</span>
                 </a>
                 <a href="#mission-control" className="btn-secondary">
-                  Explore Live Dashboard
+                  Explore Merlin Dashboard
                 </a>
               </div>
 
               <div className="hero-proof-strip">
                 <div>
+                  <small>01</small>
                   <strong>One central home</strong>
-                  <span>Website, socials, staff, reviews &amp; logins organized together</span>
+                  <span>Website, finances, inventory, socials &amp; staff together</span>
                 </div>
                 <div>
+                  <small>02</small>
                   <strong>Real photo &amp; brand</strong>
-                  <span>Professional shoots + custom-trained brand layouts</span>
+                  <span>On-site shoots + custom-trained brand layout model</span>
                 </div>
                 <div>
+                  <small>03</small>
                   <strong>Direct support</strong>
                   <span>Small client roster—work directly with who built it</span>
                 </div>
@@ -93,31 +100,36 @@ function App() {
           <HermesStackSection />
         </div>
 
-        {/* CLOSING CTA */}
+        {/* CLOSING CTA — Studio Dossier Card */}
         <section className="closing-section">
           <div className="container closing-card">
-            <div>
-              <p className="eyebrow">Small Roster · Built on Maui</p>
-              <h2>
-                Less busywork. Lower stress. <em>Everything organized in one place.</em>
-              </h2>
-              <p className="closing-sub">
-                We partner directly with a small roster of business owners we align with—handling
-                your website, real photography, branding, and custom AI harness with direct personal
-                support from day one.
-              </p>
+            <div className="closing-tab" aria-hidden="true">
+              FILE // NEW PARTNER INQUIRY
             </div>
-            <div className="closing-actions">
-              <a
-                href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
-                className="btn-primary"
-              >
-                Book a 20-minute Walkthrough <span>→</span>
-              </a>
-              <div className="closing-direct">
-                <a href="tel:8082507337">{contactPhone}</a>
-                <span>·</span>
-                <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+            <div className="closing-grid">
+              <div>
+                <p className="eyebrow">Small Roster · Built on Maui</p>
+                <h2>
+                  Less busywork. Lower stress. <em>Everything organized under Merlin.</em>
+                </h2>
+                <p className="closing-sub">
+                  We partner directly with a small roster of business owners we align with—handling
+                  your website, real photography, branding, and custom Merlin setup with personal
+                  support from day one.
+                </p>
+              </div>
+              <div className="closing-actions">
+                <a
+                  href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
+                  className="btn-primary"
+                >
+                  Book a 20-minute Walkthrough <span>→</span>
+                </a>
+                <div className="closing-direct">
+                  <a href="tel:8082507337">{contactPhone}</a>
+                  <span>/</span>
+                  <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+                </div>
               </div>
             </div>
           </div>
@@ -127,7 +139,7 @@ function App() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <span>© {new Date().getFullYear()} Stay Automatic</span>
-          <span>Websites · Real Photography · Custom Hermes Harness</span>
+          <span>Websites · Real Photography · Merlin Business Operations</span>
         </div>
       </footer>
     </div>

@@ -1,11 +1,11 @@
 import { useState } from 'react'
-import { CameraLensIcon } from './BrandIcons'
 
 type ChannelFormat = 'instagram' | 'tiktok' | 'website'
 
 const FORMATS: Record<
   ChannelFormat,
   {
+    code: string
     label: string
     ratioClass: string
     imgPosition: string
@@ -16,7 +16,8 @@ const FORMATS: Record<
   }
 > = {
   instagram: {
-    label: 'Instagram (4:5)',
+    code: '01',
+    label: 'Instagram 4:5',
     ratioClass: 'fmt-ig',
     imgPosition: '56% 72%',
     kicker: 'NORTH SHORE MAUI · FRIDAY SPECIAL',
@@ -25,16 +26,18 @@ const FORMATS: Record<
     badge: 'NORTH SHORE SHRIMP CO.',
   },
   tiktok: {
-    label: 'TikTok / Reels (9:16)',
+    code: '02',
+    label: 'TikTok 9:16',
     ratioClass: 'fmt-tt',
     imgPosition: '58% 76%',
     kicker: 'TODAY AT THE TRUCK',
     headline: 'Fresh Off The Grill',
     sub: 'Real Maui shrimp & tacos · Pull up till 7pm',
-    badge: 'AUTO-FORMATTED 9:16',
+    badge: 'AUTO-FRAMED 9:16',
   },
   website: {
-    label: 'Website Banner (16:9)',
+    code: '03',
+    label: 'Website 16:9',
     ratioClass: 'fmt-web',
     imgPosition: '56% 74%',
     kicker: 'NOW SERVING · OPEN 7 DAYS',
@@ -52,7 +55,7 @@ export function CustomModelsSection() {
     <section id="custom-models" className="section-block">
       <div className="section-head">
         <div>
-          <p className="eyebrow">03 · Experienced Marketers &amp; Real Photography</p>
+          <p className="eyebrow">03 // EXPERIENCED MARKETERS &amp; REAL PHOTOGRAPHY</p>
           <h2>
             Real photography meets <em>a model trained on your brand.</em>
           </h2>
@@ -66,89 +69,107 @@ export function CustomModelsSection() {
       </div>
 
       <div className="brand-compare-grid">
-        {/* LEFT: Generic 1-Prompt Food Truck AI Ad */}
-        <div className="craft-panel slop-panel">
-          <div className="panel-top">
-            <div>
-              <span className="panel-tag muted-tag">STANDARD 1-PROMPT FOOD TRUCK AD</span>
-              <h3>Looks identical to every other feed</h3>
-            </div>
-            <span className="bad-badge">Generic</span>
+        {/* LEFT: Generic 1-Prompt Food Truck AI Ad — Editorial Proof Sheet */}
+        <div className="proof-folder slop-panel">
+          <div className="proof-folder-ear muted-ear">
+            <span>EXHIBIT A // STANDARD 1-PROMPT AI</span>
           </div>
-
-          <div className="slop-photo-card">
-            <img
-              src="./generated/foodtruck-ai-slop.jpg"
-              alt="Generic over-glossy neon AI food truck image"
-            />
-            <div className="slop-photo-overlay">
-              <span className="slop-badge">✨ NOW OPEN! ✨</span>
-              <p className="slop-headline">
-                <em>Taste the Magic of Street Food Tonight!</em>
-              </p>
+          <div className="proof-body">
+            <div className="panel-top">
+              <div>
+                <h3>Looks identical to every other feed</h3>
+              </div>
+              <span className="stamp-mark stamp-bad">GENERIC</span>
             </div>
-          </div>
 
-          <ul className="compare-bullets bad">
-            <li>Ask any generic AI for a food truck ad and it spits out the exact same glossy look</li>
-            <li>Random fonts, cheesy italics, and zero connection to what your actual food looks like</li>
-          </ul>
+            <div className="slop-photo-card">
+              <img
+                src="./generated/foodtruck-ai-slop.jpg"
+                alt="Generic over-glossy neon AI food truck image"
+              />
+              <div className="slop-photo-overlay">
+                <span className="slop-badge">✨ NOW OPEN! ✨</span>
+                <p className="slop-headline">
+                  <em>Taste the Magic of Street Food Tonight!</em>
+                </p>
+              </div>
+            </div>
+
+            <ul className="compare-bullets bad">
+              <li>Ask any generic AI for a food truck ad and it spits out the exact same glossy look</li>
+              <li>Random fonts, cheesy italics, and zero connection to what your actual food looks like</li>
+            </ul>
+          </div>
         </div>
 
         {/* RIGHT: 1 Good Real Picture -> Controlled Brand Model Across Every Platform */}
-        <div className="craft-panel custom-brand-panel">
-          <div className="panel-top">
-            <div>
-              <span className="panel-tag">YOUR CUSTOM-TRAINED BRAND MODEL</span>
-              <h3>Send 1 real photo + your idea → formatted everywhere</h3>
-            </div>
-            <span className="good-badge">Controlled</span>
-          </div>
-
-          <div className="format-switcher" role="tablist" aria-label="Preview multi-channel formats">
+        <div className="proof-folder custom-brand-panel">
+          <div className="proof-folder-tabs-row" role="tablist" aria-label="Preview multi-channel formats">
             {(Object.keys(FORMATS) as ChannelFormat[]).map((key) => (
               <button
                 key={key}
                 type="button"
                 role="tab"
                 aria-selected={format === key}
-                className={`variant-chip ${format === key ? 'active' : ''}`}
+                className={`folder-ear-tab ${format === key ? 'active' : ''}`}
                 onClick={() => setFormat(key)}
               >
-                {FORMATS[key].label}
+                <span className="ear-code">{FORMATS[key].code}</span>
+                <span>{FORMATS[key].label}</span>
               </button>
             ))}
           </div>
 
-          <div className={`branded-post-frame ${active.ratioClass}`}>
-            <div className="branded-post-media">
-              <img
-                src="./generated/foodtruck-real-shoot.jpg"
-                alt="Real editorial Maui food truck photo of grilled garlic shrimp and fish tacos"
-                style={{ objectPosition: active.imgPosition }}
-              />
-              <span className="bp-corner-mark">{active.badge}</span>
-            </div>
-            <div className="branded-post-bar">
+          <div className="proof-body">
+            <div className="panel-top">
               <div>
-                <span className="bp-kicker">{active.kicker}</span>
-                <h4>{active.headline}</h4>
-                <p>{active.sub}</p>
+                <h3>Send 1 real photo + your idea → formatted everywhere</h3>
               </div>
-              <span className="bp-index">LOCKED</span>
+              <span className="stamp-mark stamp-good">LOCKED BRAND</span>
             </div>
-          </div>
 
-          {/* Practical Quick Composition Guide for Owners (Food Trucks / Nurseries / Shops) */}
-          <div className="comp-guide-strip">
-            <div className="comp-guide-head">
-              <CameraLensIcon size={16} />
-              <strong>Quick Shoot Guide — take a clean photo &amp; your agent handles the rest</strong>
+            <div className={`branded-post-frame ${active.ratioClass}`}>
+              <div className="branded-post-media">
+                <img
+                  src="./generated/foodtruck-real-shoot.jpg"
+                  alt="Real editorial Maui food truck photo of grilled garlic shrimp and fish tacos"
+                  style={{ objectPosition: active.imgPosition }}
+                />
+                <span className="bp-corner-mark">{active.badge}</span>
+              </div>
+              <div className="branded-post-bar">
+                <div>
+                  <span className="bp-kicker">{active.kicker}</span>
+                  <h4>{active.headline}</h4>
+                  <p>{active.sub}</p>
+                </div>
+                <span className="bp-index">LOCKED</span>
+              </div>
             </div>
-            <div className="comp-guide-steps">
-              <span><b>01</b> Use natural shade or window light</span>
-              <span><b>02</b> Shoot slightly above eye-level on the dish</span>
-              <span><b>03</b> Leave breathing room for headlines</span>
+
+            {/* Photographer's Viewfinder Reference Card */}
+            <div className="shoot-field-card">
+              <div className="shoot-field-head">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+                  <path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <strong>QUICK SHOOT FIELD CARD — snap a clean shot &amp; Merlin does the rest</strong>
+              </div>
+              <div className="shoot-field-grid">
+                <div>
+                  <b>01.</b>
+                  <span>Use open shade or window light</span>
+                </div>
+                <div>
+                  <b>02.</b>
+                  <span>Shoot 30° above the dish or product</span>
+                </div>
+                <div>
+                  <b>03.</b>
+                  <span>Leave breathing room for headlines</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
