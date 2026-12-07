@@ -3964,7 +3964,7 @@ ol {
 
 .cc-toast {
   position: absolute;
-  top: 16px;
+  bottom: 18px;
   right: 24px;
   z-index: 10;
   padding: 9px 15px;
