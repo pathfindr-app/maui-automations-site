@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <title>Client Pitches — Stay Automatic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #e8e9e6;
+        --surface: #f4f5f2;
+        --ink: #121512;
+        --muted: #525852;
+        --line: #cfd3cc;
+        --dark: #112116;
+        --accent: #d4f34a;
+        --terra: #c64627;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        background: var(--surface);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 64px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        font-size: 15px;
+        letter-spacing: -0.01em;
+      }
+
+      .brand-square {
+        width: 10px;
+        height: 10px;
+        background: var(--dark);
+        display: inline-block;
+      }
+
+      .status-tag {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--muted);
+        border: 1px solid var(--line);
+        padding: 5px 10px;
+        background: var(--bg);
+      }
+
+      main {
+        padding: 48px 0 80px;
+      }
+
+      .eyebrow {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 12px;
+      }
+
+      h1 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(30px, 4.5vw, 46px);
+        line-height: 1.06;
+        letter-spacing: -0.03em;
+        margin: 0 0 14px;
+      }
+
+      .lede {
+        max-width: 620px;
+        font-size: 16px;
+        line-height: 1.55;
+        color: var(--muted);
+        margin: 0 0 40px;
+      }
+
+      .pitch-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .pitch-card {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        overflow: hidden;
+      }
+
+      .pitch-media {
+        position: relative;
+        min-height: 320px;
+        background: var(--dark);
+        overflow: hidden;
+      }
+
+      .pitch-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .pitch-media-label {
+        position: absolute;
+        left: 16px;
+        bottom: 16px;
+        background: rgba(17, 33, 22, 0.9);
+        color: #f4f5f0;
+        padding: 8px 12px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .pitch-body {
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .pitch-meta {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--terra);
+        margin: 0 0 8px;
+      }
+
+      .pitch-body h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 26px;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        margin: 0 0 10px;
+      }
+
+      .pitch-desc {
+        font-size: 14.5px;
+        line-height: 1.6;
+        color: var(--muted);
+        margin: 0 0 18px;
+      }
+
+      .data-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .data-list li {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 9px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 13px;
+      }
+
+      .data-list span {
+        color: var(--muted);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+
+      .data-list strong {
+        text-align: right;
+        font-weight: 600;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 4px;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: var(--dark);
+        color: #f4f5f0;
+        padding: 12px 18px;
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        border: 1px solid var(--dark);
+        transition: background 150ms ease, color 150ms ease;
+      }
+
+      .btn-primary:hover {
+        background: var(--accent);
+        color: var(--dark);
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: transparent;
+        color: var(--ink);
+        padding: 12px 16px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 12px;
+        border: 1px solid var(--line);
+        cursor: pointer;
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--ink);
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 24px 0;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        color: var(--muted);
+      }
+
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      @media (max-width: 820px) {
+        .pitch-card {
+          grid-template-columns: 1fr;
+        }
+        .pitch-media {
+          min-height: 220px;
+        }
+        .pitch-body {
+          padding: 20px;
+        }
+        .data-list li {
+          flex-direction: column;
+          gap: 2px;
+        }
+        .data-list strong {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap header-inner">
+        <a href="../" class="brand">
+          <span class="brand-square" aria-hidden="true"></span>
+          <span>Stay Automatic</span>
+        </a>
+        <span class="status-tag">Unlisted · Client Demos</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <p class="eyebrow">Stay Automatic · Private Demo Directory</p>
+        <h1>Customer Pitch Demos</h1>
+        <p class="lede">
+          Direct-link prototypes prepared for Maui client walkthroughs. This page is excluded from
+          navigation and search indexing.
+        </p>
+
+        <div class="pitch-grid">
+          <article class="pitch-card">
+            <div class="pitch-media">
+              <img
+                src="./kihana-nursery/img/hero-shadehouse.jpg"
+                onerror="this.src='./kihana-nursery/img/monstera-bench.jpg'"
+                alt="Kīhana Nursery Maui shade-house preview"
+              />
+              <span class="pitch-media-label">Ready for Walkthrough · Desktop &amp; Mobile</span>
+            </div>
+
+            <div class="pitch-body">
+              <div>
+                <p class="pitch-meta">South Maui · Nursery &amp; Landscape Supply</p>
+                <h2>Kīhana Nursery &amp; Landscape Supply</h2>
+                <p class="pitch-desc">
+                  Interactive 3D bench showcase, searchable South Maui plant and supply catalog
+                  (natives, palms, tropicals, irrigation, soil &amp; rock), and a live Pro Desk
+                  pull-list builder pre-loaded with verified data from kihanamaui.com.
+                </p>
+
+                <ul class="data-list">
+                  <li>
+                    <span>Address</span>
+                    <strong>1746 South Kīhei Rd, Kīhei, HI 96753</strong>
+                  </li>
+                  <li>
+                    <span>Hours (7 Days)</span>
+                    <strong>Mon–Fri 7:30a–4:30p · Sat–Sun 10a–4p</strong>
+                  </li>
+                  <li>
+                    <span>Phone &amp; Text</span>
+                    <strong>(808) 500-0970 · info@kihanamaui.com</strong>
+                  </li>
+                  <li>
+                    <span>Demo Route</span>
+                    <strong>/pitches/kihana-nursery/</strong>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="actions">
+                <a class="btn-primary" href="./kihana-nursery/">Open Customer Demo →</a>
+                <button
+                  type="button"
+                  class="btn-secondary"
+                  id="copy-kihana-url"
+                  data-path="/pitches/kihana-nursery/"
+                >
+                  Copy Direct Demo Link
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <span>Stay Automatic · Unlisted Pitch Index (noindex)</span>
+        <a href="../">Back to stayautomatic.com →</a>
+      </div>
+    </footer>
+
+    <script>
+      const copyBtn = document.getElementById('copy-kihana-url')
+      if (copyBtn) {
+        copyBtn.addEventListener('click', async () => {
+          const url = 'https://stayautomatic.com' + copyBtn.dataset.path
+          try {
+            await navigator.clipboard.writeText(url)
+            copyBtn.textContent = 'Copied: ' + url
+            setTimeout(() => {
+              copyBtn.textContent = 'Copy Direct Demo Link'
+            }, 2400)
+          } catch {
+            window.prompt('Copy demo link:', url)
+          }
+        })
+      }
+    </script>
+  </body>
+</html>
