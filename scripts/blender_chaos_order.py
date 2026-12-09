@@ -500,7 +500,7 @@ def build_merlin_pixel_matched_bot():
     pulse.location = (0.0, 0.5, -3.0)
 
     # High-five celebratory starburst orb that pops between hands at finale!
-    hf_burst = make_sphere_centered("HighFiveStarBurst", 0.085, (1.0, 1.0, 1.0), mat_gold_glow, segs=20, rings=14)
+    hf_burst = make_sphere_centered("HighFiveStarBurst", 0.052, (1.0, 1.0, 1.0), mat_gold_glow, segs=20, rings=14)
     hf_burst.location = (0.0, 0.5, -3.0)
 
     return bot_rig, arm_l_pivot, arm_r_pivot, wand_pivot, pulse, hf_burst
@@ -575,14 +575,14 @@ def build_glass_task_cards():
         chk_rig.scale = (0.01, 0.01, 0.01)
         chk_rig.parent = crig
 
-        c1 = make_rounded_slab(f"ChkA_{cid}", 0.12, 0.036, 0.024, bevel=0.006, mat=mat_check)
-        c1.location = (-0.065, 0.0, -0.015)
-        c1.rotation_euler = Euler((0.0, math.radians(-45), 0.0), "XYZ")
+        c1 = make_rounded_slab(f"ChkA_{cid}", 0.11, 0.034, 0.024, bevel=0.006, mat=mat_check)
+        c1.location = (-0.070, 0.0, -0.022)
+        c1.rotation_euler = Euler((0.0, math.radians(45), 0.0), "XYZ")
         c1.parent = chk_rig
 
-        c2 = make_rounded_slab(f"ChkB_{cid}", 0.24, 0.036, 0.024, bevel=0.006, mat=mat_check)
-        c2.location = (0.055, 0.0, 0.025)
-        c2.rotation_euler = Euler((0.0, math.radians(45), 0.0), "XYZ")
+        c2 = make_rounded_slab(f"ChkB_{cid}", 0.22, 0.034, 0.024, bevel=0.006, mat=mat_check)
+        c2.location = (0.032, 0.0, 0.018)
+        c2.rotation_euler = Euler((0.0, math.radians(-45), 0.0), "XYZ")
         c2.parent = chk_rig
 
         cards.append((idx, cid, crig, bmat, chk_rig))
@@ -729,11 +729,11 @@ def animate_scene(
         head_pivot.keyframe_insert("rotation_euler", frame=f)
 
         for bi, brow in enumerate(brows):
-            # Inner down = angry/frustrated; inner up = cheerful!
-            sign = 1.0 if bi == 0 else -1.0
-            brow_angle = sign * (-22.0 * total_frust + 10.0 * happy_blend)
+            # Inner down = frustrated/furrowed during bonks; lifted flat/happy when Merlin clears tasks!
+            sign = -1.0 if bi == 0 else 1.0
+            brow_angle = sign * (-24.0 * total_frust + 6.0 * happy_blend)
             brow.rotation_euler = Euler((0.0, math.radians(brow_angle), 0.0), "XYZ")
-            brow.location = (-0.072 if bi == 0 else 0.072, -0.205, 0.232 - 0.014 * total_frust + 0.012 * happy_blend)
+            brow.location = (-0.072 if bi == 0 else 0.072, -0.205, 0.232 - 0.014 * total_frust + 0.018 * happy_blend)
             brow.keyframe_insert("rotation_euler", frame=f)
             brow.keyframe_insert("location", frame=f)
 
@@ -920,12 +920,15 @@ def animate_scene(
             rx = math.radians(crot_x * (1.0 - grid_blend))
             rz = math.radians(crot_z * (1.0 - grid_blend))
 
-            # Strong Green Resolution: pops bright green + shows 3D green ✓ checkmark before clearing!
+            # Strong Green Resolution: pops bright green + shows 3D green ✓ checkmark, then vanishes 100% cleanly!
             done_u = smoothstep(kt, kt + 0.18, t) * (1.0 - smoothstep(11.10, 11.90, t))
             pop_scale = 1.0 + 0.16 * math.sin(math.pi * clamp((t - kt) / 0.26)) if kt <= t <= kt + 0.26 else 1.0
             clear_u = smoothstep(kt + 0.36, kt + 0.72, t) * (1.0 - smoothstep(11.10, 11.90, t))
-            card_scale = pop_scale * (1.0 - 0.96 * clear_u)
+            card_scale = pop_scale * (1.0 - clear_u)
             lz += 0.26 * clear_u
+            if clear_u >= 0.985:
+                lz = -8.0
+                card_scale = 0.001
 
             crig.location = (lx, ly, lz)
             crig.rotation_euler = Euler((rx, 0.0, rz), "XYZ")
