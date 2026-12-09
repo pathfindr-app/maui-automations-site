@@ -1,0 +1,2868 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <title>Kīhana Nursery &amp; Landscape Supply — Kīhei, Maui</title>
+    <meta
+      name="description"
+      content="South Maui's neighborhood plant nursery and landscape supply on South Kīhei Road. Palms, Hawaiian natives, tropicals, drip irrigation, rock, soil, and contractor pull-ahead orders."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --forest: #102116;
+        --forest-deep: #0b170f;
+        --forest-card: #162b1d;
+        --forest-line: rgba(244, 245, 240, 0.14);
+        --sage: #e6e9e1;
+        --alabaster: #f4f5f0;
+        --white: #ffffff;
+        --ink: #121814;
+        --muted: #535c55;
+        --line: #d4d9cf;
+        --lime: #d4f34a;
+        --lime-hover: #c5e637;
+        --terra: #c64627;
+        --radius: 3px;
+        --shadow-card: 0 18px 40px rgba(10, 22, 14, 0.16);
+        --shadow-float: 0 22px 46px rgba(6, 14, 9, 0.42);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--alabaster);
+        color: var(--ink);
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* TOP UTILITY BAR */
+      .util-bar {
+        background: var(--forest-deep);
+        color: rgba(244, 245, 240, 0.78);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.04em;
+      }
+
+      .util-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 34px;
+        flex-wrap: wrap;
+        padding: 6px 0;
+      }
+
+      .util-links {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .util-links a:hover {
+        color: var(--lime);
+      }
+
+      /* STICKY NAVBAR */
+      .nav-bar {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+        background: rgba(16, 33, 22, 0.96);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--forest-line);
+        color: var(--alabaster);
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        min-height: 62px;
+      }
+
+      .wordmark {
+        display: flex;
+        flex-direction: column;
+        gap: 1px;
+      }
+
+      .wordmark-main {
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        font-size: 17px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        line-height: 1;
+      }
+
+      .wordmark-sub {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 9.5px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.62);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 26px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.8);
+      }
+
+      .nav-links a {
+        padding: 6px 0;
+        transition: color 150ms ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--lime);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .nav-list-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 9px 12px;
+        background: transparent;
+        color: var(--alabaster);
+        border: 1px solid rgba(244, 245, 240, 0.24);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .nav-list-btn:hover {
+        border-color: var(--lime);
+        color: var(--lime);
+      }
+
+      .list-count {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        background: var(--lime);
+        color: var(--forest);
+        font-weight: 600;
+        font-size: 10.5px;
+      }
+
+      .nav-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 9px 15px;
+        background: var(--lime);
+        color: var(--forest);
+        border: 1px solid var(--lime);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-weight: 600;
+        font-size: 11.5px;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background 150ms ease;
+      }
+
+      .nav-cta:hover {
+        background: var(--lime-hover);
+      }
+
+      /* HERO SECTION (3D STUDIO SHADE-HOUSE) */
+      .hero {
+        position: relative;
+        min-height: 620px;
+        background: var(--forest);
+        color: var(--alabaster);
+        overflow: hidden;
+        display: flex;
+        align-items: stretch;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        opacity: 0.56;
+        transform: scale(1.02);
+      }
+
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(11, 23, 15, 0.92) 0%, rgba(16, 33, 22, 0.72) 48%, rgba(16, 33, 22, 0.36) 100%),
+          linear-gradient(180deg, rgba(11, 23, 15, 0.35) 0%, rgba(11, 23, 15, 0.15) 55%, rgba(11, 23, 15, 0.86) 100%);
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 40px;
+        padding: 54px 0 46px;
+        min-height: 620px;
+        align-items: center;
+      }
+
+      .hero-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 28px;
+        height: 100%;
+      }
+
+      .hero-eyebrow {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.72);
+        margin: 0;
+      }
+
+      .hero h1 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(44px, 6.2vw, 76px);
+        font-weight: 700;
+        line-height: 0.96;
+        letter-spacing: -0.035em;
+        margin: 0 0 18px;
+        color: var(--white);
+      }
+
+      .hero-lede {
+        max-width: 470px;
+        font-size: 16.5px;
+        line-height: 1.55;
+        color: rgba(244, 245, 240, 0.86);
+        margin: 0 0 26px;
+      }
+
+      .hero-cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn-lime {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 13px 20px;
+        background: var(--lime);
+        color: var(--forest);
+        border: 1px solid var(--lime);
+        border-radius: var(--radius);
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        transition: background 150ms ease, transform 150ms ease;
+      }
+
+      .btn-lime:hover {
+        background: var(--lime-hover);
+      }
+
+      .btn-ghost {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 13px 20px;
+        background: rgba(16, 33, 22, 0.6);
+        color: var(--alabaster);
+        border: 1px solid rgba(244, 245, 240, 0.28);
+        border-radius: var(--radius);
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+        transition: border-color 150ms ease, background 150ms ease;
+      }
+
+      .btn-ghost:hover {
+        border-color: var(--lime);
+        background: rgba(16, 33, 22, 0.88);
+      }
+
+      .hero-meta-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(244, 245, 240, 0.16);
+      }
+
+      .hero-meta-item {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+
+      .hero-meta-label {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.58);
+      }
+
+      .hero-meta-val {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--white);
+      }
+
+      /* FLOATING SPECIMEN CARDS (RIGHT SIDE OF HERO) */
+      .hero-right {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 22px;
+        min-height: 470px;
+      }
+
+      .float-card {
+        width: 270px;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow-float);
+        cursor: pointer;
+        transition: transform 220ms ease;
+        text-align: left;
+        border: 0;
+        padding: 0;
+      }
+
+      .float-card:hover {
+        transform: translateY(-4px);
+      }
+
+      .float-card.light {
+        background: var(--white);
+        color: var(--ink);
+        padding: 8px 8px 12px;
+        align-self: flex-end;
+      }
+
+      .float-card.dark {
+        background: rgba(16, 33, 22, 0.92);
+        color: var(--alabaster);
+        border: 1px solid rgba(244, 245, 240, 0.16);
+        padding: 8px 8px 12px;
+        align-self: flex-start;
+        margin-left: 16px;
+      }
+
+      .float-card img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        margin-bottom: 10px;
+      }
+
+      .float-card-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+        padding: 0 4px;
+      }
+
+      .float-card-name {
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+      }
+
+      .float-card-tag {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10.5px;
+        font-weight: 600;
+        text-transform: uppercase;
+      }
+
+      .float-card.light .float-card-tag {
+        color: var(--terra);
+      }
+
+      .float-card.dark .float-card-tag {
+        color: var(--lime);
+      }
+
+      .float-card-sub {
+        padding: 3px 4px 0;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10.5px;
+        opacity: 0.72;
+      }
+
+      .explore-anchor {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.76);
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .explore-anchor:hover {
+        color: var(--lime);
+      }
+
+      /* SHARED SECTION HEADINGS */
+      .section-eyebrow {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--terra);
+        margin: 0 0 8px;
+      }
+
+      .section-title {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(28px, 3.8vw, 40px);
+        line-height: 1.08;
+        letter-spacing: -0.025em;
+        margin: 0;
+      }
+
+      /* SECTION 1: BENCH HIGHLIGHTS (3D COVERFLOW STAGE) */
+      .bench-section {
+        background: var(--sage);
+        padding: 72px 0 84px;
+        border-bottom: 1px solid var(--line);
+        overflow: hidden;
+      }
+
+      .bench-header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 42px;
+      }
+
+      .bench-sub {
+        margin: 10px 0 0;
+        color: var(--muted);
+        font-size: 15px;
+        max-width: 520px;
+        line-height: 1.5;
+      }
+
+      .stage-controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .stage-btn {
+        width: 42px;
+        height: 42px;
+        background: var(--forest);
+        color: var(--white);
+        border: 1px solid var(--forest);
+        border-radius: var(--radius);
+        font-size: 16px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 150ms ease, color 150ms ease;
+      }
+
+      .stage-btn:hover {
+        background: var(--lime);
+        color: var(--forest);
+      }
+
+      .stage-viewport {
+        position: relative;
+        height: 420px;
+        perspective: 1300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        user-select: none;
+        touch-action: pan-y;
+      }
+
+      .stage-card {
+        position: absolute;
+        width: 310px;
+        background: var(--white);
+        padding: 10px 10px 16px;
+        border-radius: var(--radius);
+        border: 1px solid rgba(18, 24, 20, 0.08);
+        box-shadow: var(--shadow-card);
+        transition:
+          transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
+          opacity 320ms ease,
+          filter 320ms ease;
+        cursor: pointer;
+        will-change: transform;
+      }
+
+      .stage-card img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        margin-bottom: 12px;
+      }
+
+      .stage-card-meta {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .stage-card-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .stage-card-title {
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        font-size: 16.5px;
+        margin: 0;
+        color: var(--ink);
+      }
+
+      .stage-card-size {
+        font-family: 'IBM Plex Mono', monospace;
+        font-weight: 600;
+        font-size: 11.5px;
+        color: var(--terra);
+        white-space: nowrap;
+      }
+
+      .stage-card-latin {
+        margin: 4px 0 0;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      .stage-card-foot {
+        margin-top: 12px;
+        padding-top: 10px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .stage-card-note {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10.5px;
+        color: var(--forest);
+      }
+
+      .stage-inspect {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10.5px;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: var(--forest);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .stage-dots {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 16px;
+      }
+
+      .stage-dot {
+        width: 26px;
+        height: 4px;
+        background: rgba(16, 33, 22, 0.22);
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+        transition: background 180ms ease, width 180ms ease;
+      }
+
+      .stage-dot.active {
+        background: var(--forest);
+        width: 44px;
+      }
+
+      /* SECTION 2: PLANT & SUPPLY CATALOG */
+      .catalog-section {
+        background: var(--alabaster);
+        padding: 76px 0 88px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .catalog-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 24px;
+      }
+
+      .catalog-controls {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 32px;
+      }
+
+      .filter-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .filter-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .filter-tab {
+        padding: 9px 13px;
+        background: var(--white);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+      }
+
+      .filter-tab:hover {
+        border-color: var(--forest);
+      }
+
+      .filter-tab.active {
+        background: var(--forest);
+        color: var(--white);
+        border-color: var(--forest);
+      }
+
+      .search-box {
+        min-width: 250px;
+        flex: 0 1 290px;
+        padding: 9px 12px;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 12px;
+        color: var(--ink);
+      }
+
+      .search-box:focus {
+        outline: 2px solid var(--forest);
+        outline-offset: -1px;
+      }
+
+      .trait-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .trait-label {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        margin-right: 4px;
+      }
+
+      .trait-btn {
+        padding: 6px 11px;
+        background: transparent;
+        color: var(--muted);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        cursor: pointer;
+      }
+
+      .trait-btn.active {
+        background: var(--lime);
+        color: var(--forest);
+        border-color: var(--forest);
+        font-weight: 600;
+      }
+
+      .catalog-count {
+        margin-left: auto;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .catalog-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px 22px;
+      }
+
+      .item-card {
+        display: flex;
+        flex-direction: column;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        transition: border-color 160ms ease, transform 160ms ease;
+      }
+
+      .item-card:hover {
+        border-color: var(--forest);
+      }
+
+      .item-media {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: var(--sage);
+        cursor: pointer;
+      }
+
+      .item-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 320ms ease;
+      }
+
+      .item-card:hover .item-media img {
+        transform: scale(1.03);
+      }
+
+      .item-dept-tag {
+        position: absolute;
+        left: 10px;
+        top: 10px;
+        background: rgba(16, 33, 22, 0.88);
+        color: var(--alabaster);
+        padding: 4px 8px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .item-body {
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex: 1;
+      }
+
+      .item-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10px;
+      }
+
+      .item-title {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        margin: 0;
+        cursor: pointer;
+      }
+
+      .item-title:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .item-size {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: var(--terra);
+        white-space: nowrap;
+      }
+
+      .item-sub {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+
+      .spec-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 9px 0;
+      }
+
+      .spec-cell {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .spec-k {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 9.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+
+      .spec-v {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .item-actions {
+        margin-top: auto;
+        display: flex;
+        gap: 8px;
+      }
+
+      .btn-add {
+        flex: 1;
+        padding: 10px 12px;
+        background: var(--forest);
+        color: var(--white);
+        border: 1px solid var(--forest);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background 150ms ease, color 150ms ease;
+      }
+
+      .btn-add:hover {
+        background: var(--lime);
+        color: var(--forest);
+      }
+
+      .btn-add.added {
+        background: var(--lime);
+        color: var(--forest);
+      }
+
+      .btn-details {
+        padding: 10px 12px;
+        background: transparent;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .btn-details:hover {
+        border-color: var(--forest);
+      }
+
+      .empty-state {
+        grid-column: 1 / -1;
+        padding: 40px 24px;
+        text-align: center;
+        background: var(--white);
+        border: 1px solid var(--line);
+      }
+
+      /* SECTION 3: FOUR DEPARTMENTS + LEEWARD MAUI EXPERTISE */
+      .dept-section {
+        background: var(--sage);
+        padding: 72px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .dept-intro {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        align-items: end;
+        margin-bottom: 36px;
+      }
+
+      .dept-copy {
+        margin: 0;
+        font-size: 15.5px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      .dept-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .dept-card {
+        background: var(--alabaster);
+        border: 1px solid var(--line);
+        padding: 22px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .dept-num {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: var(--terra);
+      }
+
+      .dept-card h3 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 20px;
+        margin: 0;
+        letter-spacing: -0.02em;
+      }
+
+      .dept-card p {
+        margin: 0;
+        font-size: 13.5px;
+        line-height: 1.55;
+        color: var(--muted);
+      }
+
+      .dept-items {
+        margin: auto 0 0;
+        padding: 12px 0 0;
+        list-style: none;
+        border-top: 1px solid var(--line);
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        color: var(--ink);
+      }
+
+      .climate-strip {
+        margin-top: 24px;
+        background: var(--forest);
+        color: var(--alabaster);
+        padding: 24px 28px;
+        display: grid;
+        grid-template-columns: 1.2fr repeat(3, 1fr);
+        gap: 20px;
+        align-items: center;
+      }
+
+      .climate-lead strong {
+        display: block;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 19px;
+        margin-bottom: 4px;
+      }
+
+      .climate-lead span {
+        font-size: 13.5px;
+        color: rgba(244, 245, 240, 0.74);
+      }
+
+      .climate-item {
+        border-left: 1px solid var(--forest-line);
+        padding-left: 16px;
+      }
+
+      .climate-item strong {
+        display: block;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--lime);
+        margin-bottom: 4px;
+      }
+
+      .climate-item p {
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.45;
+        color: rgba(244, 245, 240, 0.8);
+      }
+
+      /* SECTION 4: FOR LANDSCAPERS & CONTRACTORS (PRO DESK) */
+      .pro-section {
+        background: var(--alabaster);
+        padding: 76px 0 88px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .pro-grid {
+        display: grid;
+        grid-template-columns: 0.92fr 1.08fr;
+        gap: 36px;
+        align-items: start;
+      }
+
+      .pro-benefits {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        margin: 24px 0 28px;
+      }
+
+      .pro-benefit {
+        background: var(--white);
+        border: 1px solid var(--line);
+        padding: 16px 18px;
+      }
+
+      .pro-benefit strong {
+        display: block;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 16px;
+        margin-bottom: 4px;
+      }
+
+      .pro-benefit p {
+        margin: 0;
+        font-size: 13.5px;
+        line-height: 1.5;
+        color: var(--muted);
+      }
+
+      .pro-direct {
+        padding: 18px;
+        background: var(--sage);
+        border: 1px solid var(--line);
+        font-size: 13.5px;
+        line-height: 1.55;
+      }
+
+      .pro-direct strong {
+        display: block;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 6px;
+        color: var(--forest);
+      }
+
+      .pro-direct a {
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      /* PRO PULL-LIST BUILDER FORM */
+      .pro-form-card {
+        background: var(--white);
+        border: 1px solid var(--line);
+        padding: 26px;
+      }
+
+      .pro-form-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding-bottom: 16px;
+        margin-bottom: 18px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .pro-form-head h3 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 21px;
+        margin: 0;
+      }
+
+      .pro-form-badge {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        color: var(--forest);
+        background: var(--sage);
+        padding: 5px 9px;
+      }
+
+      .saved-items-box {
+        background: var(--alabaster);
+        border: 1px solid var(--line);
+        padding: 12px 14px;
+        margin-bottom: 16px;
+      }
+
+      .saved-items-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      .clear-list-btn {
+        background: transparent;
+        border: 0;
+        color: var(--terra);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        cursor: pointer;
+        text-decoration: underline;
+      }
+
+      .saved-items-list {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .saved-item-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 7px 10px;
+        background: var(--white);
+        border: 1px solid var(--line);
+        font-size: 13px;
+      }
+
+      .qty-ctrl {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .qty-btn {
+        width: 26px;
+        height: 26px;
+        border: 1px solid var(--line);
+        background: var(--alabaster);
+        cursor: pointer;
+        font-weight: 700;
+      }
+
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 12px;
+      }
+
+      .field label {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--alabaster);
+        color: var(--ink);
+        font-size: 14px;
+      }
+
+      .field textarea {
+        min-height: 92px;
+        resize: vertical;
+      }
+
+      .confirm-radios {
+        display: flex;
+        gap: 8px;
+      }
+
+      .confirm-radio {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 9px;
+        border: 1px solid var(--line);
+        background: var(--alabaster);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        cursor: pointer;
+      }
+
+      .form-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .btn-submit {
+        grid-column: 1 / -1;
+        padding: 13px 18px;
+        background: var(--forest);
+        color: var(--white);
+        border: 1px solid var(--forest);
+        border-radius: var(--radius);
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        font-size: 14.5px;
+        cursor: pointer;
+      }
+
+      .btn-submit:hover {
+        background: var(--lime);
+        color: var(--forest);
+      }
+
+      .btn-alt {
+        padding: 11px 14px;
+        background: var(--alabaster);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        text-align: center;
+        cursor: pointer;
+      }
+
+      .btn-alt:hover {
+        border-color: var(--forest);
+      }
+
+      .ticket-preview {
+        display: none;
+        margin-top: 16px;
+        padding: 16px;
+        background: var(--forest);
+        color: var(--alabaster);
+        border-radius: var(--radius);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 12px;
+        line-height: 1.55;
+        white-space: pre-wrap;
+      }
+
+      .ticket-preview.show {
+        display: block;
+      }
+
+      /* SECTION 5: VISIT FOOTER */
+      .visit-footer {
+        background: var(--forest);
+        color: var(--alabaster);
+        padding: 72px 0 0;
+      }
+
+      .visit-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+        padding-bottom: 56px;
+        border-bottom: 1px solid var(--forest-line);
+      }
+
+      .visit-eyebrow {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--lime);
+        margin: 0 0 12px;
+      }
+
+      .visit-address {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(28px, 3.8vw, 42px);
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.025em;
+        margin: 0 0 16px;
+        color: var(--white);
+      }
+
+      .visit-desc {
+        max-width: 470px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: rgba(244, 245, 240, 0.78);
+        margin: 0 0 24px;
+      }
+
+      .visit-cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .info-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        align-content: start;
+      }
+
+      .info-box {
+        background: var(--forest-card);
+        border: 1px solid var(--forest-line);
+        padding: 18px;
+      }
+
+      .info-box.wide {
+        grid-column: 1 / -1;
+      }
+
+      .info-k {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.56);
+        margin-bottom: 8px;
+      }
+
+      .info-v {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--white);
+      }
+
+      .info-v a:hover {
+        color: var(--lime);
+      }
+
+      .hours-list {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        font-size: 14px;
+      }
+
+      .hours-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .hours-row span {
+        color: rgba(244, 245, 240, 0.72);
+      }
+
+      .footer-bar {
+        padding: 22px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.62);
+      }
+
+      .footer-bar-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .footer-bar-links a:hover {
+        color: var(--lime);
+      }
+
+      /* SPECIMEN DETAIL MODAL */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: rgba(11, 23, 15, 0.78);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .modal-backdrop.open {
+        display: flex;
+      }
+
+      .modal-box {
+        width: 100%;
+        max-width: 760px;
+        background: var(--alabaster);
+        border: 1px solid var(--forest);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        overflow: hidden;
+        max-height: 90vh;
+      }
+
+      .modal-img-wrap {
+        background: var(--forest);
+        min-height: 300px;
+      }
+
+      .modal-img-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .modal-body {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        overflow-y: auto;
+      }
+
+      .modal-close {
+        align-self: flex-end;
+        background: transparent;
+        border: 1px solid var(--line);
+        width: 34px;
+        height: 34px;
+        cursor: pointer;
+        font-size: 18px;
+      }
+
+      .modal-body h3 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 24px;
+        margin: 0;
+      }
+
+      .modal-latin {
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11.5px;
+        color: var(--terra);
+        margin: -8px 0 0;
+      }
+
+      .modal-tip {
+        background: var(--sage);
+        border-left: 3px solid var(--forest);
+        padding: 12px 14px;
+        font-size: 13.5px;
+        line-height: 1.5;
+      }
+
+      /* MOBILE STICKY ACTION BAR */
+      .mobile-dock {
+        display: none;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 70;
+        background: var(--forest-deep);
+        border-top: 1px solid var(--forest-line);
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .mobile-dock a,
+      .mobile-dock button {
+        padding: 12px 8px;
+        text-align: center;
+        background: transparent;
+        border: 0;
+        border-right: 1px solid var(--forest-line);
+        color: var(--alabaster);
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .mobile-dock button:last-child {
+        border-right: 0;
+        background: var(--lime);
+        color: var(--forest);
+        font-weight: 700;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 980px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+          min-height: auto;
+          padding: 40px 0 38px;
+        }
+        .hero-right {
+          min-height: auto;
+          flex-direction: row;
+          align-items: stretch;
+          justify-content: flex-start;
+          flex-wrap: wrap;
+        }
+        .float-card.dark {
+          margin-left: 0;
+        }
+        .catalog-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .dept-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .dept-intro,
+        .pro-grid,
+        .visit-grid {
+          grid-template-columns: 1fr;
+        }
+        .climate-strip {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 680px) {
+        body {
+          padding-bottom: 48px;
+        }
+        .container {
+          padding: 0 16px;
+        }
+        .util-bar {
+          display: none;
+        }
+        .nav-links {
+          display: none;
+        }
+        .nav-list-btn {
+          display: none;
+        }
+        .wordmark-sub {
+          font-size: 8.5px;
+          letter-spacing: 0.06em;
+        }
+        .nav-cta {
+          padding: 9px 12px;
+          font-size: 11px;
+        }
+        .hero h1 {
+          font-size: 42px;
+        }
+        .hero-lede {
+          font-size: 15px;
+        }
+        .hero-right {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+        }
+        .float-card {
+          width: 100%;
+        }
+        .explore-anchor {
+          display: none;
+        }
+        .bench-section {
+          padding: 52px 0 60px;
+        }
+        .bench-header {
+          flex-direction: column;
+          align-items: flex-start;
+          margin-bottom: 24px;
+        }
+        .stage-viewport {
+          height: 360px;
+        }
+        .stage-card {
+          width: 268px;
+        }
+        .catalog-section,
+        .dept-section,
+        .pro-section {
+          padding: 52px 0 60px;
+        }
+        .catalog-grid,
+        .dept-grid,
+        .climate-strip,
+        .form-row-2,
+        .info-cards,
+        .modal-box {
+          grid-template-columns: 1fr;
+        }
+        .climate-item {
+          border-left: 0;
+          border-top: 1px solid var(--forest-line);
+          padding-left: 0;
+          padding-top: 12px;
+        }
+        .search-box {
+          width: 100%;
+          flex: 1 1 100%;
+        }
+        .catalog-count {
+          margin-left: 0;
+          width: 100%;
+        }
+        .pro-form-card {
+          padding: 18px;
+        }
+        .modal-img-wrap {
+          min-height: 200px;
+          max-height: 220px;
+        }
+        .mobile-dock {
+          display: grid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- TOP BAR -->
+    <div class="util-bar">
+      <div class="container util-inner">
+        <span>Open 7 Days · Mon–Fri 7:30am–4:30pm · Sat–Sun 10am–4pm · 1746 South Kīhei Rd</span>
+        <div class="util-links">
+          <a href="tel:+18085000970">Call / Text (808) 500-0970</a>
+          <a href="mailto:info@kihanamaui.com">info@kihanamaui.com</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- STICKY NAVBAR -->
+    <header class="nav-bar">
+      <div class="container nav-inner">
+        <a href="#top" class="wordmark">
+          <span class="wordmark-main">KĪHANA</span>
+          <span class="wordmark-sub">Nursery &amp; Landscape Supply · Kīhei</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#bench">Bench</a>
+          <a href="#catalog">Catalog</a>
+          <a href="#departments">Departments</a>
+          <a href="#pro-desk">For Pros</a>
+          <a href="#visit">Visit</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="nav-list-btn" id="jump-list-btn">
+            <span>List</span>
+            <span class="list-count" id="nav-list-count">0</span>
+          </button>
+          <a href="#pro-desk" class="nav-cta">Pro Order ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <img
+        src="./img/hero-shadehouse.jpg"
+        onerror="this.src='./img/monstera-bench.jpg'"
+        alt="Inside Kīhana Nursery shade-house in Kīhei, Maui"
+        class="hero-bg"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div>
+            <p class="hero-eyebrow">Kīhei · South Maui · 1746 South Kīhei Road</p>
+            <h1>Kīhana<br />Nursery</h1>
+            <p class="hero-lede">
+              Sun-hardened palms, Maui natives, tropicals, irrigation, and landscape rock — stocked
+              specifically for South Maui's heat, steady trade winds, and salt air.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="btn-lime">Browse Yard Catalog</a>
+              <a href="#pro-desk" class="btn-ghost">Send a Pro Pull List</a>
+            </div>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Weekdays (Pro Early Open)</span>
+              <span class="hero-meta-val">Mon–Fri · 7:30 AM – 4:30 PM</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Weekends</span>
+              <span class="hero-meta-val">Sat–Sun · 10:00 AM – 4:00 PM</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Call or Text Yard Desk</span>
+              <span class="hero-meta-val"><a href="tel:+18085000970">(808) 500-0970</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <button type="button" class="float-card light" data-inspect="loulu-palm">
+            <img src="./img/loulu-palm.jpg" alt="Native Hawaiian Loulu Fan Palm" />
+            <div class="float-card-row">
+              <span class="float-card-name">Loulu Fan Palm</span>
+              <span class="float-card-tag">Native</span>
+            </div>
+            <div class="float-card-sub">Full Sun · 7 Gal – 15 Gal · Leeward Ready</div>
+          </button>
+
+          <button type="button" class="float-card dark" data-inspect="anthurium-black">
+            <img src="./img/anthurium-black.jpg" alt="Anthurium Black Beauty in shade house" />
+            <div class="float-card-row">
+              <span class="float-card-name">Anthurium Black Beauty</span>
+              <span class="float-card-tag">Shade House</span>
+            </div>
+            <div class="float-card-sub">Deep Purple Bloom · Indirect Light</div>
+          </button>
+
+          <a href="#bench" class="explore-anchor">Explore the Bench ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: 3D BENCH HIGHLIGHTS -->
+    <section class="bench-section" id="bench">
+      <div class="container">
+        <div class="bench-header">
+          <div>
+            <p class="section-eyebrow">In the Yard This Week</p>
+            <h2 class="section-title">Bench Highlights</h2>
+            <p class="bench-sub">
+              Click any specimen to rotate the bench or inspect sun, salt, and watering specs for
+              South Maui yards.
+            </p>
+          </div>
+          <div class="stage-controls" aria-label="Bench carousel controls">
+            <button type="button" class="stage-btn" id="stage-prev" aria-label="Previous highlight">
+              ←
+            </button>
+            <button type="button" class="stage-btn" id="stage-next" aria-label="Next highlight">
+              →
+            </button>
+          </div>
+        </div>
+
+        <div class="stage-viewport" id="stage-viewport" aria-live="polite"></div>
+        <div class="stage-dots" id="stage-dots"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PLANT & SUPPLY CATALOG -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-head">
+          <div>
+            <p class="section-eyebrow">Stocked for South Maui</p>
+            <h2 class="section-title">Plant &amp; Supply Catalog</h2>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-row">
+            <div class="filter-tabs" id="category-tabs" role="tablist">
+              <button type="button" class="filter-tab active" data-cat="all">All</button>
+              <button type="button" class="filter-tab" data-cat="natives">Natives</button>
+              <button type="button" class="filter-tab" data-cat="palms">Palms</button>
+              <button type="button" class="filter-tab" data-cat="tropicals">Tropicals</button>
+              <button type="button" class="filter-tab" data-cat="ground-cover">Ground Cover</button>
+              <button type="button" class="filter-tab" data-cat="soil-rock">Soil &amp; Rock</button>
+              <button type="button" class="filter-tab" data-cat="irrigation">Irrigation</button>
+              <button type="button" class="filter-tab" data-cat="supplies">Supplies</button>
+            </div>
+
+            <input
+              type="search"
+              id="catalog-search"
+              class="search-box"
+              placeholder="Search plants, rock, drip..."
+              aria-label="Search plants and supplies"
+            />
+          </div>
+
+          <div class="trait-row">
+            <span class="trait-label">South Maui Fit:</span>
+            <button type="button" class="trait-btn" data-trait="high-salt">High Salt Tolerance</button>
+            <button type="button" class="trait-btn" data-trait="low-water">Low Water</button>
+            <button type="button" class="trait-btn" data-trait="full-sun">Full Sun</button>
+            <span class="catalog-count" id="catalog-count">15 items in yard guide</span>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FOUR DEPARTMENTS + LEEWARD MAUI FIT -->
+    <section class="dept-section" id="departments">
+      <div class="container">
+        <div class="dept-intro">
+          <div>
+            <p class="section-eyebrow">One Stop on South Kīhei Road</p>
+            <h2 class="section-title">Four Departments Under One Roof</h2>
+          </div>
+          <p class="dept-copy">
+            Whether you are planting a single lānai pot or loading for a full Wailea install,
+            Kīhana keeps plants, drip irrigation, tools, and bulk soil &amp; rock together on one
+            ticket.
+          </p>
+        </div>
+
+        <div class="dept-grid">
+          <article class="dept-card">
+            <span class="dept-num">01 · PLANTS</span>
+            <h3>Palms, Natives &amp; Tropicals</h3>
+            <p>
+              Sun-hardened for Kīhei, Wailea, and Mākena. If we don't have a specific specimen tree
+              on the yard, ask at the desk and we can source it.
+            </p>
+            <ul class="dept-items">
+              <li>Native shrubs &amp; fan palms</li>
+              <li>Fruit, shade &amp; flowering trees</li>
+              <li>Ground cover &amp; shade tropicals</li>
+            </ul>
+          </article>
+
+          <article class="dept-card">
+            <span class="dept-num">02 · IRRIGATION</span>
+            <h3>Drip &amp; Sprinkler Parts</h3>
+            <p>
+              In leeward Kīhei, drip makes the difference. Repairing an existing line? Bring the
+              old fitting and we'll match it on the counter.
+            </p>
+            <ul class="dept-items">
+              <li>Drip tubing &amp; emitters</li>
+              <li>Spray heads, valves &amp; timers</li>
+              <li>PVC pipe, hoses &amp; fittings</li>
+            </ul>
+          </article>
+
+          <article class="dept-card">
+            <span class="dept-num">03 · SUPPLIES</span>
+            <h3>Pots, Fertilizer &amp; Tools</h3>
+            <p>
+              Palms, flowering plants, and lawns each need different nutrients. Ask our crew which
+              blend matches your yard.
+            </p>
+            <ul class="dept-items">
+              <li>Island Supreme &amp; organic blends</li>
+              <li>Terracotta &amp; glazed pottery</li>
+              <li>Pruners, shovels, rakes &amp; gloves</li>
+            </ul>
+          </article>
+
+          <article class="dept-card">
+            <span class="dept-num">04 · ROCK &amp; SOIL</span>
+            <h3>Cinder, Rock &amp; Hardscape</h3>
+            <p>
+              The base layer of South Maui landscaping. Rock mulch holds moisture against the heat,
+              while compost builds lean leeward soil.
+            </p>
+            <ul class="dept-items">
+              <li>Volcanic black &amp; red cinder</li>
+              <li>Smooth grey river rock</li>
+              <li>Stepping stones &amp; organic compost</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="climate-strip">
+          <div class="climate-lead">
+            <strong>Grown for the leeward side.</strong>
+            <span>Tell us about your spot — we'll give you straight answers on what will actually thrive here.</span>
+          </div>
+          <div class="climate-item">
+            <strong>Full Sun</strong>
+            <p>Sun-hardened yard stock built for Kīhei heat, with shade-house acclimation advice.</p>
+          </div>
+          <div class="climate-item">
+            <strong>Little Rain</strong>
+            <p>Group plants by water need and pair with a clean drip zone so beds stay lush.</p>
+          </div>
+          <div class="climate-item">
+            <strong>Salty Breeze</strong>
+            <p>Coastal natives like naupaka, pōhinahina, and ʻilima shrug off ocean salt spray.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FOR LANDSCAPERS & CONTRACTORS -->
+    <section class="pro-section" id="pro-desk">
+      <div class="container pro-grid">
+        <div>
+          <p class="section-eyebrow">For Landscapers &amp; Contractors</p>
+          <h2 class="section-title">Your Supply Run, Shortened.</h2>
+          <p class="dept-copy" style="margin-top: 12px">
+            Minutes from Kīhei, Wailea, and Mākena jobs. Send your plant and supply list ahead —
+            we'll stage what's in the yard and call or text you about any out-of-stock substitutes
+            before your crew rolls in.
+          </p>
+
+          <div class="pro-benefits">
+            <div class="pro-benefit">
+              <strong>Open 7:30 AM Weekdays</strong>
+              <p>Load plants, drip fittings, and rock before your first job of the morning. Weekends 10am–4pm.</p>
+            </div>
+            <div class="pro-benefit">
+              <strong>Orders Pulled &amp; Staged Ahead</strong>
+              <p>Submit the form here or text your list to (808) 500-0970 with quantities, sizes, and pickup time.</p>
+            </div>
+            <div class="pro-benefit">
+              <strong>House Accounts for Regulars</strong>
+              <p>Landscape companies and contractors who buy regularly can set up a house account so crews sign at pickup with no card needed.</p>
+            </div>
+          </div>
+
+          <div class="pro-direct">
+            <strong>Need to check today's yard count fast?</strong>
+            Call or text <a href="tel:+18085000970">(808) 500-0970</a> or email
+            <a href="mailto:info@kihanamaui.com">info@kihanamaui.com</a>. Ask at the counter to open
+            a contractor house account.
+          </div>
+        </div>
+
+        <div class="pro-form-card">
+          <div class="pro-form-head">
+            <h3>Send Your List Ahead</h3>
+            <span class="pro-form-badge">Pro &amp; Yard Pull Desk</span>
+          </div>
+
+          <div class="saved-items-box" id="saved-items-box">
+            <div class="saved-items-head">
+              <span>Selected from Catalog (<span id="saved-count">0</span>)</span>
+              <button type="button" class="clear-list-btn" id="clear-list-btn">Clear</button>
+            </div>
+            <div class="saved-items-list" id="saved-items-list">
+              <div style="font-size: 13px; color: var(--muted)">
+                Click "+ Add to Pull List" on any plant or supply above, or type your list below.
+              </div>
+            </div>
+          </div>
+
+          <form id="pro-order-form">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="pro-name">Name *</label>
+                <input id="pro-name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="pro-company">Company (optional)</label>
+                <input id="pro-company" type="text" placeholder="Landscape Co. / Property" />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="pro-phone">Phone or Email *</label>
+                <input id="pro-phone" type="text" placeholder="(808) 555-0199" required />
+              </div>
+              <div class="field">
+                <label for="pro-window">Pickup Window</label>
+                <select id="pro-window">
+                  <option value="Early (7:30–10am, weekdays)">Early (7:30–10am, weekdays)</option>
+                  <option value="Late morning (10am–12pm)">Late morning (10am–12pm)</option>
+                  <option value="Afternoon (12pm–close)">Afternoon (12pm–close)</option>
+                  <option value="Any time">Any time</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="pro-extra">Additional Items (one per line with quantities &amp; sizes)</label>
+              <textarea
+                id="pro-extra"
+                placeholder="e.g. 12x Naupaka kahakai 3 gal&#10;2x 500ft 1/2&quot; drip poly tubing&#10;8x bags black volcanic cinder"
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <label>Confirm By</label>
+              <div class="confirm-radios">
+                <label class="confirm-radio">
+                  <input type="radio" name="confirm" value="Text" checked /> Text
+                </label>
+                <label class="confirm-radio">
+                  <input type="radio" name="confirm" value="Email" /> Email
+                </label>
+                <label class="confirm-radio">
+                  <input type="radio" name="confirm" value="Call" /> Call
+                </label>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-submit">Generate Yard Pull Ticket →</button>
+              <button type="button" class="btn-alt" id="sms-order-btn">Text to (808) 500-0970</button>
+              <button type="button" class="btn-alt" id="email-order-btn">Email info@kihanamaui.com</button>
+            </div>
+          </form>
+
+          <div class="ticket-preview" id="ticket-preview" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: VISIT FOOTER -->
+    <footer class="visit-footer" id="visit">
+      <div class="container">
+        <div class="visit-grid">
+          <div>
+            <p class="visit-eyebrow">Visit Kīhana</p>
+            <h2 class="visit-address">1746 South Kīhei Road<br />Kīhei, HI 96753</h2>
+            <p class="visit-desc">
+              Stop in and wander the yard seven days a week. Looking for a specific palm, native
+              ground cover, or irrigation part? Call, text, or email and we'll check today's yard
+              stock for you.
+            </p>
+            <div class="visit-cta-row">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Kihana+1746+S+Kihei+Rd+Kihei+HI+96753"
+                target="_blank"
+                rel="noopener"
+                class="btn-lime"
+                >Google Maps Directions ↗</a
+              >
+              <a
+                href="https://maps.apple.com/?q=1746+South+Kihei+Road,+Kihei,+HI+96753"
+                target="_blank"
+                rel="noopener"
+                class="btn-ghost"
+                >Apple Maps ↗</a
+              >
+            </div>
+          </div>
+
+          <div class="info-cards">
+            <div class="info-box">
+              <div class="info-k">Call or Text</div>
+              <div class="info-v"><a href="tel:+18085000970">(808) 500-0970</a></div>
+            </div>
+            <div class="info-box">
+              <div class="info-k">Email &amp; Pro Desk</div>
+              <div class="info-v" style="font-size: 16px">
+                <a href="mailto:info@kihanamaui.com">info@kihanamaui.com</a>
+              </div>
+            </div>
+            <div class="info-box wide">
+              <div class="info-k">Store Hours · Open 7 Days a Week</div>
+              <div class="hours-list">
+                <div class="hours-row">
+                  <span>Monday – Friday</span>
+                  <strong>7:30 AM – 4:30 PM</strong>
+                </div>
+                <div class="hours-row">
+                  <span>Saturday – Sunday</span>
+                  <strong>10:00 AM – 4:00 PM</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bar">
+          <span>KĪHANA NURSERY &amp; LANDSCAPE SUPPLY · © KIHANA LLC</span>
+          <div class="footer-bar-links">
+            <a href="#bench">Bench</a>
+            <a href="#catalog">Catalog</a>
+            <a href="#departments">Departments</a>
+            <a href="#pro-desk">For Pros</a>
+            <a href="tel:+18085000970">Call</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SPECIMEN MODAL -->
+    <div class="modal-backdrop" id="specimen-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-box">
+        <div class="modal-img-wrap">
+          <img id="modal-img" src="./img/loulu-palm.jpg" alt="Kīhana Nursery specimen detail" />
+        </div>
+        <div class="modal-body">
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close details">×</button>
+          <h3 id="modal-title"></h3>
+          <p class="modal-latin" id="modal-latin"></p>
+          <p id="modal-desc" style="margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted)"></p>
+          <div class="spec-grid" id="modal-specs"></div>
+          <div class="modal-tip" id="modal-tip"></div>
+          <div style="display: flex; gap: 10px; margin-top: auto">
+            <button type="button" class="btn-add" id="modal-add-btn">+ Add to Pull List</button>
+            <a href="tel:+18085000970" class="btn-details" style="display: inline-flex; align-items: center">Call Yard</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MOBILE STICKY BAR -->
+    <div class="mobile-dock" aria-label="Quick actions">
+      <a href="tel:+18085000970">Call Yard</a>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Kihana+1746+S+Kihei+Rd+Kihei+HI+96753"
+        target="_blank"
+        rel="noopener"
+        >Directions</a
+      >
+      <button type="button" id="mobile-list-btn">Pull List (<span id="mob-list-count">0</span>)</button>
+    </div>
+
+    <script>
+      const CATALOG = [
+        {
+          id: 'loulu-palm',
+          name: 'Loulu Fan Palm',
+          latin: 'Pritchardia · Hawaiian Native',
+          category: 'natives',
+          extraCats: ['palms'],
+          deptLabel: 'Native Palm',
+          sizes: '7 Gal – 15 Gal',
+          sun: 'Full Sun',
+          salt: 'Moderate',
+          water: 'Low–Mod',
+          traits: ['full-sun', 'low-water'],
+          highlight: true,
+          img: './img/loulu-palm.jpg',
+          short: 'Endemic Hawaiian fan palm prized for clean architectural crowns and coastal durability.',
+          tip: 'South Maui Tip: Thrives in full Kīhei sun once established; pair with lava cinder mulch and deep occasional drip watering.',
+        },
+        {
+          id: 'naupaka-kahakai',
+          name: 'Naupaka kahakai',
+          latin: 'Scaevola taccada · Hawaiian Native',
+          category: 'natives',
+          extraCats: ['ground-cover'],
+          deptLabel: 'Native Shrub',
+          sizes: '1 Gal – 5 Gal',
+          sun: 'Full Sun',
+          salt: 'High Salt',
+          water: 'Low',
+          traits: ['high-salt', 'low-water', 'full-sun'],
+          highlight: true,
+          img: './img/naupaka-native.jpg',
+          short: 'Classic beachfront Hawaiian hedge with glossy bright-green foliage and delicate white half-flowers.',
+          tip: 'South Maui Tip: One of the toughest coastal plants for beachfront Kīhei and Wailea yards — shrugs off salt spray and hot trade winds.',
+        },
+        {
+          id: 'bismarck-palm',
+          name: 'Silver Bismarck Palm',
+          latin: 'Bismarckia nobilis · Specimen Palm',
+          category: 'palms',
+          extraCats: [],
+          deptLabel: 'Specimen Palm',
+          sizes: '15 Gal – 25 Gal',
+          sun: 'Full Sun',
+          salt: 'High Salt',
+          water: 'Low',
+          traits: ['high-salt', 'low-water', 'full-sun'],
+          highlight: true,
+          img: './img/bismarck-palm.jpg',
+          short: 'Dramatic powdery silver-blue fan fronds that anchor sunny driveways, courtyards, and modern estates.',
+          tip: 'South Maui Tip: Loves intense heat and well-draining volcanic cinder soil. Give it room to spread its architectural canopy.',
+        },
+        {
+          id: 'anthurium-black',
+          name: 'Anthurium Black Beauty',
+          latin: 'Anthurium andraeanum · Shade House',
+          category: 'tropicals',
+          extraCats: [],
+          deptLabel: 'Shade House',
+          sizes: '1 Gal – 3 Gal',
+          sun: 'Indirect Sun',
+          salt: 'Low',
+          water: 'Moderate',
+          traits: [],
+          highlight: true,
+          img: './img/anthurium-black.jpg',
+          short: 'Deep burgundy-purple blooms and glossy heart-shaped leaves for covered lānais and interiorscapes.',
+          tip: 'Kīhana Care Note: Place in bright indirect light, water 2–3 times per week, and feed with 10-30-10 bloom fertilizer every 6 weeks.',
+        },
+        {
+          id: 'bougainvillea',
+          name: 'Bougainvillea',
+          latin: 'Bougainvillea spp. · Shrub / Vine',
+          category: 'tropicals',
+          extraCats: [],
+          deptLabel: 'Sun Color',
+          sizes: '3 Gal – 7 Gal',
+          sun: 'Full Sun',
+          salt: 'Moderate',
+          water: 'Low',
+          traits: ['low-water', 'full-sun'],
+          highlight: true,
+          img: './img/bougainvillea-sun.jpg',
+          short: 'Bright, heat-loving year-round color for walls, trellises, and dry leeward borders.',
+          tip: 'South Maui Tip: Blooms heaviest in full Kīhei sun when you keep watering modest once roots settle in.',
+        },
+        {
+          id: 'ti-croton',
+          name: 'Hawaiian Ti & Croton',
+          latin: 'Cordyline fruticosa · Codiaeum',
+          category: 'tropicals',
+          extraCats: [],
+          deptLabel: 'Tropical Color',
+          sizes: '1 Gal – 7 Gal',
+          sun: 'Sun–Part Shade',
+          salt: 'Moderate',
+          water: 'Moderate',
+          traits: [],
+          highlight: true,
+          img: './img/ti-croton-tropical.jpg',
+          short: 'Rich burgundy Ti leaves and vibrant red-gold Crotons that deliver instant tropical island color.',
+          tip: 'South Maui Tip: Pair Ti with a simple drip line and afternoon-filtered light for deep, vibrant foliage color.',
+        },
+        {
+          id: 'pohinahina',
+          name: 'Pōhinahina',
+          latin: 'Vitex rotundifolia · Hawaiian Native',
+          category: 'natives',
+          extraCats: ['ground-cover'],
+          deptLabel: 'Native Ground Cover',
+          sizes: '1 Gal – 3 Gal',
+          sun: 'Full Sun',
+          salt: 'High Salt',
+          water: 'Low',
+          traits: ['high-salt', 'low-water', 'full-sun'],
+          highlight: false,
+          img: './img/pohinahina-ilima.jpg',
+          short: 'Aromatic silvery-green native beach vitex with lavender flower spikes that blankets sunny slopes.',
+          tip: 'South Maui Tip: Ideal low-water lawn alternative near the coast; tolerates wind, heat, and direct ocean air.',
+        },
+        {
+          id: 'ilima',
+          name: 'ʻIlima',
+          latin: 'Sida fallax · Hawaiian Native',
+          category: 'natives',
+          extraCats: ['ground-cover'],
+          deptLabel: 'Native Ground Cover',
+          sizes: '1 Gal – 3 Gal',
+          sun: 'Full Sun',
+          salt: 'High Salt',
+          water: 'Low',
+          traits: ['high-salt', 'low-water', 'full-sun'],
+          highlight: false,
+          img: './img/pohinahina-ilima.jpg',
+          short: 'Iconic Hawaiian golden-orange blossoms on a spreading coastal ground cover or low shrub.',
+          tip: 'South Maui Tip: Plant in full sun with porous soil and minimal water once settled for continuous golden blooms.',
+        },
+        {
+          id: 'coconut-palm',
+          name: 'Coconut Palm',
+          latin: 'Cocos nucifera · Coastal Palm',
+          category: 'palms',
+          extraCats: [],
+          deptLabel: 'Palm',
+          sizes: '7 Gal – 25 Gal',
+          sun: 'Full Sun',
+          salt: 'High Salt',
+          water: 'Moderate',
+          traits: ['high-salt', 'full-sun'],
+          highlight: false,
+          img: './img/coconut-palm.jpg',
+          short: 'Classic South Maui shoreline palm acclimated to full sun, strong trades, and coastal salt spray.',
+          tip: 'South Maui Tip: Feed regularly with palm-specific fertilizer and keep root zones mulched with compost and cinder.',
+        },
+        {
+          id: 'agave',
+          name: 'Blue & Coastal Agave',
+          latin: 'Agave spp. · Architectural Succulent',
+          category: 'ground-cover',
+          extraCats: [],
+          deptLabel: 'Succulent',
+          sizes: '3 Gal – 7 Gal',
+          sun: 'Full Sun',
+          salt: 'Moderate',
+          water: 'Very Low',
+          traits: ['low-water', 'full-sun'],
+          highlight: false,
+          img: './img/agave-succulent.jpg',
+          short: 'Sculptural drought-proof rosettes that pair effortlessly with black lava cinder and river rock.',
+          tip: 'South Maui Tip: Requires fast drainage and very little water — ideal for low-maintenance xeriscape beds.',
+        },
+        {
+          id: 'monstera-bench',
+          name: 'Monstera & Bird of Paradise',
+          latin: 'Monstera · Strelitzia · Shade Bench',
+          category: 'tropicals',
+          extraCats: [],
+          deptLabel: 'Lanai & Shade',
+          sizes: '3 Gal – 10 Gal',
+          sun: 'Bright Indirect',
+          salt: 'Low',
+          water: 'Moderate',
+          traits: [],
+          highlight: false,
+          img: './img/monstera-bench.jpg',
+          short: 'Lush split-leaf Monstera and upright Bird of Paradise ready for shaded lānais, entryways, and terracotta planters.',
+          tip: 'South Maui Tip: Keep Monstera out of harsh direct afternoon sun; Bird of Paradise handles brighter sun exposure.',
+        },
+        {
+          id: 'cinder-rock',
+          name: 'Lava Cinder, River Rock & Stepping Stones',
+          latin: 'Bulk & Bagged Landscape Hardscape',
+          category: 'soil-rock',
+          extraCats: [],
+          deptLabel: 'Rock & Hardscape',
+          sizes: 'Bagged & Bulk',
+          sun: 'All Sites',
+          salt: 'Coastal Safe',
+          water: 'Saves Moisture',
+          traits: ['low-water'],
+          highlight: false,
+          img: './img/rock-cinder-soil.jpg',
+          short: 'Volcanic black/red cinder, smooth river rock, and custom/standard stepping stones for South Maui yards.',
+          tip: 'South Maui Tip: Rock mulch insulates roots from leeward heat and dramatically reduces evaporation in Kīhei beds.',
+        },
+        {
+          id: 'compost-soil',
+          name: 'Organic Compost & Potting Soil',
+          latin: 'Garden & Bloom · Menehune Magic',
+          category: 'soil-rock',
+          extraCats: [],
+          deptLabel: 'Soil & Compost',
+          sizes: 'Bags & Pallets',
+          sun: 'All Sites',
+          salt: 'Soil Builder',
+          water: 'Holds Moisture',
+          traits: [],
+          highlight: false,
+          img: './img/rock-cinder-soil.jpg',
+          short: 'Soil-building compost, potting mix, soil conditioner, and decorative bark to enrich lean South Maui soil.',
+          tip: 'South Maui Tip: Blend organic compost into planting holes before laying drip lines to give new roots a strong start.',
+        },
+        {
+          id: 'drip-irrigation',
+          name: 'Drip Tubing, Valves & PVC Fittings',
+          latin: 'Complete Irrigation Counter',
+          category: 'irrigation',
+          extraCats: [],
+          deptLabel: 'Irrigation',
+          sizes: 'Parts & Rolls',
+          sun: 'UV Rated',
+          salt: 'Durable',
+          water: 'Water Saver',
+          traits: ['low-water'],
+          highlight: false,
+          img: './img/irrigation-supplies.jpg',
+          short: 'Drip tubing, emitters, spray heads, nozzles, valves, timers, PVC pipe, and hoses for new builds or mid-job repairs.',
+          tip: 'Pro Tip: Fixing a broken line? Bring the old part to our South Kīhei Rd counter — fastest way to match the exact fitting.',
+        },
+        {
+          id: 'fertilizer-tools',
+          name: 'Fertilizers, Terracotta Pots & Pro Tools',
+          latin: 'Island Supreme · Clay Pots · Pruners',
+          category: 'supplies',
+          extraCats: [],
+          deptLabel: 'Tools & Supplies',
+          sizes: 'Yard Stock',
+          sun: 'All Yards',
+          salt: 'Pro Grade',
+          water: 'Daily Use',
+          traits: [],
+          highlight: false,
+          img: './img/irrigation-supplies.jpg',
+          short: 'Palm, flowering, and lawn fertilizers, terracotta pots, hand pruners, shovels, rakes, gloves, and pest control.',
+          tip: 'Ask at the counter: Palms, flowering shrubs, and lawns each need different NPK blends — we will match the right bag.',
+        },
+      ]
+
+      const HIGHLIGHTS = CATALOG.filter((item) => item.highlight)
+
+      const state = {
+        activeStage: 2,
+        category: 'all',
+        search: '',
+        traits: new Set(),
+        pullList: new Map(),
+      }
+
+      /* 3D BENCH CAROUSEL */
+      const stageViewport = document.getElementById('stage-viewport')
+      const stageDots = document.getElementById('stage-dots')
+
+      function renderStage() {
+        stageViewport.innerHTML = ''
+        stageDots.innerHTML = ''
+        const total = HIGHLIGHTS.length
+        const isMobile = window.innerWidth <= 680
+
+        HIGHLIGHTS.forEach((item, idx) => {
+          let offset = idx - state.activeStage
+          if (offset > total / 2) offset -= total
+          if (offset < -total / 2) offset += total
+
+          const abs = Math.abs(offset)
+          const card = document.createElement('article')
+          card.className = 'stage-card'
+
+          const xStep = isMobile ? 128 : 220
+          const translateX = offset * xStep
+          const translateZ = abs === 0 ? 70 : abs === 1 ? -90 : -210
+          const rotateY = offset * (isMobile ? -14 : -18)
+          const scale = abs === 0 ? 1.04 : abs === 1 ? 0.88 : 0.74
+          const opacity = abs > 2 ? 0 : abs === 2 ? 0.52 : abs === 1 ? 0.86 : 1
+
+          card.style.transform = `translateX(${translateX}px) translateZ(${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`
+          card.style.zIndex = String(20 - abs * 4)
+          card.style.opacity = String(opacity)
+          card.style.pointerEvents = abs > 2 ? 'none' : 'auto'
+
+          card.innerHTML = `
+            <img src="${item.img}" alt="${item.name}" loading="lazy" />
+            <div class="stage-card-meta">${item.deptLabel} · ${item.sun}</div>
+            <div class="stage-card-row">
+              <h3 class="stage-card-title">${item.name}</h3>
+              <span class="stage-card-size">${item.sizes}</span>
+            </div>
+            <p class="stage-card-latin">${item.latin}</p>
+            <div class="stage-card-foot">
+              <span class="stage-card-note">${item.salt.includes('Salt') ? item.salt : item.salt + ' Salt'} · ${item.water} Water</span>
+              <span class="stage-inspect">${abs === 0 ? 'Inspect →' : 'Focus'}</span>
+            </div>
+          `
+
+          card.addEventListener('click', () => {
+            if (idx === state.activeStage) {
+              openModal(item.id)
+            } else {
+              state.activeStage = idx
+              renderStage()
+            }
+          })
+          stageViewport.appendChild(card)
+
+          const dot = document.createElement('button')
+          dot.type = 'button'
+          dot.className = `stage-dot ${idx === state.activeStage ? 'active' : ''}`
+          dot.setAttribute('aria-label', `Show ${item.name}`)
+          dot.addEventListener('click', () => {
+            state.activeStage = idx
+            renderStage()
+          })
+          stageDots.appendChild(dot)
+        })
+      }
+
+      document.getElementById('stage-prev').addEventListener('click', () => {
+        state.activeStage = (state.activeStage - 1 + HIGHLIGHTS.length) % HIGHLIGHTS.length
+        renderStage()
+      })
+      document.getElementById('stage-next').addEventListener('click', () => {
+        state.activeStage = (state.activeStage + 1) % HIGHLIGHTS.length
+        renderStage()
+      })
+
+      let touchStartX = 0
+      stageViewport.addEventListener('touchstart', (e) => {
+        touchStartX = e.touches[0].clientX
+      }, { passive: true })
+      stageViewport.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX
+        if (Math.abs(dx) > 40) {
+          state.activeStage =
+            dx < 0
+              ? (state.activeStage + 1) % HIGHLIGHTS.length
+              : (state.activeStage - 1 + HIGHLIGHTS.length) % HIGHLIGHTS.length
+          renderStage()
+        }
+      })
+      window.addEventListener('resize', renderStage)
+
+      /* CATALOG FILTERING & RENDER */
+      const catalogGrid = document.getElementById('catalog-grid')
+      const catalogCount = document.getElementById('catalog-count')
+
+      function getFilteredCatalog() {
+        const q = state.search.trim().toLowerCase()
+        return CATALOG.filter((item) => {
+          const catMatch =
+            state.category === 'all' ||
+            item.category === state.category ||
+            item.extraCats.includes(state.category)
+          if (!catMatch) return false
+
+          for (const t of state.traits) {
+            if (!item.traits.includes(t)) return false
+          }
+
+          if (q) {
+            const hay = `${item.name} ${item.latin} ${item.deptLabel} ${item.short} ${item.tip}`.toLowerCase()
+            if (!hay.includes(q)) return false
+          }
+          return true
+        })
+      }
+
+      function renderCatalog() {
+        const items = getFilteredCatalog()
+        catalogCount.textContent = `${items.length} ${items.length === 1 ? 'item' : 'items'} shown`
+        catalogGrid.innerHTML = ''
+
+        if (!items.length) {
+          catalogGrid.innerHTML = `
+            <div class="empty-state">
+              <p style="margin:0 0 10px;font-weight:600;">No yard items match those exact filters.</p>
+              <p style="margin:0;font-size:14px;color:var(--muted);">Call or text (808) 500-0970 — stock moves fast and we can source specialty trees.</p>
+            </div>
+          `
+          return
+        }
+
+        items.forEach((item) => {
+          const inList = state.pullList.has(item.id)
+          const qty = inList ? state.pullList.get(item.id).qty : 0
+          const card = document.createElement('article')
+          card.className = 'item-card'
+          card.innerHTML = `
+            <div class="item-media" data-inspect="${item.id}">
+              <img src="${item.img}" alt="${item.name}" loading="lazy" />
+              <span class="item-dept-tag">${item.deptLabel}</span>
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-title" data-inspect="${item.id}">${item.name}</h3>
+                <span class="item-size">${item.sizes}</span>
+              </div>
+              <p class="item-sub">${item.short}</p>
+              <div class="spec-grid">
+                <div class="spec-cell">
+                  <span class="spec-k">Sun</span>
+                  <span class="spec-v">${item.sun}</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Salt Air</span>
+                  <span class="spec-v">${item.salt}</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-k">Water</span>
+                  <span class="spec-v">${item.water}</span>
+                </div>
+              </div>
+              <div class="item-actions">
+                <button type="button" class="btn-add ${inList ? 'added' : ''}" data-add="${item.id}">
+                  ${inList ? `In Pull List (${qty}) +` : '+ Add to Pull List'}
+                </button>
+                <button type="button" class="btn-details" data-inspect="${item.id}">Care</button>
+              </div>
+            </div>
+          `
+          catalogGrid.appendChild(card)
+        })
+      }
+
+      document.getElementById('category-tabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.filter-tab')
+        if (!btn) return
+        document.querySelectorAll('.filter-tab').forEach((b) => b.classList.remove('active'))
+        btn.classList.add('active')
+        state.category = btn.dataset.cat
+        renderCatalog()
+      })
+
+      document.querySelectorAll('.trait-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const trait = btn.dataset.trait
+          if (state.traits.has(trait)) {
+            state.traits.delete(trait)
+            btn.classList.remove('active')
+          } else {
+            state.traits.add(trait)
+            btn.classList.add('active')
+          }
+          renderCatalog()
+        })
+      })
+
+      document.getElementById('catalog-search').addEventListener('input', (e) => {
+        state.search = e.target.value
+        renderCatalog()
+      })
+
+      /* PULL LIST STATE */
+      function addToPullList(id) {
+        const item = CATALOG.find((x) => x.id === id)
+        if (!item) return
+        if (state.pullList.has(id)) {
+          state.pullList.get(id).qty += 1
+        } else {
+          state.pullList.set(id, { item, qty: 1 })
+        }
+        syncPullListUI()
+      }
+
+      function updateQty(id, delta) {
+        if (!state.pullList.has(id)) return
+        const entry = state.pullList.get(id)
+        entry.qty += delta
+        if (entry.qty <= 0) state.pullList.delete(id)
+        syncPullListUI()
+      }
+
+      function syncPullListUI() {
+        let total = 0
+        state.pullList.forEach((v) => (total += v.qty))
+        document.getElementById('nav-list-count').textContent = String(total)
+        document.getElementById('mob-list-count').textContent = String(total)
+        document.getElementById('saved-count').textContent = String(total)
+
+        const listEl = document.getElementById('saved-items-list')
+        listEl.innerHTML = ''
+        if (!state.pullList.size) {
+          listEl.innerHTML =
+            '<div style="font-size: 13px; color: var(--muted)">Click "+ Add to Pull List" on any plant or supply above, or type your list below.</div>'
+        } else {
+          state.pullList.forEach(({ item, qty }, id) => {
+            const row = document.createElement('div')
+            row.className = 'saved-item-row'
+            row.innerHTML = `
+              <div><strong>${item.name}</strong> <span style="color:var(--muted);font-size:12px;">(${item.sizes})</span></div>
+              <div class="qty-ctrl">
+                <button type="button" class="qty-btn" data-qty-id="${id}" data-delta="-1">−</button>
+                <span style="min-width:18px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:12px;">${qty}</span>
+                <button type="button" class="qty-btn" data-qty-id="${id}" data-delta="1">+</button>
+              </div>
+            `
+            listEl.appendChild(row)
+          })
+        }
+        renderCatalog()
+      }
+
+      document.getElementById('saved-items-list').addEventListener('click', (e) => {
+        const btn = e.target.closest('.qty-btn')
+        if (!btn) return
+        updateQty(btn.dataset.qtyId, Number(btn.dataset.delta))
+      })
+
+      document.getElementById('clear-list-btn').addEventListener('click', () => {
+        state.pullList.clear()
+        syncPullListUI()
+      })
+
+      document.body.addEventListener('click', (e) => {
+        const addBtn = e.target.closest('[data-add]')
+        if (addBtn) {
+          addToPullList(addBtn.dataset.add)
+          return
+        }
+        const inspectEl = e.target.closest('[data-inspect]')
+        if (inspectEl) {
+          openModal(inspectEl.dataset.inspect)
+        }
+      })
+
+      function jumpToProDesk() {
+        document.getElementById('pro-desk').scrollIntoView({ behavior: 'smooth' })
+      }
+      document.getElementById('jump-list-btn').addEventListener('click', jumpToProDesk)
+      document.getElementById('mobile-list-btn').addEventListener('click', jumpToProDesk)
+
+      /* SPECIMEN MODAL */
+      const modal = document.getElementById('specimen-modal')
+      let currentModalId = null
+
+      function openModal(id) {
+        const item = CATALOG.find((x) => x.id === id)
+        if (!item) return
+        currentModalId = id
+        document.getElementById('modal-img').src = item.img
+        document.getElementById('modal-img').alt = item.name
+        document.getElementById('modal-title').textContent = item.name
+        document.getElementById('modal-latin').textContent = `${item.latin} · ${item.sizes}`
+        document.getElementById('modal-desc').textContent = item.short
+        document.getElementById('modal-specs').innerHTML = `
+          <div class="spec-cell"><span class="spec-k">Sun</span><span class="spec-v">${item.sun}</span></div>
+          <div class="spec-cell"><span class="spec-k">Salt Air</span><span class="spec-v">${item.salt}</span></div>
+          <div class="spec-cell"><span class="spec-k">Water</span><span class="spec-v">${item.water}</span></div>
+        `
+        document.getElementById('modal-tip').textContent = item.tip
+        const addBtn = document.getElementById('modal-add-btn')
+        addBtn.textContent = state.pullList.has(id)
+          ? `Add Another (${state.pullList.get(id).qty} in list)`
+          : '+ Add to Pull List'
+        modal.classList.add('open')
+      }
+
+      document.getElementById('modal-close').addEventListener('click', () => {
+        modal.classList.remove('open')
+      })
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.remove('open')
+      })
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') modal.classList.remove('open')
+      })
+      document.getElementById('modal-add-btn').addEventListener('click', () => {
+        if (!currentModalId) return
+        addToPullList(currentModalId)
+        openModal(currentModalId)
+      })
+
+      /* PRO PULL-LIST TICKET / SMS / EMAIL BUILDER */
+      function buildOrderText() {
+        const name = document.getElementById('pro-name').value.trim() || 'Yard Customer'
+        const company = document.getElementById('pro-company').value.trim()
+        const contact = document.getElementById('pro-phone').value.trim() || 'Not provided'
+        const win = document.getElementById('pro-window').value
+        const extra = document.getElementById('pro-extra').value.trim()
+        const confirm =
+          document.querySelector('input[name="confirm"]:checked')?.value || 'Text'
+
+        const lines = []
+        state.pullList.forEach(({ item, qty }) => {
+          lines.push(`- ${qty}x ${item.name} (${item.sizes})`)
+        })
+        if (extra) {
+          extra.split('\n').forEach((l) => {
+            if (l.trim()) lines.push(`- ${l.trim()}`)
+          })
+        }
+        if (!lines.length) {
+          lines.push('- (Add items from catalog or type list above)')
+        }
+
+        return [
+          'KĪHANA NURSERY · YARD PULL LIST',
+          `From: ${name}${company ? ' (' + company + ')' : ''}`,
+          `Contact: ${contact} · Confirm via ${confirm}`,
+          `Pickup Window: ${win}`,
+          'Items:',
+          ...lines,
+        ].join('\n')
+      }
+
+      document.getElementById('pro-order-form').addEventListener('submit', (e) => {
+        e.preventDefault()
+        const box = document.getElementById('ticket-preview')
+        box.textContent =
+          buildOrderText() +
+          '\n\n✓ Ready to stage at 1746 South Kīhei Rd. Use Text or Email below to send directly to the yard desk.'
+        box.classList.add('show')
+      })
+
+      document.getElementById('sms-order-btn').addEventListener('click', () => {
+        const body = encodeURIComponent(buildOrderText())
+        window.location.href = `sms:+18085000970?&body=${body}`
+      })
+
+      document.getElementById('email-order-btn').addEventListener('click', () => {
+        const subject = encodeURIComponent('Kīhana Yard Pull List')
+        const body = encodeURIComponent(buildOrderText())
+        window.location.href = `mailto:info@kihanamaui.com?subject=${subject}&body=${body}`
+      })
+
+      renderStage()
+      renderCatalog()
+    </script>
+  </body>
+</html>
