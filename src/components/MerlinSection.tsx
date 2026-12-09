@@ -45,7 +45,7 @@ const INITIAL_APPROVALS: ApprovalItem[] = [
     title: 'Cover Susan’s 10am–5pm shift today',
     detail: 'Kai is open all day and Elena is open after 11am. Text ready to go.',
     buttonLabel: 'Text Kai',
-    doneText: 'Sent — Kai confirmed 10am–5pm',
+    doneText: 'Sent: Kai confirmed 10am–5pm',
     done: false,
   },
 ]
@@ -264,7 +264,7 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
     if (/financ|sales|money|margin|report/i.test(clean)) {
       setQuickReply('Merlin: 7-day sales are $14,820 across Square and Stripe (+14% vs last week, 24.2% net margin).')
     } else if (/stock|inventory|low|order/i.test(clean)) {
-      setQuickReply('Merlin: Two items are running low—6" Monstera (3 left) and 10" Terracotta Pots (4 left). Reorder is ready under Today.')
+      setQuickReply('Merlin: Two items are running low: 6" Monstera (3 left) and 10" Terracotta Pots (4 left). Reorder is ready under Today.')
     } else if (/hour|website|open/i.test(clean)) {
       setQuickReply('Merlin: Staged your 7-day hours update for your website, Google Business, and Instagram. Tap Publish under Today.')
     } else {
@@ -285,7 +285,7 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
           <h2>One system that clears busywork and keeps every tool connected.</h2>
         </div>
         <p className="sa-section-lede">
-          We build Merlin around how your business actually runs—connecting your website manager,
+          We build Merlin around how your business actually runs, connecting your website manager,
           finances, inventory, marketing, and team schedule in parallel so routine tasks stay
           handled and only real decisions land in front of you.
         </p>
@@ -555,12 +555,12 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
           <span className="sa-cell-num">Runs in Parallel · Zero Lock-In</span>
           <h3>Direct access to every account, always guaranteed.</h3>
           <p>
-            Merlin runs alongside your existing tools—not as a risky replacement. If there is ever
-            a glitch, Stripe, Square, Google, and your other providers still work directly like
-            before, and you own the stack.
+            Merlin runs alongside your existing tools rather than as a risky replacement. If there
+            is ever a glitch, Stripe, Square, Google, and your other providers still work directly
+            like before, and you own the stack.
           </p>
-          <button type="button" className="sa-inline-link" onClick={() => onNavigate('merlin')}>
-            What is Merlin &amp; how setup works →
+          <button type="button" className="sa-inline-link" onClick={() => onNavigate('system')}>
+            What is Stay Automatic →
           </button>
         </div>
         <div className="sa-grid-cell">
@@ -568,7 +568,7 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
           <h3>Paying out the nose for software you barely use?</h3>
           <p>
             We consult on what you spend monthly on bloated CRMs, inventory platforms, and SaaS
-            subscriptions—and build leaner, custom-fitted replacements you actually own.
+            subscriptions, and we build leaner, custom-fitted replacements you actually own.
           </p>
           <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
             See setup pricing &amp; consultation →

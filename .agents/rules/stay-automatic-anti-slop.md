@@ -5,7 +5,8 @@ description: Hard anti-AI-slop, Merlin branding, conciseness, mobile-first, and 
 
 # Stay Automatic — Always-On Enforcement Rules
 
-1. **ZERO italic emphasis in headlines or quotes:** Never put `<em>` or `font-style: italic` inside `<h1>`, `<h2>`, `<h3>`, or quotes to highlight words.
+1. **ZERO em dashes (`—` / `&mdash;`) anywhere:** Never use em dashes in copy, titles, metadata, quotes, or UI text. Use clean periods, commas, or colons.
+2. **ZERO italic emphasis in headlines or quotes:** Never put `<em>` or `font-style: italic` inside `<h1>`, `<h2>`, `<h3>`, or quotes to highlight words.
 2. **ZERO double-slash dividers (`//`):** Never use `00 //`, `01 //`, `NAME // LABEL`, or slash-separated AI eyebrow templates.
 3. **ZERO invented filler jargon:** Never write phrases like `"Studio Dossiers"`, `"Craft meets Merlin"`, `"Deterministic"`, `"Hermes"`, or `"HermesStack"` in user-facing copy.
 4. **System name is Merlin (built by us):** Present Merlin as our own system—do not leak Hermes branding into client-facing UI.

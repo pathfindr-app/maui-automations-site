@@ -6,10 +6,10 @@ export function AboutPage({ onNavigate }: { onNavigate: (route: string) => void 
     <div className="sa-container sa-subpage">
       <section className="sa-subhero">
         <span className="sa-index">About Me · Kyle</span>
-        <h1>Engineering, marketing, and creative craft—under one roof.</h1>
+        <h1>Engineering, marketing, and creative craft under one roof.</h1>
         <p className="sa-subhero-lede">
           I personally reach out to businesses I genuinely align with. Stay Automatic isn’t an
-          agency trying to juggle hundreds of anonymous accounts—it’s direct, hands-on work with
+          agency trying to juggle hundreds of anonymous accounts. It is direct, hands-on work with
           owners doing real things I want to help grow.
         </p>
       </section>
@@ -42,7 +42,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (route: string) => void 
               to an account manager.
             </p>
             <p className="sa-p-gap">
-              I want to work with companies—ideally local—who are doing cool, genuine work where I
+              I want to work with companies (ideally local) who are doing cool, genuine work where I
               can become an essential, trusted part of what you are building and genuinely care
               about seeing your day get calmer and more organized.
             </p>
@@ -54,7 +54,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (route: string) => void 
         <div>
           <h2>Think we’d be a good fit?</h2>
           <p>
-            Call or email directly—{contactPhone} · {contactEmail}
+            Book a free 30-minute consultation directly: {contactPhone} · {contactEmail}
           </p>
         </div>
         <div className="sa-page-cta-actions">
@@ -62,10 +62,10 @@ export function AboutPage({ onNavigate }: { onNavigate: (route: string) => void 
             See Past Clients
           </button>
           <a
-            href={`mailto:${contactEmail}?subject=Intro%20with%20Stay%20Automatic`}
+            href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}
             className="sa-btn-primary"
           >
-            Say Hello
+            Book Free 30-Min Consult
           </a>
         </div>
       </section>

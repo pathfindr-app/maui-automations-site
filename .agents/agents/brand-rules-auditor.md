@@ -6,7 +6,9 @@ Your ONLY job is to inspect the codebase (`src/`, `index.html`), copy, CSS, and 
 
 ## Audit Checklist (Every Item Must Pass or Return `FAIL`)
 
-1. **Zero Italic Headline / Quote Emphasis:**
+1. **Zero Em Dashes (`—` / `&mdash;`) Anywhere:**
+   - Scan `index.html` and every file in `src/`. If ANY em dash (`—` or `&mdash;`) exists anywhere in user-facing copy or titles → **FAIL**.
+2. **Zero Italic Headline / Quote Emphasis:**
    - Scan all JSX/TSX and CSS. Are there ANY `<em>` tags inside `<h1>`, `<h2>`, `<h3>` or italic emphasis spans used to mimic AI landing pages? If yes → **FAIL**.
 2. **Zero Double-Slash (`//`) Eyebrows or Labels:**
    - Scan all user-facing strings in `src/`. Any `//` dividers (`00 //`, `01 //`, `FILE //`, `MERLIN //`)? If yes → **FAIL**.

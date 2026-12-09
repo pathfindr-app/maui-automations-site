@@ -8,6 +8,7 @@ Every AI agent editing, reviewing, or proposing changes in this repository MUST 
 
 The entire pitch of Stay Automatic is that we do **not** hand businesses generic, one-prompt AI output. Our own website MUST embody that standard.
 
+- **NEVER use em dashes (`—` / `&mdash;`) anywhere in user-facing copy, titles, metadata, or UI text.** Em dashes are a classic AI writing tell. Use plain periods, commas, colons, or parentheses instead.
 - **NEVER use italic serif emphasis (`<em>` / `font-style: italic`) inside headings (`<h1>`, `<h2>`, `<h3>`) or pull-quotes to emphasize words.** That split-roman/italic headline pattern ("One place to run *every part* of your business") screams AI landing-page template.
 - **NEVER use double-slash dividers (`//`) in eyebrows, page numbers, section headers, or labels** (e.g., `00 //`, `01 // MEET MERLIN`, `MERLIN // DOSSIER 01`).
 - **NEVER invent pseudo-editorial filler jargon or buzzword labels** the user never asked for (e.g., `"Studio Dossiers"`, `"Craft meets Merlin"`, `"Future-Proof AI Stack"`, `"Deterministic Workflows"`). Speak like a real human creative director and builder talking to a real business owner.

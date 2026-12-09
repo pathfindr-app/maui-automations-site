@@ -8,10 +8,10 @@ import { ClientsPage } from './pages/ClientsPage'
 import { MerlinPage } from './pages/MerlinPage'
 import { PricingPage } from './pages/PricingPage'
 
-type PageRoute = 'home' | 'merlin' | 'clients' | 'pricing' | 'about'
+type PageRoute = 'home' | 'system' | 'clients' | 'pricing' | 'about'
 
 const NAV_ITEMS: { id: PageRoute; label: string }[] = [
-  { id: 'merlin', label: 'Merlin' },
+  { id: 'system', label: 'How It Works' },
   { id: 'clients', label: 'Clients' },
   { id: 'pricing', label: 'Pricing' },
   { id: 'about', label: 'About' },
@@ -20,9 +20,8 @@ const NAV_ITEMS: { id: PageRoute; label: string }[] = [
 function getRouteFromHash(): PageRoute {
   if (typeof window === 'undefined') return 'home'
   const raw = window.location.hash.replace(/^#\/?/, '').toLowerCase()
-  if (raw === 'merlin' || raw === 'clients' || raw === 'pricing' || raw === 'about') {
-    return raw
-  }
+  if (raw === 'system' || raw === 'merlin') return 'system'
+  if (raw === 'clients' || raw === 'pricing' || raw === 'about') return raw
   return 'home'
 }
 
@@ -39,9 +38,11 @@ function App() {
 
   function navigate(next: string) {
     const target: PageRoute =
-      next === 'merlin' || next === 'clients' || next === 'pricing' || next === 'about'
-        ? next
-        : 'home'
+      next === 'system' || next === 'merlin'
+        ? 'system'
+        : next === 'clients' || next === 'pricing' || next === 'about'
+          ? next
+          : 'home'
     setRoute(target)
     window.location.hash = target === 'home' ? '#/' : `#/${target}`
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -84,10 +85,10 @@ function App() {
           </nav>
 
           <a
-            href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
+            href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}
             className="sa-header-cta"
           >
-            Book a Walkthrough
+            Free 30-Min Consult
           </a>
         </div>
 
@@ -110,7 +111,7 @@ function App() {
       </header>
 
       <main id="top">
-        {route === 'merlin' && <MerlinPage onNavigate={navigate} />}
+        {route === 'system' && <MerlinPage onNavigate={navigate} />}
         {route === 'clients' && <ClientsPage onNavigate={navigate} />}
         {route === 'pricing' && <PricingPage onNavigate={navigate} />}
         {route === 'about' && <AboutPage onNavigate={navigate} />}
@@ -135,17 +136,17 @@ function App() {
                   <h1>One place to run every part of your business.</h1>
 
                   <p className="sa-hero-lede">
-                    We connect every part of your business—your website manager, finances,
-                    marketing, inventory, and team schedule—into <strong>Merlin</strong>: one clean
-                    dashboard and simple chat interface you rarely ever have to leave.
+                    We connect your website manager, finances, marketing, inventory, and team
+                    schedule into <strong>Merlin</strong>: one clean dashboard and simple chat
+                    interface you rarely ever have to leave.
                   </p>
 
                   <div className="sa-hero-actions">
                     <a
-                      href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
+                      href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}
                       className="sa-btn-primary"
                     >
-                      Book a Walkthrough
+                      Book a Free 30-Min Consult
                     </a>
                     <a
                       href="#merlin-live"
@@ -197,20 +198,22 @@ function App() {
 
                 <div className="sa-close-card">
                   <div className="sa-close-copy">
-                    <span className="sa-index">Direct Support · $1,750 Setup · $200/mo 6-Hr Fix Target</span>
+                    <span className="sa-index">
+                      Free 30-Min Consultations · Starts at $1,750 · $200/mo 2-Hr Fix Target
+                    </span>
                     <h2>Small roster. Direct access to who built it.</h2>
                     <p>
-                      We aren’t scaling to thousands of generic accounts. You work directly with
-                      Kyle—building your Merlin setup in parallel, cutting bloated software costs,
-                      and handling real media production under one roof.
+                      We aren’t scaling to thousands of generic accounts. Book a free 30-minute
+                      consultation directly with Kyle to review your workflow, cut bloated software
+                      costs, and see how Stay Automatic fits your business.
                     </p>
                   </div>
                   <div className="sa-close-actions">
                     <a
-                      href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Walkthrough`}
+                      href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}
                       className="sa-btn-primary"
                     >
-                      Book a Walkthrough
+                      Book Free 30-Min Consult
                     </a>
                     <div className="sa-close-direct">
                       <a href="tel:8082507337">{contactPhone}</a>
@@ -230,13 +233,13 @@ function App() {
           <span>© {new Date().getFullYear()} Stay Automatic</span>
           <div className="sa-footer-links">
             <a
-              href="#/merlin"
+              href="#/system"
               onClick={(e) => {
                 e.preventDefault()
-                navigate('merlin')
+                navigate('system')
               }}
             >
-              What is Merlin
+              What is Stay Automatic
             </a>
             <a
               href="#/clients"

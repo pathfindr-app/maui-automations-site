@@ -51,8 +51,8 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           <h2>Real photography, motion design, and CGI.</h2>
         </div>
         <p className="sa-section-lede">
-          We build you a system where you can either snap a photo yourself—backed by simple
-          composition guides so every shot turns out sharp—or have us come shoot your photography,
+          We build you a system where you can either snap a photo yourself (backed by simple
+          composition guides so every shot turns out sharp) or have us come shoot your photography,
           video, motion design, and CGI directly. Never generic outsourced UGC or fake AI product
           images.
         </p>
@@ -79,7 +79,7 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
 
           <p className="sa-compare-caption">
             Glossy stock visuals, random fonts, and generic ad copy that looks identical to every
-            other local feed—and nothing like your actual food or space.
+            other local feed and nothing like your actual food or space.
           </p>
         </div>
 
@@ -128,8 +128,8 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           </div>
 
           <p className="sa-compare-caption">
-            Snap a shot with our composition guide—or book our $750 top-to-bottom business media
-            shoot—then send one message to publish in your locked brand layout everywhere.{' '}
+            Snap a shot with our composition guide, or book our $750 top-to-bottom business media
+            shoot, then send one message to publish in your locked brand layout everywhere.{' '}
             <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
               Media package details →
             </button>

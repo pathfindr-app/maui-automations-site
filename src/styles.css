@@ -1,6 +1,6 @@
 /* =========================================================================
-   Stay Automatic — Swiss Industrial Multi-Page Stylesheet
-   Zero AI-slop italics, zero "//" dividers, zero pillbox spam.
+   Stay Automatic: Swiss Industrial Multi-Page Stylesheet
+   Zero AI-slop italics, zero "//" dividers, zero em dashes, zero pillbox spam.
    ========================================================================= */
 
 :root {
@@ -301,7 +301,7 @@ ol {
   color: var(--ink-soft);
 }
 
-/* Phone Demo — Clean Borderless Presentation + Bottom Example Tabs */
+/* Phone Demo: Clean Borderless Presentation + Bottom Example Tabs */
 .sa-phone-open {
   width: 100%;
   max-width: 400px;
@@ -577,7 +577,7 @@ ol {
   gap: 14px;
 }
 
-/* KPI Grid — 4 cols desktop, 2x2 mobile */
+/* KPI Grid: 4 cols desktop, 2x2 mobile */
 .sa-kpi-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

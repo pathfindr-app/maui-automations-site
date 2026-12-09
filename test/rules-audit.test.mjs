@@ -37,6 +37,20 @@ test('AGENTS.md, always-on rule, and brand-rules-auditor agent spec exist', asyn
   }
 })
 
+test('No em dashes (— / &mdash;) anywhere in index.html or src/ (AI writing ban)', async () => {
+  const files = [path.join(ROOT, 'index.html'), ...(await walkFiles(SRC_DIR, ['.tsx', '.ts', '.css']))]
+  const violations = []
+  for (const file of files) {
+    const lines = (await fs.readFile(file, 'utf8')).split('\n')
+    lines.forEach((line, idx) => {
+      if (line.includes('\u2014') || /&mdash;/i.test(line)) {
+        violations.push(`${path.relative(ROOT, file)}:${idx + 1}: ${line.trim()}`)
+      }
+    })
+  }
+  assert.deepEqual(violations, [], `Banned em dashes found:\n${violations.join('\n')}`)
+})
+
 test('No italic <em> emphasis inside h1/h2/h3 headings (AI slop ban)', async () => {
   const files = getTsxUiFiles(await walkFiles(SRC_DIR, ['.tsx']))
   const violations = []

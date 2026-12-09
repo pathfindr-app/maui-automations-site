@@ -4,11 +4,11 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
   return (
     <div className="sa-container sa-subpage">
       <section className="sa-subhero">
-        <span className="sa-index">Pricing &amp; Packages</span>
+        <span className="sa-index">Pricing &amp; Packages · Free 30-Min Consultations Open Now</span>
         <h1>Straightforward setup, rapid human support, and zero bloat.</h1>
         <p className="sa-subhero-lede">
           Every setup runs in parallel with your existing tools so you never lose direct access, and
-          you own everything we build.
+          you own everything we build. Book a free 30-minute consultation to scope your exact setup.
         </p>
       </section>
 
@@ -17,21 +17,22 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
           <article className="sa-grid-cell sa-price-cell">
             <div className="sa-price-top">
               <span className="sa-cell-num">01 · Core Setup</span>
-              <strong className="sa-price-fig">$1,750</strong>
-              <span className="sa-price-term">One-time build</span>
+              <strong className="sa-price-fig">Starts at $1,750</strong>
+              <span className="sa-price-term">One-time build · Based on scope, team size &amp; users</span>
             </div>
             <h2>Top-to-bottom tool connection + 3 workflows</h2>
             <p>
               We connect your existing accounts in parallel, set up your Merlin dashboard and chat
-              interface, and build your first three core automations—including recommended workflows
-              like turning a single phone photo and note into consistently branded posts across all
-              your social channels and website.
+              interface, and build your first three core automations (including recommended
+              workflows like turning a single phone photo and note into consistently branded posts
+              across all your social channels and website). Final quote depends on scope, company
+              size, and number of users.
             </p>
             <ul className="sa-price-list">
               <li>Parallel connection to your existing tools (direct access guaranteed)</li>
               <li>3 custom automated workflows built and tested</li>
-              <li>Model-agnostic setup (cloud, free, or offline local AI options)</li>
-              <li>Full stack ownership—hand it off or run it independently anytime</li>
+              <li>No vendor lock-in (cloud, free, or offline local options)</li>
+              <li>Full stack ownership so you can run it independently anytime</li>
             </ul>
           </article>
 
@@ -39,17 +40,17 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
             <div className="sa-price-top">
               <span className="sa-cell-num">02 · Ongoing Support</span>
               <strong className="sa-price-fig">$200</strong>
-              <span className="sa-price-term">Per month</span>
+              <span className="sa-price-term">Per month · 2-hour target fix time</span>
             </div>
-            <h2>Rapid troubleshooting—6-hour target fix time</h2>
+            <h2>Rapid troubleshooting: 2-hour target fix time</h2>
             <p>
               Direct human access to Kyle whenever something breaks, changes, or needs tuning. Our
-              target is not just getting you a reply within six hours—it is getting you an actual
-              fix or working solution back within six hours.
+              target is not just getting you a reply within two hours. Our target is getting you an
+              actual fix or working solution back within two hours.
             </p>
             <ul className="sa-price-list">
-              <li>Direct support from Kyle—no ticket queues or outsourced helpdesks</li>
-              <li>6-hour target response and resolution time</li>
+              <li>Direct support from Kyle with no ticket queues or outsourced helpdesks</li>
+              <li>2-hour target response and resolution time</li>
               <li>Keeps us attached to your project as your tools evolve</li>
               <li>Additional custom automations scoped and priced transparently as needed</li>
             </ul>
@@ -63,8 +64,8 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
             </div>
             <h2>Top-to-bottom photography &amp; videography package</h2>
             <p>
-              I come out and shoot your business inside and out—your space, products, food, and
-              team—giving you a real visual library that covers your website, Google listing, and
+              I come out and shoot your business inside and out (your space, products, food, and
+              team), giving you a real visual library that covers your website, Google listing, and
               Merlin marketing workflows for months.
             </p>
             <ul className="sa-price-list">
@@ -91,7 +92,7 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
               <li>Line-by-line review of your current monthly software spend</li>
               <li>Custom-built CRMs, inventory tools, quoting apps, or internal portals</li>
               <li>Cheaper, faster, and tailored strictly to how your team works</li>
-              <li>Reach out for a straightforward consultation and quote</li>
+              <li>Start with a free 30-minute consultation to see what you can cut</li>
             </ul>
           </article>
         </div>
@@ -99,18 +100,18 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
 
       <section className="sa-page-cta">
         <div>
-          <h2>Let’s look at what you’re spending and what Merlin can handle.</h2>
-          <p>Reach out directly—no sales scripts, no pressure.</p>
+          <h2>Book a free 30-minute consultation right now.</h2>
+          <p>Reach out directly to review your current software spend and workflows. No sales scripts, no pressure.</p>
         </div>
         <div className="sa-page-cta-actions">
-          <button type="button" className="sa-btn-secondary" onClick={() => onNavigate('merlin')}>
-            How Merlin Works
+          <button type="button" className="sa-btn-secondary" onClick={() => onNavigate('system')}>
+            What is Stay Automatic
           </button>
           <a
-            href={`mailto:${contactEmail}?subject=Stay%20Automatic%20Pricing%20%26%20Consultation`}
+            href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}
             className="sa-btn-primary"
           >
-            Request a Consultation
+            Book Free 30-Min Consult
           </a>
         </div>
       </section>
