@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 
 const CHAPTERS = [
-  { id: 0, code: '01', label: 'Website & Hours', start: 0.4, end: 6.0 },
-  { id: 1, code: '02', label: 'Photo → Socials', start: 6.3, end: 12.0 },
-  { id: 2, code: '03', label: 'Finances & Stock', start: 12.3, end: 18.0 },
-  { id: 3, code: '04', label: 'Staff Coverage', start: 18.3, end: 24.0 },
+  { id: 0, code: '01', label: 'Website', start: 0.4 },
+  { id: 1, code: '02', label: 'Socials', start: 6.3 },
+  { id: 2, code: '03', label: 'Finances', start: 12.3 },
+  { id: 3, code: '04', label: 'Staff', start: 18.3 },
 ]
 
 export function PhoneStage() {
@@ -35,34 +35,30 @@ export function PhoneStage() {
   }
 
   return (
-    <div className="phone-stage demo-stage-frame phone-demo-frame">
-      <div className="demo-stage-bar">
-        <span className="demo-stage-id">
-          <i className="demo-live-dot" aria-hidden="true" />
-          LIVE DEMO // MERLIN ON YOUR PHONE
-        </span>
-        <span className="demo-stage-hint">Tap 01–04 to jump</span>
+    <div className="sa-demo-frame sa-phone-frame">
+      <div className="sa-demo-bar">
+        <span className="sa-demo-label">Live Phone Demo</span>
+        <span className="sa-demo-hint">Merlin on mobile · Tap 01–04</span>
       </div>
 
-      <div className="blender-cinema-wrap">
+      <div className="sa-phone-viewport">
         <video
           ref={videoRef}
-          className="blender-cinema-video"
+          className="sa-phone-video"
           autoPlay
           loop
           muted
           playsInline
-          preload="auto"
+          preload="metadata"
           poster="./video/stay-automatic-phone-hero-poster.jpg"
-          aria-label="3D Cycles animated smartphone showing Merlin managing website hours, formatting a plant photo across all social platforms, delivering a weekly Square and Stripe financial report with low-stock inventory alerts, and covering a staff shift"
+          aria-label="3D Cycles phone demo showing Merlin managing website hours, formatting a plant photo across socials, delivering a weekly financial and inventory report, and covering a staff shift"
         >
           <source src="./video/stay-automatic-phone-hero.webm" type="video/webm" />
           <source src="./video/stay-automatic-phone-hero.mp4" type="video/mp4" />
         </video>
       </div>
 
-      {/* Architectural Index Rail — Zero Pillboxes */}
-      <div className="index-rail" role="tablist" aria-label="Merlin demo chapters">
+      <div className="sa-chapter-rail" role="tablist" aria-label="Merlin phone chapters">
         {CHAPTERS.map((ch) => {
           const active = activeChapter === ch.id
           return (
@@ -71,11 +67,11 @@ export function PhoneStage() {
               type="button"
               role="tab"
               aria-selected={active}
-              className={`index-tab ${active ? 'active' : ''}`}
+              className={`sa-chapter-btn ${active ? 'is-active' : ''}`}
               onClick={() => jumpToChapter(ch.start, ch.id)}
             >
-              <span className="index-num">{ch.code}</span>
-              <span className="index-lbl">{ch.label}</span>
+              <span className="sa-ch-code">{ch.code}</span>
+              <span className="sa-ch-name">{ch.label}</span>
             </button>
           )
         })}

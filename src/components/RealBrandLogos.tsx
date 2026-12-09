@@ -158,13 +158,14 @@ export function MerlinEmblem({ size = 22 }: { size?: number }) {
         stroke="currentColor"
         strokeWidth="1.75"
         strokeLinejoin="round"
-        fill="rgba(201,166,107,0.16)"
+        fill="currentColor"
+        fillOpacity="0.12"
       />
-      <path d="M14 4.5c2.2-1 3.8-.5 5.2.8" stroke="#D4B078" strokeWidth="1.5" strokeLinecap="round" />
-      <path d="M9.6 18.6h8.8" stroke="#D4B078" strokeWidth="1.7" strokeLinecap="round" />
+      <path d="M14 4.5c2.2-1 3.8-.5 5.2.8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M9.6 18.6h8.8" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
       <path
         d="M14 10.6l.65 1.85 1.85.65-1.85.65L14 15.6l-.65-1.85-1.85-.65 1.85-.65L14 10.6Z"
-        fill="#D4B078"
+        fill="currentColor"
       />
     </svg>
   )
