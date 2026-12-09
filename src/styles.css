@@ -489,6 +489,7 @@ ol {
 /* Compact Interactive Merlin Sample App */
 .sa-app-bar {
   background: var(--bg-subtle);
+  flex-wrap: nowrap;
 }
 
 .sa-app-id {
@@ -496,6 +497,7 @@ ol {
   align-items: center;
   gap: 8px;
   min-width: 0;
+  flex: 1;
 }
 
 .sa-app-client {
