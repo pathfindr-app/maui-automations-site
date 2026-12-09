@@ -119,6 +119,48 @@ async function main() {
   await page.evaluate(() => document.fonts.ready)
   await page.screenshot({ path: path.join(OUT_DIR, 'central_hub.png') })
 
+  // Render crisp 3D Productivity Graph backdrop plate
+  const prodHtml = `<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 640px; height: 340px;
+    background: #141519;
+    color: #f4f2ec;
+    font-family: "Space Grotesk", sans-serif;
+    padding: 24px 28px;
+    border: 3px solid rgba(255,255,255,0.16);
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .top { display: flex; justify-content: space-between; align-items: baseline; }
+  .lbl { font-family: "IBM Plex Mono", monospace; font-size: 20px; letter-spacing: 0.14em; color: rgba(244,242,236,0.78); }
+  .sub { font-family: "IBM Plex Mono", monospace; font-size: 16px; color: rgba(244,242,236,0.42); }
+  .grid { flex: 1; margin-top: 18px; display: flex; flex-direction: column; justify-content: space-between; }
+  .line { width: 100%; height: 1.5px; background: rgba(255,255,255,0.09); }
+</style>
+</head>
+<body>
+  <div class="top">
+    <span class="lbl">PRODUCTIVITY</span>
+    <span class="sub">DAILY OUTPUT</span>
+  </div>
+  <div class="grid">
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+  </div>
+</body>
+</html>`
+  await page.setViewportSize({ width: 640, height: 340 })
+  await page.setContent(prodHtml, { waitUntil: 'networkidle' })
+  await page.evaluate(() => document.fonts.ready)
+  await page.screenshot({ path: path.join(OUT_DIR, 'productivity_panel.png') })
+
   await browser.close()
   console.log('Done rendering Chaos->Order 3D card textures:', OUT_DIR)
 }

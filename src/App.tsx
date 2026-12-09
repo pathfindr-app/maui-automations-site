@@ -4,7 +4,7 @@ import { PhoneStage } from './components/PhoneStage'
 import { MerlinEmblem } from './components/RealBrandLogos'
 
 function App() {
-  const contactEmail = 'kylericketts@protonmail.com'
+  const contactEmail = 'kyle@stayautomatic.com'
   const contactPhone = '808.250.7337'
 
   return (
@@ -38,10 +38,9 @@ function App() {
               <h1>One place to run every part of your business.</h1>
 
               <p className="sa-hero-lede">
-                We build your business one central home around <strong>Merlin</strong>—our system
-                that connects your website manager, financial infrastructure, marketing, inventory,
-                and staff scheduling. Any part of your business we can create or automate, connected
-                together in one calm place.
+                We connect every part of your business—your website manager, finances, marketing,
+                inventory, and team schedule—into <strong>Merlin</strong>: one clean dashboard and
+                simple chat interface you rarely ever have to leave.
               </p>
 
               <div className="sa-hero-actions">

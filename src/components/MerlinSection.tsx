@@ -1,5 +1,5 @@
 import { type FormEvent, useEffect, useRef, useState } from 'react'
-import { MerlinEmblem, PlatformBrandLogo, type PlatformBrandId } from './RealBrandLogos'
+import { PlatformBrandLogo, type PlatformBrandId } from './RealBrandLogos'
 
 type PreviewTab = 'today' | 'apps' | 'numbers'
 type Timeframe = '7d' | '30d' | '90d'
@@ -215,6 +215,12 @@ export function MerlinSection() {
   const [range, setRange] = useState<Timeframe>('30d')
   const [quickPrompt, setQuickPrompt] = useState('')
   const [quickReply, setQuickReply] = useState<string | null>(null)
+  const [casting, setCasting] = useState(false)
+
+  function triggerCast() {
+    setCasting(true)
+    window.setTimeout(() => setCasting(false), 1850)
+  }
 
   useEffect(() => {
     const vid = videoRef.current
@@ -240,6 +246,7 @@ export function MerlinSection() {
 
   function approveItem(id: string) {
     setApprovals((prev) => prev.map((item) => (item.id === id ? { ...item, done: true } : item)))
+    triggerCast()
   }
 
   function resetSample() {
@@ -253,6 +260,7 @@ export function MerlinSection() {
     const clean = quickPrompt.trim()
     if (!clean) return
     setQuickPrompt('')
+    triggerCast()
     if (/financ|sales|money|margin|report/i.test(clean)) {
       setQuickReply('Merlin: 7-day sales are $14,820 across Square and Stripe (+14% vs last week, 24.2% net margin).')
     } else if (/stock|inventory|low|order/i.test(clean)) {
@@ -272,9 +280,18 @@ export function MerlinSection() {
   return (
     <section id="merlin" className="sa-section">
       <div className="sa-section-head">
-        <div className="sa-section-title">
-          <span className="sa-index">01 · Meet Merlin</span>
-          <h2>One system that clears busywork and keeps every tool connected.</h2>
+        <div className="sa-section-title sa-merlin-title-wrap">
+          <img
+            src={casting ? './merlin-cast.gif' : './merlin-idle.gif'}
+            alt="Merlin animated pixel wizard mascot"
+            className="sa-merlin-sprite"
+            width={68}
+            height={68}
+          />
+          <div>
+            <span className="sa-index">01 · Meet Merlin</span>
+            <h2>One system that clears busywork and keeps every tool connected.</h2>
+          </div>
         </div>
         <p className="sa-section-lede">
           We build Merlin around how your business actually runs—connecting your website manager,
@@ -324,8 +341,15 @@ export function MerlinSection() {
       <div className="sa-demo-frame sa-app-frame">
         <div className="sa-demo-bar sa-app-bar">
           <div className="sa-app-id">
-            <MerlinEmblem size={18} />
-            <span className="sa-demo-label">Interactive Sample</span>
+            <img
+              src={casting ? './merlin-cast.gif' : './merlin-idle.gif'}
+              alt=""
+              aria-hidden="true"
+              className="sa-merlin-sprite-mini"
+              width={28}
+              height={28}
+            />
+            <span className="sa-demo-label">Interactive Dashboard Demo</span>
             <span className="sa-app-client">Upcountry Botanical</span>
           </div>
           <button type="button" className="sa-reset-btn" onClick={resetSample}>

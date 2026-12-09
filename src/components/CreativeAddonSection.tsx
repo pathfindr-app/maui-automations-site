@@ -17,25 +17,25 @@ const FORMATS: Record<
     label: 'Instagram 4:5',
     ratioClass: 'fmt-ig',
     imgPosition: '56% 72%',
-    kicker: 'NORTH SHORE MAUI · FRIDAY SPECIAL',
-    headline: 'Garlic Shrimp & Fresh Catch',
-    sub: 'Grilled to order on butcher paper · Open till 7pm',
+    kicker: 'TODAY’S SPECIAL · $18 · 11AM–7PM',
+    headline: 'Garlic Shrimp & Fish Tacos',
+    sub: 'Grilled to order on butcher paper · North Shore Maui',
   },
   tiktok: {
     label: 'TikTok 9:16',
     ratioClass: 'fmt-tt',
     imgPosition: '58% 76%',
-    kicker: 'TODAY AT THE TRUCK',
+    kicker: 'NEW SPECIAL · $18 TODAY',
     headline: 'Fresh Off The Grill',
-    sub: 'Real Maui shrimp & tacos · Pull up till 7pm',
+    sub: 'Garlic shrimp & island fish tacos · Open 11am–7pm',
   },
   website: {
     label: 'Website 16:9',
     ratioClass: 'fmt-web',
     imgPosition: '56% 74%',
-    kicker: 'NOW SERVING · OPEN 7 DAYS',
+    kicker: 'TODAY’S SPECIAL · $18 · 11AM–7PM',
     headline: 'Local Garlic Shrimp & Island Fish Tacos',
-    sub: '11am–7pm daily · Consistent layout across every channel',
+    sub: 'Published across Instagram, TikTok & your website from one message',
   },
 }
 
@@ -51,9 +51,10 @@ export function CreativeAddonSection() {
           <h2>Real photography, motion design, and CGI.</h2>
         </div>
         <p className="sa-section-lede">
-          As an optional add-on, you work directly with a photographer, motion designer, and CGI
-          artist—never outsourced generic UGC or fake AI-generated products. We create real visual
-          assets and lock in your typography and layouts so your brand feels genuine everywhere.
+          We build you a system where you can either snap a photo yourself—backed by simple
+          composition guides so every shot turns out sharp—or have us come shoot your photography,
+          video, motion design, and CGI directly. Never generic outsourced UGC or fake AI product
+          images.
         </p>
       </div>
 
@@ -102,6 +103,15 @@ export function CreativeAddonSection() {
             </div>
           </div>
 
+          {/* Concrete Owner-to-Merlin Chat Example */}
+          <div className="sa-chat-prompt-example">
+            <span className="sa-chat-prompt-who">Sent to Merlin with 1 photo</span>
+            <p>
+              “New special today: Garlic Shrimp &amp; Fish Tacos, $18, available 11am–7pm. Push it
+              to all of our socials and website.”
+            </p>
+          </div>
+
           <div className={`sa-brand-preview ${active.ratioClass}`}>
             <div className="sa-brand-media">
               <img
@@ -118,8 +128,8 @@ export function CreativeAddonSection() {
           </div>
 
           <p className="sa-compare-caption">
-            Real photography, motion, and CGI directed for your actual business—automatically
-            formatted in your locked fonts and layouts for Instagram, TikTok, and your website.
+            Snap a shot with our composition guide—or let us shoot your photo, video, and CGI
+            assets—then send one message to publish in your locked brand layout everywhere.
           </p>
         </div>
       </div>

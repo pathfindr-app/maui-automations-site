@@ -304,8 +304,8 @@ ol {
   color: var(--ink-soft);
 }
 
-/* Phone Demo */
-.sa-phone-frame {
+/* Phone Demo — Clean Borderless Presentation + Bottom Example Tabs */
+.sa-phone-open {
   width: 100%;
   max-width: 440px;
   margin: 0 auto;
@@ -314,7 +314,7 @@ ol {
 .sa-phone-viewport {
   background: var(--media-bg);
   aspect-ratio: 4 / 5;
-  max-height: 490px;
+  max-height: 500px;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -330,8 +330,71 @@ ol {
 .sa-chapter-rail {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
+  border-top: 0;
   background: var(--surface);
+}
+
+.sa-phone-caption {
+  margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+/* Merlin Pixel Mascot Sprite */
+.sa-merlin-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.sa-merlin-sprite {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  object-fit: contain;
+  image-rendering: pixelated;
+  background: #0f0f10;
+  border: 1px solid var(--line-strong);
+  padding: 4px;
+}
+
+.sa-merlin-sprite-mini {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  object-fit: contain;
+  image-rendering: pixelated;
+  background: #0f0f10;
+  padding: 2px;
+}
+
+/* Creative Add-On Owner Chat Prompt Example */
+.sa-chat-prompt-example {
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface-alt);
+}
+
+.sa-chat-prompt-who {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.sa-chat-prompt-example p {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: var(--ink);
 }
 
 .sa-chapter-btn {

@@ -35,12 +35,7 @@ export function PhoneStage() {
   }
 
   return (
-    <div className="sa-demo-frame sa-phone-frame">
-      <div className="sa-demo-bar">
-        <span className="sa-demo-label">Live Phone Demo</span>
-        <span className="sa-demo-hint">Merlin on mobile · Tap 01–04</span>
-      </div>
-
+    <div className="sa-phone-open">
       <div className="sa-phone-viewport">
         <video
           ref={videoRef}
@@ -51,14 +46,14 @@ export function PhoneStage() {
           playsInline
           preload="metadata"
           poster="./video/stay-automatic-phone-hero-poster.jpg"
-          aria-label="3D Cycles phone demo showing Merlin managing website hours, formatting a plant photo across socials, delivering a weekly financial and inventory report, and covering a staff shift"
+          aria-label="Example of the custom Merlin chat interface managing website hours, social posts, weekly finances and inventory, and staff coverage"
         >
           <source src="./video/stay-automatic-phone-hero.webm" type="video/webm" />
           <source src="./video/stay-automatic-phone-hero.mp4" type="video/mp4" />
         </video>
       </div>
 
-      <div className="sa-chapter-rail" role="tablist" aria-label="Merlin phone chapters">
+      <div className="sa-chapter-rail" role="tablist" aria-label="Merlin chat examples">
         {CHAPTERS.map((ch) => {
           const active = activeChapter === ch.id
           return (
@@ -76,6 +71,10 @@ export function PhoneStage() {
           )
         })}
       </div>
+
+      <p className="sa-phone-caption">
+        Example of the custom Merlin chat interface we build for your phone.
+      </p>
     </div>
   )
 }
