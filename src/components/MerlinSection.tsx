@@ -206,7 +206,7 @@ const METRICS_BY_RANGE: Record<Timeframe, MetricSet> = {
   },
 }
 
-export function MerlinSection() {
+export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => void }) {
   const videoRef = useRef<HTMLVideoElement | null>(null)
   const [stage, setStage] = useState(0)
   const [tab, setTab] = useState<PreviewTab>('today')
@@ -278,25 +278,16 @@ export function MerlinSection() {
   const activeApp = CONNECTED_APPS.find((a) => a.id === expandedApp) ?? CONNECTED_APPS[0]
 
   return (
-    <section id="merlin" className="sa-section">
+    <section id="merlin-live" className="sa-section">
       <div className="sa-section-head">
-        <div className="sa-section-title sa-merlin-title-wrap">
-          <img
-            src={casting ? './merlin-cast.gif' : './merlin-idle.gif'}
-            alt="Merlin animated pixel wizard mascot"
-            className="sa-merlin-sprite"
-            width={68}
-            height={68}
-          />
-          <div>
-            <span className="sa-index">01 · Meet Merlin</span>
-            <h2>One system that clears busywork and keeps every tool connected.</h2>
-          </div>
+        <div className="sa-section-title">
+          <span className="sa-index">01 · Meet Merlin</span>
+          <h2>One system that clears busywork and keeps every tool connected.</h2>
         </div>
         <p className="sa-section-lede">
           We build Merlin around how your business actually runs—connecting your website manager,
-          finances, inventory, marketing, and team schedule so routine tasks stay handled and only
-          real decisions land in front of you.
+          finances, inventory, marketing, and team schedule in parallel so routine tasks stay
+          handled and only real decisions land in front of you.
         </p>
       </div>
 
@@ -345,11 +336,11 @@ export function MerlinSection() {
               src={casting ? './merlin-cast.gif' : './merlin-idle.gif'}
               alt=""
               aria-hidden="true"
-              className="sa-merlin-sprite-mini"
+              className="sa-merlin-cutout-mini"
               width={28}
               height={28}
             />
-            <span className="sa-demo-label">Interactive Dashboard Demo</span>
+            <span className="sa-demo-label">Sample Dashboard</span>
             <span className="sa-app-client">Upcountry Botanical</span>
           </div>
           <button type="button" className="sa-reset-btn" onClick={resetSample}>
@@ -555,6 +546,33 @@ export function MerlinSection() {
             <button type="submit">Ask</button>
           </form>
           {quickReply && <div className="sa-quick-reply">{quickReply}</div>}
+        </div>
+      </div>
+
+      {/* Concise 2-Column Parallel Safety & Software Cost Replacement Strip */}
+      <div className="sa-swiss-grid cols-2 sa-callout-strip">
+        <div className="sa-grid-cell">
+          <span className="sa-cell-num">Runs in Parallel · Zero Lock-In</span>
+          <h3>Direct access to every account, always guaranteed.</h3>
+          <p>
+            Merlin runs alongside your existing tools—not as a risky replacement. If there is ever
+            a glitch, Stripe, Square, Google, and your other providers still work directly like
+            before, and you own the stack.
+          </p>
+          <button type="button" className="sa-inline-link" onClick={() => onNavigate('merlin')}>
+            What is Merlin &amp; how setup works →
+          </button>
+        </div>
+        <div className="sa-grid-cell">
+          <span className="sa-cell-num">Software Cost Audit &amp; Custom Builds</span>
+          <h3>Paying out the nose for software you barely use?</h3>
+          <p>
+            We consult on what you spend monthly on bloated CRMs, inventory platforms, and SaaS
+            subscriptions—and build leaner, custom-fitted replacements you actually own.
+          </p>
+          <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
+            See setup pricing &amp; consultation →
+          </button>
         </div>
       </div>
     </section>

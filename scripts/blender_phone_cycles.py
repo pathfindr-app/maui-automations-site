@@ -357,8 +357,9 @@ def setup_cycles_and_compositor():
     scene.render.resolution_x = RES_X
     scene.render.resolution_y = RES_Y
     scene.render.resolution_percentage = 100
+    scene.render.film_transparent = True
     scene.render.image_settings.file_format = "PNG"
-    scene.render.image_settings.color_mode = "RGB"
+    scene.render.image_settings.color_mode = "RGBA"
     scene.render.use_persistent_data = True
 
     # Auto-select best available GPU backend (OPTIX / CUDA for Colab, METAL for Apple Silicon)
@@ -409,23 +410,8 @@ def setup_cycles_and_compositor():
             pass
     scene.view_settings.exposure = 0.0
 
-    # Subtle, disciplined Compositor Bloom (only real specular highlights — zero washed haze)
-    nt = bpy.data.node_groups.new("QuietCinemaComp", "CompositorNodeTree")
-    scene.compositing_node_group = nt
-    nt.interface.new_socket(name="Image", in_out="OUTPUT", socket_type="NodeSocketColor")
-
-    rl = nt.nodes.new("CompositorNodeRLayers")
-    bloom = nt.nodes.new("CompositorNodeGlare")
-    bloom.inputs["Type"].default_value = "Bloom"
-    bloom.inputs["Quality"].default_value = "High"
-    bloom.inputs["Threshold"].default_value = 1.18
-    bloom.inputs["Smoothness"].default_value = 0.85
-    bloom.inputs["Strength"].default_value = 0.16
-    bloom.inputs["Size"].default_value = 0.55
-
-    out = nt.nodes.new("NodeGroupOutput")
-    nt.links.new(rl.outputs["Image"], bloom.inputs["Image"])
-    nt.links.new(bloom.outputs["Image"], out.inputs["Image"])
+    # Clean crisp RGBA silhouette (no bloom spill into alpha) for exact #E8E9E6 compositing
+    scene.compositing_node_group = None
 
 
 def main():

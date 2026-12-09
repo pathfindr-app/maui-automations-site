@@ -39,7 +39,7 @@ const FORMATS: Record<
   },
 }
 
-export function CreativeAddonSection() {
+export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: string) => void }) {
   const [format, setFormat] = useState<ChannelFormat>('instagram')
   const active = FORMATS[format]
 
@@ -128,8 +128,11 @@ export function CreativeAddonSection() {
           </div>
 
           <p className="sa-compare-caption">
-            Snap a shot with our composition guide—or let us shoot your photo, video, and CGI
-            assets—then send one message to publish in your locked brand layout everywhere.
+            Snap a shot with our composition guide—or book our $750 top-to-bottom business media
+            shoot—then send one message to publish in your locked brand layout everywhere.{' '}
+            <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
+              Media package details →
+            </button>
           </p>
         </div>
       </div>
