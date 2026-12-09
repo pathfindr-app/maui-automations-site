@@ -342,10 +342,49 @@ ol {
 
 /* Creative Add-On Owner Chat Prompt Example */
 .sa-chat-prompt-example {
-  padding: 11px 13px;
+  padding: 10px 12px;
   border: 1px solid var(--line);
   border-left: 3px solid var(--accent);
   background: var(--surface-alt);
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.sa-chat-photo-thumb {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  border: 1px solid var(--line-strong);
+  overflow: hidden;
+  background: #14110e;
+  flex-shrink: 0;
+}
+
+.sa-chat-photo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  display: block;
+}
+
+.sa-chat-photo-thumb span {
+  position: absolute;
+  inset: auto 0 0 0;
+  background: rgba(15, 15, 16, 0.86);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-align: center;
+  padding: 2px 0;
+}
+
+.sa-chat-prompt-copy {
+  min-width: 0;
 }
 
 .sa-chat-prompt-who {
@@ -359,9 +398,9 @@ ol {
 }
 
 .sa-chat-prompt-example p {
-  margin-top: 4px;
-  font-size: 0.82rem;
-  line-height: 1.48;
+  margin-top: 3px;
+  font-size: 0.8rem;
+  line-height: 1.44;
   color: var(--ink);
 }
 
@@ -1087,70 +1126,358 @@ ol {
   font-size: 1.05rem;
 }
 
-.sa-brand-preview {
+.sa-brand-stage {
   border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-  background: #f5f1e8;
-  color: #161412;
-  margin: 0 auto;
+  background: var(--bg-subtle);
+  padding: 12px 14px 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.sa-brand-stage-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.sa-poster {
+  position: relative;
   width: 100%;
-}
-
-.sa-brand-preview.fmt-ig .sa-brand-media {
-  aspect-ratio: 4 / 3.4;
-}
-
-.sa-brand-preview.fmt-tt {
-  max-width: 280px;
-}
-
-.sa-brand-preview.fmt-tt .sa-brand-media {
-  aspect-ratio: 9 / 11;
-}
-
-.sa-brand-preview.fmt-web .sa-brand-media {
-  aspect-ratio: 16 / 9;
-}
-
-.sa-brand-media {
+  margin: 0 auto;
   overflow: hidden;
-  background: #111;
+  background: #16120f;
+  color: #faf7f0;
+  box-shadow: 0 12px 28px rgba(15, 15, 16, 0.14);
 }
 
-.sa-brand-media img {
+.sa-poster-photo {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.sa-brand-bar {
-  padding: 12px 14px;
-}
-
-.sa-brand-bar span {
-  display: block;
+.sa-poster-brand {
   font-family: var(--font-mono);
   font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  color: #7c5c38;
   font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #faf7f0;
 }
 
-.sa-brand-bar strong {
+.sa-poster-stamp {
+  display: inline-block;
+  background: #e54d2e;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  line-height: 1.2;
+}
+
+/* 1) Instagram 4:5 Editorial Poster */
+.sa-poster-ig {
+  aspect-ratio: 4 / 5;
+  max-width: 376px;
+}
+
+.sa-poster-ig .sa-poster-photo {
+  object-position: 50% 62%;
+}
+
+.sa-poster-scrim-ig {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 13, 10, 0.72) 0%,
+    rgba(16, 13, 10, 0.1) 20%,
+    rgba(16, 13, 10, 0) 45%,
+    rgba(16, 13, 10, 0.45) 66%,
+    rgba(12, 10, 8, 0.92) 100%
+  );
+}
+
+.sa-poster-frame-ig {
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(250, 247, 240, 0.34);
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sa-poster-top-ig {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(250, 247, 240, 0.24);
+}
+
+.sa-poster-bottom-ig {
+  display: grid;
+  gap: 11px;
+}
+
+.sa-poster-title-ig {
+  display: grid;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: #faf7f0;
+}
+
+.sa-poster-specs-ig {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(250, 247, 240, 0.3);
+}
+
+.sa-poster-specs-ig > div:nth-child(2) {
+  text-align: center;
+}
+
+.sa-poster-specs-ig > div:nth-child(3) {
+  text-align: right;
+}
+
+.sa-poster-specs-ig small {
   display: block;
-  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: rgba(250, 247, 240, 0.68);
+}
+
+.sa-poster-specs-ig strong {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #faf7f0;
+}
+
+/* 2) TikTok 9:16 Vertical Cover */
+.sa-poster-tt {
+  aspect-ratio: 9 / 16;
+  max-width: 266px;
+}
+
+.sa-poster-tt .sa-poster-photo {
+  object-position: 50% 51%;
+}
+
+.sa-poster-scrim-tt {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 11, 9, 0.88) 0%,
+    rgba(14, 11, 9, 0.48) 28%,
+    rgba(14, 11, 9, 0) 47%,
+    rgba(14, 11, 9, 0.12) 68%,
+    rgba(12, 10, 8, 0.92) 100%
+  );
+}
+
+.sa-poster-frame-tt {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(250, 247, 240, 0.28);
+  padding: 14px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sa-poster-top-tt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 7px;
+}
+
+.sa-poster-tt-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.sa-poster-tt-dot {
+  width: 4px;
+  height: 4px;
+  background: #e54d2e;
+}
+
+.sa-poster-title-tt {
+  display: grid;
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 700;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: #faf7f0;
+}
+
+.sa-poster-bottom-tt {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  border: 1px solid rgba(250, 247, 240, 0.36);
+  background: rgba(15, 15, 16, 0.84);
+}
+
+.sa-poster-price-box {
+  background: #e54d2e;
+  color: #ffffff;
+  padding: 9px 11px;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sa-poster-tt-info {
+  padding: 8px 10px;
+  display: grid;
+  align-content: center;
+  gap: 2px;
+}
+
+.sa-poster-tt-info strong {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #faf7f0;
+}
+
+.sa-poster-tt-info span {
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.05em;
+  color: rgba(250, 247, 240, 0.72);
+}
+
+/* 3) Website 16:9 Menu Hero Banner */
+.sa-poster-web {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+}
+
+.sa-poster-photo-web {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 38% 50%;
+  display: block;
+}
+
+.sa-poster-scrim-web {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #16120f 0%,
+    #16120f 37%,
+    rgba(22, 18, 15, 0.92) 50%,
+    rgba(22, 18, 15, 0.24) 66%,
+    rgba(22, 18, 15, 0) 80%
+  );
+}
+
+.sa-poster-frame-web {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(250, 247, 240, 0.26);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.sa-poster-web-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.sa-poster-title-web {
+  display: grid;
+  font-family: var(--font-display);
+  font-size: clamp(1.18rem, 2vw, 1.62rem);
+  font-weight: 700;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: #faf7f0;
+}
+
+.sa-poster-web-sub {
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: rgba(250, 247, 240, 0.8);
+  max-width: 24ch;
+}
+
+.sa-poster-web-foot {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sa-poster-web-price {
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
-  color: #161412;
+  color: #faf7f0;
 }
 
-.sa-brand-bar p {
-  margin-top: 2px;
-  font-size: 0.78rem;
-  color: #544e46;
+.sa-poster-web-cta {
+  border: 1px solid rgba(250, 247, 240, 0.56);
+  background: rgba(22, 18, 15, 0.5);
+  padding: 4px 9px;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #faf7f0;
 }
 
 .sa-compare-caption {
@@ -1408,6 +1735,47 @@ ol {
   .sa-format-btn {
     padding: 6px 4px;
     text-align: center;
+  }
+
+  .sa-brand-stage {
+    padding: 10px 10px 12px;
+  }
+
+  .sa-poster-frame-ig {
+    inset: 10px;
+    padding: 11px 12px;
+  }
+
+  .sa-poster-specs-ig {
+    gap: 8px;
+  }
+
+  .sa-poster-specs-ig strong {
+    font-size: 0.72rem;
+  }
+
+  .sa-poster-frame-web {
+    inset: 8px;
+    padding: 10px 12px;
+    gap: 4px;
+  }
+
+  .sa-poster-title-web {
+    font-size: 1.05rem;
+  }
+
+  .sa-poster-web-sub {
+    font-size: 0.64rem;
+    max-width: 22ch;
+  }
+
+  .sa-poster-web-price {
+    font-size: 0.96rem;
+  }
+
+  .sa-poster-web-cta {
+    padding: 3px 7px;
+    font-size: 0.52rem;
   }
 
   .sa-close-section {

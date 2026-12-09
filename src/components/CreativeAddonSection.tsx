@@ -2,46 +2,28 @@ import { useState } from 'react'
 
 type ChannelFormat = 'instagram' | 'tiktok' | 'website'
 
-const FORMATS: Record<
-  ChannelFormat,
-  {
-    label: string
-    ratioClass: string
-    imgPosition: string
-    kicker: string
-    headline: string
-    sub: string
-  }
-> = {
-  instagram: {
-    label: 'Instagram 4:5',
-    ratioClass: 'fmt-ig',
-    imgPosition: '56% 72%',
-    kicker: 'TODAY’S SPECIAL · $18 · 11AM–7PM',
-    headline: 'Garlic Shrimp & Fish Tacos',
-    sub: 'Grilled to order on butcher paper · North Shore Maui',
-  },
-  tiktok: {
-    label: 'TikTok 9:16',
-    ratioClass: 'fmt-tt',
-    imgPosition: '58% 76%',
-    kicker: 'NEW SPECIAL · $18 TODAY',
-    headline: 'Fresh Off The Grill',
-    sub: 'Garlic shrimp & island fish tacos · Open 11am–7pm',
-  },
-  website: {
-    label: 'Website 16:9',
-    ratioClass: 'fmt-web',
-    imgPosition: '56% 74%',
-    kicker: 'TODAY’S SPECIAL · $18 · 11AM–7PM',
-    headline: 'Local Garlic Shrimp & Island Fish Tacos',
-    sub: 'Published across Instagram, TikTok & your website from one message',
-  },
+const SPECIAL = {
+  brand: 'PAIA TACO CO.',
+  tag: "TODAY'S SPECIAL",
+  titleLine1: 'CRISPY MAHI',
+  titleLine2: 'FISH TACOS',
+  price: '$18',
+  hours: '11AM - 7PM',
+  location: 'PAIA LOT',
+  photo: './generated/fish-tacos-topdown.jpg',
+  promptText:
+    'New special today: Crispy Mahi Fish Tacos, $18, 11am to 7pm at Paia Lot. Post it to Instagram, TikTok, and the website.',
 }
+
+const FORMAT_TABS: { key: ChannelFormat; label: string; spec: string }[] = [
+  { key: 'instagram', label: 'Instagram 4:5', spec: '1080 x 1350 PX · FEED POSTER' },
+  { key: 'tiktok', label: 'TikTok 9:16', spec: '1080 x 1920 PX · VERTICAL SAFE ZONE' },
+  { key: 'website', label: 'Website 16:9', spec: '1920 x 1080 PX · MENU HERO BANNER' },
+]
 
 export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: string) => void }) {
   const [format, setFormat] = useState<ChannelFormat>('instagram')
-  const active = FORMATS[format]
+  const activeTab = FORMAT_TABS.find((t) => t.key === format) ?? FORMAT_TABS[0]
 
   return (
     <section id="creative" className="sa-section">
@@ -88,43 +70,144 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           <div className="sa-compare-head">
             <span className="sa-compare-tag">What we provide instead</span>
             <div className="sa-format-tabs" role="tablist" aria-label="Channel format previews">
-              {(Object.keys(FORMATS) as ChannelFormat[]).map((key) => (
+              {FORMAT_TABS.map((tab) => (
                 <button
-                  key={key}
+                  key={tab.key}
                   type="button"
                   role="tab"
-                  aria-selected={format === key}
-                  className={`sa-format-btn ${format === key ? 'is-active' : ''}`}
-                  onClick={() => setFormat(key)}
+                  aria-selected={format === tab.key}
+                  className={`sa-format-btn ${format === tab.key ? 'is-active' : ''}`}
+                  onClick={() => setFormat(tab.key)}
                 >
-                  {FORMATS[key].label}
+                  {tab.label}
                 </button>
               ))}
             </div>
           </div>
 
-          {/* Concrete Owner-to-Merlin Chat Example */}
+          {/* Concrete Owner-to-Merlin Input: 1 Raw Top-Down Photo + Text */}
           <div className="sa-chat-prompt-example">
-            <span className="sa-chat-prompt-who">Sent to Merlin with 1 photo</span>
-            <p>
-              “New special today: Garlic Shrimp &amp; Fish Tacos, $18, available 11am–7pm. Push it
-              to all of our socials and website.”
-            </p>
+            <div className="sa-chat-photo-thumb">
+              <img
+                src={SPECIAL.photo}
+                alt="Raw top-down photo of crispy mahi fish tacos sent to Merlin"
+              />
+              <span>1 PHOTO</span>
+            </div>
+            <div className="sa-chat-prompt-copy">
+              <span className="sa-chat-prompt-who">Sent to Merlin with 1 photo</span>
+              <p>&ldquo;{SPECIAL.promptText}&rdquo;</p>
+            </div>
           </div>
 
-          <div className={`sa-brand-preview ${active.ratioClass}`}>
-            <div className="sa-brand-media">
-              <img
-                src="./generated/foodtruck-real-shoot.jpg"
-                alt="Editorial food truck visual framed consistently for social and web"
-                style={{ objectPosition: active.imgPosition }}
-              />
+          {/* Studio Output Stage: Text & Info Formatted Directly ON the Photo per Channel */}
+          <div className="sa-brand-stage">
+            <div className="sa-brand-stage-meta">
+              <span>MERLIN AUTO-LAYOUT</span>
+              <span>{activeTab.spec}</span>
             </div>
-            <div className="sa-brand-bar">
-              <span>{active.kicker}</span>
-              <strong>{active.headline}</strong>
-              <p>{active.sub}</p>
-            </div>
+
+            {format === 'instagram' && (
+              <div className="sa-poster sa-poster-ig">
+                <img
+                  src={SPECIAL.photo}
+                  alt="Instagram 4:5 branded poster for Crispy Mahi Fish Tacos"
+                  className="sa-poster-photo"
+                />
+                <div className="sa-poster-scrim-ig" aria-hidden="true" />
+                <div className="sa-poster-frame-ig">
+                  <div className="sa-poster-top-ig">
+                    <span className="sa-poster-brand">{SPECIAL.brand}</span>
+                    <span className="sa-poster-stamp">{SPECIAL.tag}</span>
+                  </div>
+
+                  <div className="sa-poster-bottom-ig">
+                    <div className="sa-poster-title-ig">
+                      <span>{SPECIAL.titleLine1}</span>
+                      <span>{SPECIAL.titleLine2}</span>
+                    </div>
+                    <div className="sa-poster-specs-ig">
+                      <div>
+                        <small>PRICE</small>
+                        <strong>{SPECIAL.price}</strong>
+                      </div>
+                      <div>
+                        <small>TODAY</small>
+                        <strong>{SPECIAL.hours}</strong>
+                      </div>
+                      <div>
+                        <small>LOCATION</small>
+                        <strong>{SPECIAL.location}</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {format === 'tiktok' && (
+              <div className="sa-poster sa-poster-tt">
+                <img
+                  src={SPECIAL.photo}
+                  alt="TikTok 9:16 vertical graphic for Crispy Mahi Fish Tacos"
+                  className="sa-poster-photo"
+                />
+                <div className="sa-poster-scrim-tt" aria-hidden="true" />
+                <div className="sa-poster-frame-tt">
+                  <div className="sa-poster-top-tt">
+                    <div className="sa-poster-tt-meta">
+                      <span className="sa-poster-brand">{SPECIAL.brand}</span>
+                      <span className="sa-poster-tt-dot" aria-hidden="true" />
+                      <span className="sa-poster-brand">MAUI</span>
+                    </div>
+                    <span className="sa-poster-stamp">{SPECIAL.tag}</span>
+                    <div className="sa-poster-title-tt">
+                      <span>{SPECIAL.titleLine1}</span>
+                      <span>{SPECIAL.titleLine2}</span>
+                    </div>
+                  </div>
+
+                  <div className="sa-poster-bottom-tt">
+                    <div className="sa-poster-price-box">{SPECIAL.price}</div>
+                    <div className="sa-poster-tt-info">
+                      <strong>{SPECIAL.hours} TODAY</strong>
+                      <span>{SPECIAL.location} · ORDER NOW</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {format === 'website' && (
+              <div className="sa-poster sa-poster-web">
+                <img
+                  src={SPECIAL.photo}
+                  alt="Website 16:9 hero banner for Crispy Mahi Fish Tacos"
+                  className="sa-poster-photo-web"
+                />
+                <div className="sa-poster-scrim-web" aria-hidden="true" />
+                <div className="sa-poster-frame-web">
+                  <div className="sa-poster-web-head">
+                    <span className="sa-poster-stamp">{SPECIAL.tag}</span>
+                    <span className="sa-poster-brand">{SPECIAL.brand}</span>
+                  </div>
+
+                  <div className="sa-poster-title-web">
+                    <span>{SPECIAL.titleLine1}</span>
+                    <span>{SPECIAL.titleLine2}</span>
+                  </div>
+
+                  <p className="sa-poster-web-sub">
+                    Today {SPECIAL.hours.toLowerCase()} · Paia Lot
+                  </p>
+
+                  <div className="sa-poster-web-foot">
+                    <span className="sa-poster-web-price">{SPECIAL.price}</span>
+                    <span className="sa-poster-web-cta">ORDER AT WINDOW</span>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
 
           <p className="sa-compare-caption">
