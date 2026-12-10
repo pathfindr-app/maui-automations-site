@@ -2141,6 +2141,34 @@ ol {
   color: var(--ink);
 }
 
+.sa-tier-list {
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+  display: grid;
+}
+
+.sa-tier-row {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 2px;
+}
+
+.sa-tier-row strong {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.sa-tier-row span {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
 .sa-price-consult {
   background: var(--surface-alt);
 }

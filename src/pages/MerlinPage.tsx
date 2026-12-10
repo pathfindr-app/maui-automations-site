@@ -18,10 +18,10 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
           </div>
         </div>
         <p className="sa-subhero-lede">
-          One business system to run your business. Stay Automatic connects on top of the tools you
-          already rely on through Merlin, keeping your website, finances, marketing, and daily
-          operations organized in one place without moving your data or locking you to a single
-          provider.
+          One business system to run your business. We run Stay Automatic on Merlin too: it brings
+          every feature you already know from ChatGPT or Claude into one connected workspace,
+          personally tuned to your apps and locked to reliable, repeatable workflows instead of
+          guesswork.
         </p>
       </section>
 
@@ -29,12 +29,12 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
         <div className="sa-swiss-grid cols-2">
           <article className="sa-grid-cell">
             <span className="sa-cell-num">01</span>
-            <h2>Zero vendor lock-in (cloud, free, or offline local).</h2>
+            <h2>Familiar AI chat, locked to repeatable results.</h2>
             <p>
-              Prefer Google Gemini? Plug in your Google account. Prefer ChatGPT or Claude? Plug it
-              in. Want a mix of cloud and free models, or a completely offline local system running
-              privately on your own hardware? Stay Automatic works with all of them without forcing
-              you to move your data or rebuild your workflows.
+              Use the same simple chat workflow you already know from ChatGPT, Claude, or Google
+              Gemini, except Merlin is tuned directly to your business rules and locked to reliable,
+              repeatable steps. Works with cloud, free, or offline local models with zero vendor
+              lock-in.
             </p>
           </article>
 
@@ -44,18 +44,17 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <p>
               Stay Automatic is not a risky rip-and-replace. It connects alongside your existing
               accounts. If there is ever a bug or glitch, as long as Stripe, Square, Google, or your
-              other providers are online, you can log straight into them like you always have. You
-              always keep direct access to every account and every piece of data.
+              other providers are online, you can log straight into them like you always have.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">03</span>
-            <h2>Builds skills automatically and remembers context.</h2>
+            <h2>Build your own workflows (and we vet them).</h2>
             <p>
-              As you work with Merlin, it remembers your brand voice, rules, vendors, and routines.
-              Repeated tasks automatically turn into reliable skills so your setup stays ready for
-              wherever technology goes next.
+              We do not just build your initial automations and walk away. Merlin empowers you and
+              your team to reliably navigate your apps and quickly spin up your own workflows, while
+              our monthly plans audit your stack and vet everything you build so it runs cleanly.
             </p>
           </article>
 
@@ -64,8 +63,8 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <h2>You own the entire stack.</h2>
             <p>
               Everything we build can be handed off cleanly so you own it and can run it without us
-              whenever you choose. Most partners stay on our monthly rapid-support plan for 2-hour
-              target fixes and new workflows, never because they are trapped.
+              anytime. Tiered monthly plans ($50 to $600/mo) exist for continuous stack audits,
+              recommendations, and rapid troubleshooting, never because you are trapped.
             </p>
           </article>
         </div>
@@ -74,12 +73,13 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
       <section className="sa-page-section">
         <div className="sa-section-head">
           <div className="sa-section-title">
-            <span className="sa-index">How Setup Works</span>
-            <h2>Connected in parallel without slowing down your week.</h2>
+            <span className="sa-index">How It Works</span>
+            <h2>Guided by experts from discovery to daily operations.</h2>
           </div>
           <p className="sa-section-lede">
-            We do the heavy lifting, wire everything alongside your existing accounts, and stay
-            reachable directly when you need a change.
+            You can try wiring AI tools together on your own, but it is easy to miss a critical
+            piece or rebuild something an existing tool already does better. We listen first and
+            guide every decision.
           </p>
         </div>
 
@@ -88,26 +88,28 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <span className="sa-cell-num">Step 01</span>
             <h3>Free 30-Minute Consultation</h3>
             <p>
-              We review every app, login, and monthly software bill you currently pay, identifying
-              what to connect right away and where bloated subscriptions can be replaced.
+              A quick, zero-pressure call directly with Kyle to look at how your week runs, what
+              software you are paying for, and whether Stay Automatic makes sense for your team.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">Step 02</span>
-            <h3>Parallel Build + 3 Core Workflows</h3>
+            <h3>Official Discovery &amp; Stack Map</h3>
             <p>
-              We connect your tools in parallel and launch your first three automated workflows,
-              such as photo-to-branded social posting, customer outreach, or daily reporting.
+              We gather every tool you use, listen closely to your goals and pain points, and map
+              out what to connect, what to keep, and what to replace so nothing critical gets
+              missed.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">Step 03</span>
-            <h3>2-Hour Target Support &amp; Ownership</h3>
+            <h3>Build, Self-Serve Workflows &amp; Audits</h3>
             <p>
-              You own the stack from day one. Stay on our monthly plan for direct 2-hour target
-              fixes from Kyle and add custom automations whenever your business grows.
+              We build your parallel setup and core automations, show you how to create your own
+              workflows, and offer tiered monthly support ($50 to $600/mo) for ongoing stack audits,
+              workflow vetting, and rapid fixes.
             </p>
           </article>
         </div>
@@ -116,7 +118,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
       <section className="sa-page-cta">
         <div>
           <h2>Ready to see how Stay Automatic fits your current tools?</h2>
-          <p>We are offering free 30-minute consultations right now directly with Kyle.</p>
+          <p>Book a free 30-minute consultation directly with Kyle and get a custom quote.</p>
         </div>
         <div className="sa-page-cta-actions">
           <button type="button" className="sa-btn-secondary" onClick={() => onNavigate('pricing')}>

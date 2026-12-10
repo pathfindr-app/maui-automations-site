@@ -285,9 +285,10 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
           <h2>One system that clears busywork and keeps every tool connected.</h2>
         </div>
         <p className="sa-section-lede">
-          We build Merlin around how your business actually runs, connecting your website manager,
-          finances, inventory, marketing, and team schedule in parallel so routine tasks stay
-          handled and only real decisions land in front of you.
+          We run Stay Automatic on Merlin too. Every feature you expect from ChatGPT or Claude lives
+          inside one dashboard and chat, locked to predictable, repeatable workflows across your
+          finances, inventory, website, scheduling, and socials while empowering you to build new
+          workflows of your own.
         </p>
       </div>
 

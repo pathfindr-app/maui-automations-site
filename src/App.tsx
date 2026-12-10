@@ -136,9 +136,10 @@ function App() {
                   <h1>One place to run every part of your business.</h1>
 
                   <p className="sa-hero-lede">
-                    We connect your website manager, finances, marketing, inventory, and team
-                    schedule into <strong>Merlin</strong>: one clean dashboard and simple chat
-                    interface you rarely ever have to leave.
+                    We connect your apps, finances, inventory, website, and scheduling into{' '}
+                    <strong>Merlin</strong>: the same familiar chat experience as ChatGPT or Claude,
+                    personally tuned to your business with reliable, repeatable workflows. We build
+                    the system and empower you to navigate and expand it yourself.
                   </p>
 
                   <div className="sa-hero-actions">
@@ -199,7 +200,7 @@ function App() {
                 <div className="sa-close-card">
                   <div className="sa-close-copy">
                     <span className="sa-index">
-                      Free 30-Min Consultations · Starts at $1,750 · $200/mo 2-Hr Fix Target
+                      Free 30-Min Consultations · Custom Setup Quotes · Ongoing Support $50 - $600/mo
                     </span>
                     <h2>Small roster. Direct access to who built it.</h2>
                     <p>
