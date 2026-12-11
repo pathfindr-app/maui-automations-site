@@ -137,9 +137,9 @@ function App() {
 
                   <p className="sa-hero-lede">
                     At its core, <strong>Merlin</strong> is its own computer in the cloud or your
-                    office. I connect your website manager, financial infrastructure, marketing,
-                    inventory, and scheduling into one familiar workspace. I build and monitor it so
-                    you can run and expand it yourself.
+                    office. I connect your website, financial infrastructure, marketing, inventory,
+                    and scheduling with your AI provider of choice in one familiar workspace. I
+                    build and monitor it so you can run and expand it yourself.
                   </p>
 
                   <div className="sa-hero-actions">

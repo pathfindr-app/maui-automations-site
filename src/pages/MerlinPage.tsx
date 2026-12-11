@@ -106,7 +106,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
               <span className="sa-cell-num">02 · Connects Your Tools</span>
               <h2>One message pulls every lever.</h2>
               <p>
-                Merlin links your POS, messaging, inventory, and website manager into one connected
+                Merlin links your POS, messaging, inventory, and website into one connected
                 workflow. Choose one-tap approval on sensitive actions or let routine steps run
                 automatically.
               </p>
