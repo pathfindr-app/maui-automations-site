@@ -1,5 +1,17 @@
+const PRICING_JUMPS = [
+  { id: 'pricing-build', code: '01', label: 'Core Build' },
+  { id: 'pricing-support', code: '02', label: 'Ongoing Support' },
+  { id: 'pricing-media', code: '03', label: 'Media Shoot' },
+  { id: 'pricing-custom', code: '04', label: 'Custom Tools' },
+  { id: 'pricing-costs', code: '05', label: 'Run Costs' },
+]
+
 export function PricingPage({ onNavigate }: { onNavigate: (route: string) => void }) {
   const contactEmail = 'kyle@stayautomatic.com'
+
+  function jumpTo(id: string) {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
 
   return (
     <div className="sa-container sa-subpage">
@@ -10,34 +22,50 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
           Every setup plugs into your existing tools, keeps every account in your hands, and gives
           you full ownership of what I build. Start with a free 30-minute consultation.
         </p>
+
+        <nav className="sa-jump-nav" aria-label="Jump to pricing section">
+          {PRICING_JUMPS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className="sa-jump-btn"
+              onClick={() => jumpTo(item.id)}
+            >
+              <span>{item.code}</span>
+              {item.label}
+            </button>
+          ))}
+        </nav>
       </section>
 
-      <section className="sa-page-section">
-        <div className="sa-swiss-grid cols-2">
-          <article className="sa-grid-cell sa-price-cell">
-            <div className="sa-price-top">
+      <section className="sa-page-section sa-flow-section">
+        <div className="sa-price-flow">
+          <article id="pricing-build" className="sa-price-card">
+            <div className="sa-price-rail">
               <span className="sa-cell-num">01 · Core Build</span>
               <strong className="sa-price-fig">Free Quote</strong>
               <span className="sa-price-term">
                 Milestone-based · Scoped after 1-hour discovery
               </span>
             </div>
-            <h2>Full tool connection &amp; custom automations</h2>
-            <p>
-              You only pay as working pieces go live. Milestone 1 connects your tools and accounts.
-              Milestone 2 covers launch and team training. Each contracted automation is billed
-              after a live demo and sign-off.
-            </p>
-            <ul className="sa-price-list">
-              <li>Free 30-minute fit call followed by 1-hour discovery</li>
-              <li>Direct connection to your AI provider and existing tools</li>
-              <li>Per-automation live demo, sign-off, and clean key handoff</li>
-              <li>Full ownership with cloud or office machine options</li>
-            </ul>
+            <div className="sa-price-detail">
+              <h2>Full tool connection &amp; custom automations</h2>
+              <p>
+                You only pay as working pieces go live. Milestone 1 connects your tools and
+                accounts. Milestone 2 covers launch and team training. Each contracted automation is
+                billed after a live demo and sign-off.
+              </p>
+              <ul className="sa-price-list">
+                <li>Free 30-minute fit call followed by 1-hour discovery</li>
+                <li>Direct connection to your AI provider and existing tools</li>
+                <li>Per-automation live demo, sign-off, and clean key handoff</li>
+                <li>Full ownership with cloud or office machine options</li>
+              </ul>
+            </div>
           </article>
 
-          <article className="sa-grid-cell sa-price-cell">
-            <div className="sa-price-top">
+          <article id="pricing-support" className="sa-price-card">
+            <div className="sa-price-rail">
               <span className="sa-cell-num">
                 02 · Ongoing Support &amp; Forward-Deployed Engineering
               </span>
@@ -46,86 +74,92 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
                 Per month · Tiered support &amp; embedded engineering
               </span>
             </div>
-            <h2>Monitoring, team training &amp; embedded engineering</h2>
-            <p>
-              Keep your system sharp as your business grows, from automated assistant support up to
-              having me embedded directly as your Forward-Deployed Engineer.
-            </p>
-            <div className="sa-tier-list">
-              <div className="sa-tier-row">
-                <strong>Essentials · $50/mo</strong>
-                <span>
-                  Direct access to my backend Merlin assistant for automated, system-specific
-                  guidance.
-                </span>
+            <div className="sa-price-detail">
+              <h2>Monitoring, team training &amp; embedded engineering</h2>
+              <p>
+                Keep your system sharp as your business grows, from automated assistant support up
+                to having me embedded directly as your Forward-Deployed Engineer.
+              </p>
+              <div className="sa-tier-list">
+                <div className="sa-tier-row">
+                  <strong>Essentials · $50/mo</strong>
+                  <span>
+                    Direct access to my backend Merlin assistant for automated, system-specific
+                    guidance.
+                  </span>
+                </div>
+                <div className="sa-tier-row">
+                  <strong>Growth · $200/mo</strong>
+                  <span>
+                    Ongoing stack audits, tool recommendations, priority troubleshooting, and
+                    automated Git system backups (no sensitive client data stored).
+                  </span>
+                </div>
+                <div className="sa-tier-row">
+                  <strong>Forward-Deployed Engineer · $750+/mo</strong>
+                  <span>
+                    Officially add me as your Forward-Deployed Engineer: weekly standup calls,
+                    direct troubleshooting with a 2-hour response target, instant AI provider
+                    failovers, and ongoing automation expansion.
+                  </span>
+                </div>
               </div>
-              <div className="sa-tier-row">
-                <strong>Growth · $200/mo</strong>
-                <span>
-                  Ongoing stack audits, tool recommendations, priority troubleshooting, and
-                  automated Git system backups (no sensitive client data stored).
-                </span>
-              </div>
-              <div className="sa-tier-row">
-                <strong>Forward-Deployed Engineer · $750+/mo</strong>
-                <span>
-                  Officially add me as your Forward-Deployed Engineer: weekly standup calls, direct
-                  troubleshooting with a 2-hour response target, instant AI provider failovers, and
-                  ongoing automation expansion.
-                </span>
-              </div>
+              <p className="sa-tier-note">
+                Focused on keeping your automations and ops humming; standalone custom software
+                builds are quoted separately.
+              </p>
             </div>
-            <p className="sa-tier-note">
-              Focused on keeping your automations and ops humming; standalone custom software builds
-              are quoted separately.
-            </p>
           </article>
 
-          <article className="sa-grid-cell sa-price-cell">
-            <div className="sa-price-top">
+          <article id="pricing-media" className="sa-price-card">
+            <div className="sa-price-rail">
               <span className="sa-cell-num">03 · Marketing &amp; Brand Wing</span>
               <strong className="sa-price-fig">$750</strong>
               <span className="sa-price-term">Full business media shoot</span>
             </div>
-            <h2>On-location photography &amp; video library</h2>
-            <p>
-              I shoot your business on location: your space, job sites, products, and team. You get
-              a real visual library built for your website, Google listing, and locked brand
-              templates.
-            </p>
-            <ul className="sa-price-list">
-              <li>Full on-location photography and video shoot</li>
-              <li>You own 100% of the finished assets</li>
-              <li>Pairs directly with my quick shoot guides and locked brand kit</li>
-              <li>Motion design and CGI add-ons scoped per project</li>
-            </ul>
+            <div className="sa-price-detail">
+              <h2>On-location photography &amp; video library</h2>
+              <p>
+                I shoot your business on location: your space, job sites, products, and team. You
+                get a real visual library built for your website, Google listing, and locked brand
+                templates.
+              </p>
+              <ul className="sa-price-list">
+                <li>Full on-location photography and video shoot</li>
+                <li>You own 100% of the finished assets</li>
+                <li>Pairs directly with my quick shoot guides and locked brand kit</li>
+                <li>Motion design and CGI add-ons scoped per project</li>
+              </ul>
+            </div>
           </article>
 
-          <article className="sa-grid-cell sa-price-cell sa-price-consult">
-            <div className="sa-price-top">
+          <article id="pricing-custom" className="sa-price-card sa-price-consult">
+            <div className="sa-price-rail">
               <span className="sa-cell-num">04 · Custom Tools &amp; Software Replacement</span>
               <strong className="sa-price-fig">Custom Quote</strong>
               <span className="sa-price-term">
                 Scoped separately · Standalone tools you own
               </span>
             </div>
-            <h2>Streamline your stack with custom tools</h2>
-            <p>
-              Looking to build a standalone CRM, inventory tracker, quoting app, or custom internal
-              portal? I scope and build focused tools tailored to your operation and owned outright
-              by you.
-            </p>
-            <ul className="sa-price-list">
-              <li>Line-by-line review of your current monthly software stack</li>
-              <li>Custom CRMs, inventory trackers, quoting apps, or internal portals</li>
-              <li>Clean integration straight into your Merlin workspace</li>
-              <li>Scoped independently from monthly automation support</li>
-            </ul>
+            <div className="sa-price-detail">
+              <h2>Streamline your stack with custom tools</h2>
+              <p>
+                Looking to build a standalone CRM, inventory tracker, quoting app, or custom
+                internal portal? I scope and build focused tools tailored to your operation and
+                owned outright by you.
+              </p>
+              <ul className="sa-price-list">
+                <li>Line-by-line review of your current monthly software stack</li>
+                <li>Custom CRMs, inventory trackers, quoting apps, or internal portals</li>
+                <li>Clean integration straight into your Merlin workspace</li>
+                <li>Scoped independently from monthly automation support</li>
+              </ul>
+            </div>
           </article>
         </div>
       </section>
 
-      <section className="sa-page-section">
+      <section id="pricing-costs" className="sa-page-section sa-flow-anchor">
         <div className="sa-infra-strip">
           <div className="sa-infra-grid">
             <div className="sa-infra-cell">

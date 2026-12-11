@@ -1,5 +1,18 @@
+const HOW_JUMPS = [
+  { id: 'how-computer', code: '01', label: 'Computer' },
+  { id: 'how-connect', code: '02', label: 'Connects Tools' },
+  { id: 'how-team', code: '03', label: 'Safeguards' },
+  { id: 'how-ownership', code: '04', label: 'Ownership' },
+  { id: 'how-steps', code: '05', label: 'Process' },
+  { id: 'how-ongoing', code: '06', label: 'Ongoing' },
+]
+
 export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void }) {
   const contactEmail = 'kyle@stayautomatic.com'
+
+  function jumpTo(id: string) {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
 
   return (
     <div className="sa-container sa-subpage">
@@ -21,11 +34,25 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
           Merlin runs on its own computer in the cloud or your office. I plug in your AI provider
           and connect your daily tools into one workspace built for how you actually work.
         </p>
+
+        <nav className="sa-jump-nav" aria-label="Jump to section">
+          {HOW_JUMPS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className="sa-jump-btn"
+              onClick={() => jumpTo(item.id)}
+            >
+              <span>{item.code}</span>
+              {item.label}
+            </button>
+          ))}
+        </nav>
       </section>
 
-      <section className="sa-page-section">
-        <div className="sa-swiss-grid cols-2 sa-how-cards">
-          <article className="sa-grid-cell sa-how-cell">
+      <section className="sa-page-section sa-flow-section">
+        <div className="sa-how-flow">
+          <article id="how-computer" className="sa-how-chapter">
             <div className="sa-how-media">
               <video
                 className="sa-how-video"
@@ -59,7 +86,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             </div>
           </article>
 
-          <article className="sa-grid-cell sa-how-cell">
+          <article id="how-connect" className="sa-how-chapter">
             <div className="sa-how-media">
               <video
                 className="sa-how-video"
@@ -94,7 +121,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             </div>
           </article>
 
-          <article className="sa-grid-cell sa-how-cell">
+          <article id="how-team" className="sa-how-chapter">
             <div className="sa-how-media">
               <video
                 className="sa-how-video"
@@ -128,7 +155,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             </div>
           </article>
 
-          <article className="sa-grid-cell sa-how-cell">
+          <article id="how-ownership" className="sa-how-chapter">
             <div className="sa-how-media">
               <video
                 className="sa-how-video"
@@ -164,7 +191,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
         </div>
       </section>
 
-      <section className="sa-page-section">
+      <section id="how-steps" className="sa-page-section sa-flow-anchor">
         <div className="sa-section-head">
           <div className="sa-section-title">
             <span className="sa-index">Step by Step · How Projects Run</span>
@@ -207,7 +234,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
         </div>
       </section>
 
-      <section className="sa-page-section">
+      <section id="how-ongoing" className="sa-page-section sa-flow-anchor">
         <div className="sa-ongoing-band">
           <div className="sa-ongoing-head">
             <div className="sa-ongoing-copy">
