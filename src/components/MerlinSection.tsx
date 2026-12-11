@@ -285,7 +285,7 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
           <h2>One system that clears busywork and keeps every tool connected.</h2>
         </div>
         <p className="sa-section-lede">
-          We run Stay Automatic on Merlin too. Watch how it clears scattered daily tasks below, then
+          I run Stay Automatic on Merlin too. Watch how it clears scattered daily tasks below, then
           click through a sample workspace to approve actions, inspect connected tools, and check
           performance.
         </p>
@@ -534,7 +534,7 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
             </div>
           )}
 
-          {/* Compact 1-Line Quick Ask Merlin Bar (replaces a separate bloated Chat tab!) */}
+          {/* Compact 1-Line Quick Ask Merlin Bar */}
           <form className="sa-quick-ask" onSubmit={askMerlin}>
             <input
               type="text"
@@ -566,8 +566,8 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
           <span className="sa-cell-num">Software Audit &amp; Custom Builds</span>
           <h3>Build lean custom tools you own outright.</h3>
           <p>
-            We review your monthly software stack and build focused tools directly inside Merlin for
-            scheduling, inventory, or CRM, tailored to your team and owned by you.
+            I review your monthly software stack and build focused scheduling, inventory, or CRM
+            tools directly inside Merlin, tailored to how your team works.
           </p>
           <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
             See setup pricing &amp; consultation →

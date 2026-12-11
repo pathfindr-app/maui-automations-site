@@ -1,3 +1,5 @@
+import { TeHardwareIcon } from '../components/TeHardwareIcons'
+
 export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void }) {
   const contactEmail = 'kyle@stayautomatic.com'
 
@@ -13,55 +15,146 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             height={56}
           />
           <div>
-            <span className="sa-index">How It Works · Merlin</span>
-            <h1>One business system with full ownership.</h1>
+            <span className="sa-index">How It Works · Me &amp; Merlin</span>
+            <h1>A real computer wired around your business.</h1>
           </div>
         </div>
         <p className="sa-subhero-lede">
-          At its core, Merlin is its own computer in the cloud or your office. We run Stay Automatic
-          on it ourselves. It connects your tools into one workspace built around your daily
-          workflows.
+          Merlin runs on its own computer in the cloud or your office. I plug in your AI provider
+          and connect your daily tools into one workspace built for how you actually work.
         </p>
       </section>
 
       <section className="sa-page-section">
-        <div className="sa-swiss-grid cols-2">
-          <article className="sa-grid-cell">
-            <span className="sa-cell-num">01</span>
-            <h2>A dedicated computer that feels familiar.</h2>
-            <p>
-              Talk to Merlin like ChatGPT, Claude, or Google Gemini while it handles real work
-              across your connected tools. Runs on cloud, free, or offline local setups you can move
-              anytime.
-            </p>
+        <div className="sa-swiss-grid cols-2 sa-how-cards">
+          <article className="sa-grid-cell sa-how-cell">
+            <div className="sa-how-media">
+              <video
+                className="sa-how-video"
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                poster="./video/how-01-computer-poster.jpg"
+                aria-label="Dedicated Merlin computer workspace animation"
+              >
+                <source src="./video/how-01-computer.webm" type="video/webm" />
+                <source src="./video/how-01-computer.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div className="sa-how-body">
+              <span className="sa-cell-num">01 · Dedicated Computer</span>
+              <h2>A full computer that runs any AI.</h2>
+              <p>
+                Merlin runs on a real machine just like yours: downloading files, storing records,
+                running code, and finishing tasks end to end. Plug in whichever AI provider you
+                prefer, and I shape it into a dedicated assistant for your operation.
+              </p>
+              <div className="sa-how-example">
+                <strong>Real Capability</strong>
+                <span>
+                  Not just a chat window. Merlin works directly with files, scripts, browsers, and
+                  apps on its own machine.
+                </span>
+              </div>
+            </div>
           </article>
 
-          <article className="sa-grid-cell">
-            <span className="sa-cell-num">02</span>
-            <h2>Connects your tools. Every account stays yours.</h2>
-            <p>
-              Merlin plugs into your finances, scheduling, inventory, and website manager while your
-              team keeps using the tools they already know. Every login and account stays in your
-              name.
-            </p>
+          <article className="sa-grid-cell sa-how-cell">
+            <div className="sa-how-media">
+              <video
+                className="sa-how-video"
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                poster="./video/how-02-connect-poster.jpg"
+                aria-label="Connected tools workflow animation"
+              >
+                <source src="./video/how-02-connect.webm" type="video/webm" />
+                <source src="./video/how-02-connect.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div className="sa-how-body">
+              <span className="sa-cell-num">02 · Connects Your Tools</span>
+              <h2>One message pulls every lever.</h2>
+              <p>
+                Merlin links your POS, messaging, inventory, and website manager into one connected
+                workflow. Choose one-tap approval on sensitive actions or let routine steps run
+                automatically.
+              </p>
+              <div className="sa-how-example">
+                <strong>Everyday Example</strong>
+                <span>
+                  A customer calls about a replacement order. One message to Merlin looks up the POS
+                  record, texts them for their shipping address, updates stock, and queues the
+                  shipment.
+                </span>
+              </div>
+            </div>
           </article>
 
-          <article className="sa-grid-cell">
-            <span className="sa-cell-num">03</span>
-            <h2>Built and safeguarded. Yours to expand.</h2>
-            <p>
-              We set up and protect your core system, then show your team how to build new workflows
-              on your own. Optional monthly plans keep everything reviewed and tuned as you grow.
-            </p>
+          <article className="sa-grid-cell sa-how-cell">
+            <div className="sa-how-media">
+              <video
+                className="sa-how-video"
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                poster="./video/how-03-safeguard-poster.jpg"
+                aria-label="Safeguarded permissions and guidance animation"
+              >
+                <source src="./video/how-03-safeguard.webm" type="video/webm" />
+                <source src="./video/how-03-safeguard.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div className="sa-how-body">
+              <span className="sa-cell-num">03 · Built, Safeguarded &amp; Guided</span>
+              <h2>Your Forward-Deployed Engineer.</h2>
+              <p>
+                I shape Merlin around your real workflow, lock down permissions for security and
+                compliance, and coach your staff into a calmer daily rhythm. Your team gets a safe
+                sandbox to test new ideas while core operations stay protected.
+              </p>
+              <div className="sa-how-example">
+                <strong>Safe Experimentation</strong>
+                <span>
+                  Your team stays free to experiment. I handle the guardrails, permissions, and
+                  compliance boundaries.
+                </span>
+              </div>
+            </div>
           </article>
 
-          <article className="sa-grid-cell">
-            <span className="sa-cell-num">04</span>
-            <h2>You own the entire stack.</h2>
-            <p>
-              You own everything we build and can run it independently anytime. Optional monthly
-              plans ($50 to $600/mo) cover ongoing stack audits, guidance, and direct support.
-            </p>
+          <article className="sa-grid-cell sa-how-cell">
+            <div className="sa-how-media">
+              <img
+                src="./generated/merlin-ownership-pixel.png"
+                alt="Pixel art diorama showing full client ownership of Merlin servers, keys, and code"
+                className="sa-how-pixel-img"
+                loading="lazy"
+              />
+            </div>
+            <div className="sa-how-body">
+              <span className="sa-cell-num">04 · Full Ownership</span>
+              <h2>You own everything I build.</h2>
+              <p>
+                Every workflow, server config, and custom tool stays in your name and runs on its
+                own anytime. Automated Git snapshots back up your system setup cleanly while keeping
+                sensitive business data out of the repo.
+              </p>
+              <div className="sa-how-example">
+                <strong>Clean Handoff</strong>
+                <span>
+                  Zero lock-in. Full credentials, clean repo history, and direct ownership from day
+                  one.
+                </span>
+              </div>
+            </div>
           </article>
         </div>
       </section>
@@ -69,12 +162,12 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
       <section className="sa-page-section">
         <div className="sa-section-head">
           <div className="sa-section-title">
-            <span className="sa-index">How It Works</span>
-            <h2>Guided by experts from discovery to daily operations.</h2>
+            <span className="sa-index">Step by Step · How Projects Run</span>
+            <h2>Clear milestones from first call to key handoff.</h2>
           </div>
           <p className="sa-section-lede">
-            Good automation starts with listening. We map your actual tools and goals first, then
-            build only what makes your week faster.
+            Every project starts with a real conversation and moves forward one proven milestone at
+            a time.
           </p>
         </div>
 
@@ -83,35 +176,73 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <span className="sa-cell-num">Step 01</span>
             <h3>Free 30-Minute Consultation</h3>
             <p>
-              A quick, zero-pressure call directly with Kyle to look at how your week runs, what
-              software you are paying for, and whether Stay Automatic makes sense for your team.
+              A relaxed, zero-pressure call directly with me to talk through your goals, get a feel
+              for your operation, and confirm a genuine fit on both sides.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">Step 02</span>
-            <h3>Official Discovery &amp; Stack Map</h3>
+            <h3>Official Discovery (1 Hour)</h3>
             <p>
-              We audit every tool you use, review your goals, and map out what to connect, keep, and
-              simplify.
+              Once both sides are ready to move forward, I run a focused 1-hour session mapping your
+              exact tools, accounts, and daily workflows to deliver a clear, itemized build quote.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">Step 03</span>
-            <h3>Build, Training &amp; Ongoing Support</h3>
+            <h3>Milestone Build &amp; Key Handoff</h3>
             <p>
-              We build your connected workspace and core automations, train your team to create new
-              workflows, and stay available on monthly plans for stack reviews and rapid help.
+              You only pay as working pieces go live. Milestone 1 connects your tools and accounts.
+              Milestone 2 covers launch and team training. After that, each automation is demoed
+              live, signed off, and handed over with full keys.
             </p>
           </article>
         </div>
       </section>
 
+      <section className="sa-page-section">
+        <div className="sa-ongoing-band">
+          <div className="sa-ongoing-head">
+            <div className="sa-te-icon-box" aria-hidden="true">
+              <TeHardwareIcon kind="support" size={38} />
+            </div>
+            <div className="sa-ongoing-copy">
+              <span className="sa-index">Ongoing · Forward-Deployed Engineering</span>
+              <h2>Keep a dedicated engineer in your corner after launch.</h2>
+              <p>
+                After launch, optional monthly plans cover system monitoring, team training,
+                automated Git backups, instant AI failovers, and new automations as your business
+                grows.
+              </p>
+            </div>
+            <div className="sa-ongoing-action">
+              <button
+                type="button"
+                className="sa-btn-secondary"
+                onClick={() => onNavigate('pricing')}
+              >
+                View ongoing plans &rarr;
+              </button>
+            </div>
+          </div>
+          <div className="sa-ongoing-specs">
+            <div className="sa-ongoing-spec">Continuous Monitoring</div>
+            <div className="sa-ongoing-spec">Team &amp; New-Hire Training</div>
+            <div className="sa-ongoing-spec">Git System Snapshots</div>
+            <div className="sa-ongoing-spec">Rapid Automation Expansion</div>
+          </div>
+        </div>
+      </section>
+
       <section className="sa-page-cta">
         <div>
-          <h2>Ready to see how Stay Automatic fits your current tools?</h2>
-          <p>Book a free 30-minute consultation directly with Kyle and get a custom quote.</p>
+          <h2>Ready to see how Merlin fits your current tools?</h2>
+          <p>
+            Book a free 30-minute consultation directly with me to explore the fit and map your
+            setup.
+          </p>
         </div>
         <div className="sa-page-cta-actions">
           <button type="button" className="sa-btn-secondary" onClick={() => onNavigate('pricing')}>

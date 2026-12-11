@@ -2534,3 +2534,327 @@ ol {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================================
+   HOW IT WORKS MEDIA CARDS, ONGOING BAND & TEENAGE ENGINEERING PRICING UI
+   ========================================================================= */
+.sa-how-cards .sa-how-cell {
+  padding: 0;
+  gap: 0;
+}
+
+.sa-how-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--media-bg);
+  border-bottom: 1px solid var(--line-strong);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.sa-how-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sa-how-pixel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.sa-how-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.sa-how-example {
+  margin-top: auto;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface-alt);
+  display: grid;
+  gap: 4px;
+}
+
+.sa-how-example strong {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.sa-how-example span {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+/* Dedicated Ongoing Highlight Band */
+.sa-ongoing-band {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  display: grid;
+}
+
+.sa-ongoing-head {
+  padding: 26px 28px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: start;
+}
+
+.sa-ongoing-copy {
+  display: grid;
+  gap: 8px;
+}
+
+.sa-ongoing-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.sa-ongoing-copy p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 64ch;
+}
+
+.sa-ongoing-action {
+  align-self: center;
+}
+
+.sa-ongoing-specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line-strong);
+  background: var(--surface-alt);
+}
+
+.sa-ongoing-spec {
+  padding: 13px 16px;
+  border-right: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sa-ongoing-spec:last-child {
+  border-right: 0;
+}
+
+.sa-ongoing-spec::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+/* Pricing Hardware Icon Row & Tier Note */
+.sa-price-head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.sa-price-head-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.sa-te-icon-box {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-alt);
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+}
+
+.sa-tier-note {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.48;
+  color: var(--ink-muted);
+}
+
+/* Teenage Engineering Infrastructure & Operating Costs Strip */
+.sa-infra-strip {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+}
+
+.sa-infra-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sa-infra-cell {
+  padding: 26px 28px;
+  border-right: 1px solid var(--line-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sa-infra-cell:last-child {
+  border-right: 0;
+  background: var(--surface-alt);
+}
+
+.sa-infra-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+.sa-infra-cell h2 {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.sa-infra-cell p {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.sa-infra-fig {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 900px) {
+  .sa-ongoing-head {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .sa-ongoing-action {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .sa-ongoing-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sa-ongoing-spec {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .sa-ongoing-spec:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .sa-ongoing-spec:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+
+  .sa-infra-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sa-infra-cell {
+    border-right: 0;
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  .sa-infra-cell:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .sa-how-body {
+    padding: 16px;
+  }
+
+  .sa-how-example {
+    padding: 10px 12px;
+  }
+
+  .sa-ongoing-head {
+    grid-template-columns: 1fr;
+    padding: 18px 16px;
+    gap: 14px;
+  }
+
+  .sa-ongoing-action {
+    width: 100%;
+  }
+
+  .sa-ongoing-specs {
+    grid-template-columns: 1fr;
+  }
+
+  .sa-ongoing-spec {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 11px 14px;
+  }
+
+  .sa-ongoing-spec:last-child {
+    border-bottom: 0;
+  }
+
+  .sa-te-icon-box {
+    width: 44px;
+    height: 44px;
+  }
+
+  .sa-price-fig {
+    font-size: 1.8rem;
+  }
+
+  .sa-infra-cell {
+    padding: 18px 16px;
+  }
+
+  .sa-infra-fig {
+    font-size: 1.5rem;
+  }
+}

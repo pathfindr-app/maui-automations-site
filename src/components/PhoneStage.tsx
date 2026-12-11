@@ -73,7 +73,7 @@ export function PhoneStage() {
       </div>
 
       <p className="sa-phone-caption">
-        Example of the custom Merlin chat interface we build for your phone.
+        Example of the custom Merlin chat interface I build for your phone.
       </p>
     </div>
   )

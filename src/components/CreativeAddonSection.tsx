@@ -56,8 +56,8 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           <h2>Real photography, motion design, and CGI.</h2>
         </div>
         <p className="sa-section-lede">
-          We lock in your real brand kit across colors, fonts, and layouts so every post looks
-          unmistakably yours. Shoot field photos with our quick guides or bring us on site for
+          I lock in your real brand kit across colors, fonts, and layouts so every post looks
+          unmistakably yours. Shoot field photos with my quick guides or bring me on site for
           photography, motion design, and CGI. Never generic stock or fake AI imagery.
         </p>
       </div>
@@ -99,10 +99,10 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           </p>
         </div>
 
-        {/* RIGHT: What we provide instead */}
+        {/* RIGHT: What I provide instead */}
         <div className="sa-compare-card sa-compare-good">
           <div className="sa-compare-head">
-            <span className="sa-compare-tag">What we provide instead</span>
+            <span className="sa-compare-tag">What I provide instead</span>
             <div className="sa-format-tabs" role="tablist" aria-label="Channel format previews">
               {FORMAT_TABS.map((tab) => (
                 <button
@@ -296,7 +296,7 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           </div>
 
           <p className="sa-compare-caption">
-            Combine your own job-site shots with our $750 full-business media shoot so every ad and
+            Combine your own job-site shots with my $750 full-business media shoot so every ad and
             social post ships inside your real brand kit.{' '}
             <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
               Media package details →

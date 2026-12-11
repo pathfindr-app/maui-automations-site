@@ -136,10 +136,10 @@ function App() {
                   <h1>One place to run every part of your business.</h1>
 
                   <p className="sa-hero-lede">
-                    At its core, <strong>Merlin</strong> is its own computer in the cloud or your
-                    office. We connect your website manager, financial infrastructure, marketing,
-                    inventory, and scheduling into one familiar workspace. We build and monitor it
-                    so you can run and expand it yourself.
+                    <strong>Merlin</strong> runs on its own computer in the cloud or your office. I
+                    plug in your AI provider and connect your website manager, financial
+                    infrastructure, marketing, inventory, and scheduling in one familiar workspace.
+                    I build and monitor it so you can run and expand it yourself.
                   </p>
 
                   <div className="sa-hero-actions">
@@ -189,22 +189,22 @@ function App() {
                     </button>
                   </div>
                   <div className="sa-client-names">
+                    <span>Lava Roofing</span>
+                    <span>Property Claims Consulting</span>
+                    <span>Maui Excellence Charters</span>
                     <span>South Pacific Kayaks</span>
                     <span>Outrigger Pizza Co.</span>
-                    <span>Property Claims Consulting</span>
-                    <span>Lava Roofing</span>
-                    <span>Maui Excellence Charters</span>
                   </div>
                 </div>
 
                 <div className="sa-close-card">
                   <div className="sa-close-copy">
                     <span className="sa-index">
-                      Free 30-Min Consult · Custom Setup · Support $50 - $600/mo
+                      Free 30-Min Consult · Custom Setup · Support $50 - $750+/mo
                     </span>
                     <h2>Direct access to who built it.</h2>
                     <p>
-                      Book a free 30-minute consultation directly with Kyle to review your workflow,
+                      Book a free 30-minute consultation directly with me to review your workflow,
                       streamline your software stack, and see how Stay Automatic fits your business.
                     </p>
                   </div>
