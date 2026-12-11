@@ -1,5 +1,3 @@
-import { TeHardwareIcon } from '../components/TeHardwareIcons'
-
 export function PricingPage({ onNavigate }: { onNavigate: (route: string) => void }) {
   const contactEmail = 'kyle@stayautomatic.com'
 
@@ -18,18 +16,11 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
         <div className="sa-swiss-grid cols-2">
           <article className="sa-grid-cell sa-price-cell">
             <div className="sa-price-top">
-              <div className="sa-price-head-row">
-                <div className="sa-price-head-copy">
-                  <span className="sa-cell-num">01 · Core Build</span>
-                  <strong className="sa-price-fig">Free Quote</strong>
-                  <span className="sa-price-term">
-                    Milestone-based · Scoped after 1-hour discovery
-                  </span>
-                </div>
-                <div className="sa-te-icon-box" aria-hidden="true">
-                  <TeHardwareIcon kind="build" size={36} />
-                </div>
-              </div>
+              <span className="sa-cell-num">01 · Core Build</span>
+              <strong className="sa-price-fig">Free Quote</strong>
+              <span className="sa-price-term">
+                Milestone-based · Scoped after 1-hour discovery
+              </span>
             </div>
             <h2>Full tool connection &amp; custom automations</h2>
             <p>
@@ -47,20 +38,13 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
 
           <article className="sa-grid-cell sa-price-cell">
             <div className="sa-price-top">
-              <div className="sa-price-head-row">
-                <div className="sa-price-head-copy">
-                  <span className="sa-cell-num">
-                    02 · Ongoing Support &amp; Forward-Deployed Engineering
-                  </span>
-                  <strong className="sa-price-fig">$50 - $750+/mo</strong>
-                  <span className="sa-price-term">
-                    Per month · Tiered support &amp; embedded engineering
-                  </span>
-                </div>
-                <div className="sa-te-icon-box" aria-hidden="true">
-                  <TeHardwareIcon kind="support" size={36} />
-                </div>
-              </div>
+              <span className="sa-cell-num">
+                02 · Ongoing Support &amp; Forward-Deployed Engineering
+              </span>
+              <strong className="sa-price-fig">$50 - $750+/mo</strong>
+              <span className="sa-price-term">
+                Per month · Tiered support &amp; embedded engineering
+              </span>
             </div>
             <h2>Monitoring, team training &amp; embedded engineering</h2>
             <p>
@@ -99,16 +83,9 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
 
           <article className="sa-grid-cell sa-price-cell">
             <div className="sa-price-top">
-              <div className="sa-price-head-row">
-                <div className="sa-price-head-copy">
-                  <span className="sa-cell-num">03 · Marketing &amp; Brand Wing</span>
-                  <strong className="sa-price-fig">$750</strong>
-                  <span className="sa-price-term">Full business media shoot</span>
-                </div>
-                <div className="sa-te-icon-box" aria-hidden="true">
-                  <TeHardwareIcon kind="media" size={36} />
-                </div>
-              </div>
+              <span className="sa-cell-num">03 · Marketing &amp; Brand Wing</span>
+              <strong className="sa-price-fig">$750</strong>
+              <span className="sa-price-term">Full business media shoot</span>
             </div>
             <h2>On-location photography &amp; video library</h2>
             <p>
@@ -126,18 +103,11 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
 
           <article className="sa-grid-cell sa-price-cell sa-price-consult">
             <div className="sa-price-top">
-              <div className="sa-price-head-row">
-                <div className="sa-price-head-copy">
-                  <span className="sa-cell-num">04 · Custom Tools &amp; Software Replacement</span>
-                  <strong className="sa-price-fig">Custom Quote</strong>
-                  <span className="sa-price-term">
-                    Scoped separately · Standalone tools you own
-                  </span>
-                </div>
-                <div className="sa-te-icon-box" aria-hidden="true">
-                  <TeHardwareIcon kind="custom" size={36} />
-                </div>
-              </div>
+              <span className="sa-cell-num">04 · Custom Tools &amp; Software Replacement</span>
+              <strong className="sa-price-fig">Custom Quote</strong>
+              <span className="sa-price-term">
+                Scoped separately · Standalone tools you own
+              </span>
             </div>
             <h2>Streamline your stack with custom tools</h2>
             <p>
@@ -159,12 +129,7 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
         <div className="sa-infra-strip">
           <div className="sa-infra-grid">
             <div className="sa-infra-cell">
-              <div className="sa-infra-head">
-                <div className="sa-te-icon-box" aria-hidden="true">
-                  <TeHardwareIcon kind="server" size={34} />
-                </div>
-                <span className="sa-cell-num">Built-In Operating Costs</span>
-              </div>
+              <span className="sa-cell-num">Built-In Operating Costs</span>
               <h2>Cloud Computer (VPS) + Your AI Provider</h2>
               <p>
                 I handle the full server setup and plug in your existing AI subscription (like
@@ -174,12 +139,7 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
             </div>
 
             <div className="sa-infra-cell">
-              <div className="sa-infra-head">
-                <div className="sa-te-icon-box" aria-hidden="true">
-                  <TeHardwareIcon kind="key" size={34} />
-                </div>
-                <span className="sa-cell-num">Typical Monthly Run Cost</span>
-              </div>
+              <span className="sa-cell-num">Typical Monthly Run Cost</span>
               <strong className="sa-infra-fig">$40 - $250+/mo</strong>
               <p>
                 Depends on company size and daily workload. Even paired with ongoing engineering

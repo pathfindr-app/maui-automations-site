@@ -2536,7 +2536,7 @@ ol {
 }
 
 /* =========================================================================
-   HOW IT WORKS MEDIA CARDS, ONGOING BAND & TEENAGE ENGINEERING PRICING UI
+   HOW IT WORKS MEDIA CARDS, ONGOING BAND, PRICING STRIP & CLIENTS ACCORDION
    ========================================================================= */
 .sa-how-cards .sa-how-cell {
   padding: 0;
@@ -2559,14 +2559,6 @@ ol {
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-.sa-how-pixel-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  image-rendering: pixelated;
 }
 
 .sa-how-body {
@@ -2612,9 +2604,9 @@ ol {
 .sa-ongoing-head {
   padding: 26px 28px;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: 20px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
 }
 
 .sa-ongoing-copy {
@@ -2675,30 +2667,7 @@ ol {
   flex-shrink: 0;
 }
 
-/* Pricing Hardware Icon Row & Tier Note */
-.sa-price-head-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 14px;
-}
-
-.sa-price-head-copy {
-  min-width: 0;
-  flex: 1;
-}
-
-.sa-te-icon-box {
-  width: 52px;
-  height: 52px;
-  flex-shrink: 0;
-  border: 1px solid var(--line-strong);
-  background: var(--surface-alt);
-  display: grid;
-  place-items: center;
-  color: var(--ink);
-}
-
+/* Pricing Tier Note */
 .sa-tier-note {
   margin-top: 6px;
   padding: 10px 12px;
@@ -2710,7 +2679,7 @@ ol {
   color: var(--ink-muted);
 }
 
-/* Teenage Engineering Infrastructure & Operating Costs Strip */
+/* Infrastructure & Operating Costs Strip */
 .sa-infra-strip {
   border: 1px solid var(--line-strong);
   background: var(--surface);
@@ -2732,13 +2701,6 @@ ol {
 .sa-infra-cell:last-child {
   border-right: 0;
   background: var(--surface-alt);
-}
-
-.sa-infra-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 2px;
 }
 
 .sa-infra-cell h2 {
@@ -2767,14 +2729,183 @@ ol {
   font-variant-numeric: tabular-nums;
 }
 
+/* Scroll-Driven Swiss Clients Testimonial Accordion */
+.sa-client-section {
+  padding-bottom: 12vh;
+}
+
+.sa-client-hint {
+  margin-bottom: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.sa-client-accordion {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+}
+
+.sa-client-item {
+  position: relative;
+  border-bottom: 1px solid var(--line-strong);
+  background: var(--surface);
+  transition: background-color 0.28s ease;
+}
+
+.sa-client-item:last-child {
+  border-bottom: 0;
+}
+
+.sa-client-item::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--accent);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sa-client-item.is-open {
+  background: var(--surface-alt);
+}
+
+.sa-client-item.is-open::before {
+  transform: scaleY(1);
+}
+
+.sa-client-trigger {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 20px 24px 20px 26px;
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1.1fr) minmax(0, 0.9fr) 28px;
+  align-items: center;
+  gap: 16px;
+}
+
+.sa-client-trigger:hover {
+  background: rgba(15, 15, 16, 0.02);
+}
+
+.sa-client-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.sa-client-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  transition: color 0.2s ease;
+}
+
+.sa-client-item.is-open .sa-client-num {
+  color: var(--accent);
+}
+
+.sa-client-identity {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sa-client-name {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.sa-client-loc {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+
+.sa-client-focus {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
+}
+
+.sa-client-toggle {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.sa-client-item.is-open .sa-client-toggle {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.sa-client-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sa-client-item.is-open .sa-client-panel {
+  grid-template-rows: 1fr;
+}
+
+.sa-client-panel-inner {
+  overflow: hidden;
+}
+
+.sa-client-quote {
+  margin: 0;
+  padding: 2px 68px 24px 80px;
+  font-size: 1rem;
+  line-height: 1.66;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sa-client-item.is-open .sa-client-quote {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 @media (max-width: 900px) {
   .sa-ongoing-head {
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: 1fr;
     gap: 16px;
   }
 
   .sa-ongoing-action {
-    grid-column: 1 / -1;
     justify-self: start;
   }
 
@@ -2806,6 +2937,34 @@ ol {
   .sa-infra-cell:last-child {
     border-bottom: 0;
   }
+
+  .sa-client-trigger {
+    grid-template-columns: 30px minmax(0, 1fr) 28px;
+    align-items: start;
+    gap: 6px 12px;
+    padding: 16px 16px 16px 18px;
+  }
+
+  .sa-client-num {
+    padding-top: 2px;
+  }
+
+  .sa-client-focus {
+    grid-column: 2 / 4;
+    font-size: 0.68rem;
+    color: var(--ink-soft);
+  }
+
+  .sa-client-toggle {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .sa-client-quote {
+    padding: 4px 18px 20px 60px;
+    font-size: 0.94rem;
+    line-height: 1.62;
+  }
 }
 
 @media (max-width: 640px) {
@@ -2818,7 +2977,6 @@ ol {
   }
 
   .sa-ongoing-head {
-    grid-template-columns: 1fr;
     padding: 18px 16px;
     gap: 14px;
   }
@@ -2841,11 +2999,6 @@ ol {
     border-bottom: 0;
   }
 
-  .sa-te-icon-box {
-    width: 44px;
-    height: 44px;
-  }
-
   .sa-price-fig {
     font-size: 1.8rem;
   }
@@ -2856,5 +3009,31 @@ ol {
 
   .sa-infra-fig {
     font-size: 1.5rem;
+  }
+
+  .sa-client-section {
+    padding-bottom: 10vh;
+  }
+
+  .sa-client-trigger {
+    grid-template-columns: 26px minmax(0, 1fr) 26px;
+    gap: 6px 10px;
+    padding: 15px 14px 15px 16px;
+  }
+
+  .sa-client-name {
+    font-size: 0.98rem;
+  }
+
+  .sa-client-toggle {
+    width: 26px;
+    height: 26px;
+    font-size: 0.88rem;
+  }
+
+  .sa-client-quote {
+    padding: 4px 14px 18px 16px;
+    font-size: 0.92rem;
+    line-height: 1.6;
   }
 }

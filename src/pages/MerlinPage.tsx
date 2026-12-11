@@ -1,5 +1,3 @@
-import { TeHardwareIcon } from '../components/TeHardwareIcons'
-
 export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void }) {
   const contactEmail = 'kyle@stayautomatic.com'
 
@@ -54,8 +52,8 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
               <div className="sa-how-example">
                 <strong>Real Capability</strong>
                 <span>
-                  Not just a chat window. Merlin works directly with files, scripts, browsers, and
-                  apps on its own machine.
+                  Not just a chat window. Merlin operates real desktop software, including
+                  scripting and rendering the 3D Blender animations on this site.
                 </span>
               </div>
             </div>
@@ -105,11 +103,11 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
                 muted
                 playsInline
                 preload="metadata"
-                poster="./video/how-03-safeguard-poster.jpg"
-                aria-label="Safeguarded permissions and guidance animation"
+                poster="./video/how-03-team-poster.jpg"
+                aria-label="Merlin helping a burnt-out office team clear work and relax"
               >
-                <source src="./video/how-03-safeguard.webm" type="video/webm" />
-                <source src="./video/how-03-safeguard.mp4" type="video/mp4" />
+                <source src="./video/how-03-team.webm" type="video/webm" />
+                <source src="./video/how-03-team.mp4" type="video/mp4" />
               </video>
             </div>
             <div className="sa-how-body">
@@ -123,8 +121,8 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
               <div className="sa-how-example">
                 <strong>Safe Experimentation</strong>
                 <span>
-                  Your team stays free to experiment. I handle the guardrails, permissions, and
-                  compliance boundaries.
+                  Staff can test a new report or outreach draft inside their sandbox without ever
+                  touching live customer records or billing.
                 </span>
               </div>
             </div>
@@ -132,12 +130,19 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
 
           <article className="sa-grid-cell sa-how-cell">
             <div className="sa-how-media">
-              <img
-                src="./generated/merlin-ownership-pixel.png"
-                alt="Pixel art diorama showing full client ownership of Merlin servers, keys, and code"
-                className="sa-how-pixel-img"
-                loading="lazy"
-              />
+              <video
+                className="sa-how-video"
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                poster="./video/how-04-ownership-poster.jpg"
+                aria-label="Merlin handing over server ownership keycard to a smiling business owner"
+              >
+                <source src="./video/how-04-ownership.webm" type="video/webm" />
+                <source src="./video/how-04-ownership.mp4" type="video/mp4" />
+              </video>
             </div>
             <div className="sa-how-body">
               <span className="sa-cell-num">04 · Full Ownership</span>
@@ -150,8 +155,8 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
               <div className="sa-how-example">
                 <strong>Clean Handoff</strong>
                 <span>
-                  Zero lock-in. Full credentials, clean repo history, and direct ownership from day
-                  one.
+                  Zero lock-in. Full credentials, clean version history, and direct control from
+                  day one.
                 </span>
               </div>
             </div>
@@ -186,7 +191,7 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <h3>Official Discovery (1 Hour)</h3>
             <p>
               Once both sides are ready to move forward, I run a focused 1-hour session mapping your
-              exact tools, accounts, and daily workflows to deliver a clear, itemized build quote.
+              exact tools, accounts, and workflows to deliver an itemized build quote and contract.
             </p>
           </article>
 
@@ -205,16 +210,12 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
       <section className="sa-page-section">
         <div className="sa-ongoing-band">
           <div className="sa-ongoing-head">
-            <div className="sa-te-icon-box" aria-hidden="true">
-              <TeHardwareIcon kind="support" size={38} />
-            </div>
             <div className="sa-ongoing-copy">
-              <span className="sa-index">Ongoing · Forward-Deployed Engineering</span>
+              <span className="sa-index">Ongoing</span>
               <h2>Keep a dedicated engineer in your corner after launch.</h2>
               <p>
-                After launch, optional monthly plans cover system monitoring, team training,
-                automated Git backups, instant AI failovers, and new automations as your business
-                grows.
+                Optional monthly plans cover system monitoring, team training, automated Git
+                backups, instant AI failovers, and new automations as your business grows.
               </p>
             </div>
             <div className="sa-ongoing-action">

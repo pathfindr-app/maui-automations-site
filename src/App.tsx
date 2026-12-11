@@ -136,10 +136,10 @@ function App() {
                   <h1>One place to run every part of your business.</h1>
 
                   <p className="sa-hero-lede">
-                    <strong>Merlin</strong> runs on its own computer in the cloud or your office. I
-                    plug in your AI provider and connect your website manager, financial
-                    infrastructure, marketing, inventory, and scheduling in one familiar workspace.
-                    I build and monitor it so you can run and expand it yourself.
+                    At its core, <strong>Merlin</strong> is its own computer in the cloud or your
+                    office. I connect your website manager, financial infrastructure, marketing,
+                    inventory, and scheduling into one familiar workspace. I build and monitor it so
+                    you can run and expand it yourself.
                   </p>
 
                   <div className="sa-hero-actions">

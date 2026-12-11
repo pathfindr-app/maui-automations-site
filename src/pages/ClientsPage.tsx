@@ -1,3 +1,5 @@
+import { useEffect, useRef, useState } from 'react'
+
 type Testimonial = {
   id: string
   client: string
@@ -49,8 +51,80 @@ const TESTIMONIALS: Testimonial[] = [
   },
 ]
 
+const MANUAL_SCROLL_RELEASE_PX = 80
+const READING_SWEET_SPOT_RATIO = 0.42
+
 export function ClientsPage({ onNavigate }: { onNavigate: (route: string) => void }) {
   const contactEmail = 'kyle@stayautomatic.com'
+  const [activeId, setActiveId] = useState<string | null>(TESTIMONIALS[0].id)
+  const itemRefs = useRef<(HTMLElement | null)[]>([])
+  const manualLockScrollY = useRef<number | null>(null)
+
+  useEffect(() => {
+    let rafId = 0
+
+    const updateActiveFromScroll = () => {
+      rafId = 0
+
+      if (manualLockScrollY.current !== null) {
+        if (Math.abs(window.scrollY - manualLockScrollY.current) < MANUAL_SCROLL_RELEASE_PX) {
+          return
+        }
+        manualLockScrollY.current = null
+      }
+
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight
+      if (window.scrollY <= 12) {
+        setActiveId((prev) => (prev === TESTIMONIALS[0].id ? prev : TESTIMONIALS[0].id))
+        return
+      }
+      if (maxScroll > 0 && window.scrollY >= maxScroll - 24) {
+        const lastId = TESTIMONIALS[TESTIMONIALS.length - 1].id
+        setActiveId((prev) => (prev === lastId ? prev : lastId))
+        return
+      }
+
+      const sweetSpot = window.innerHeight * READING_SWEET_SPOT_RATIO
+      let closestId: string | null = null
+      let closestDist = Number.POSITIVE_INFINITY
+
+      TESTIMONIALS.forEach((item, idx) => {
+        const el = itemRefs.current[idx]
+        if (!el) return
+        const rect = el.getBoundingClientRect()
+        const centerY = rect.top + rect.height / 2
+        const dist = Math.abs(centerY - sweetSpot)
+        if (dist < closestDist) {
+          closestDist = dist
+          closestId = item.id
+        }
+      })
+
+      if (closestId !== null) {
+        setActiveId((prev) => (prev === closestId ? prev : closestId))
+      }
+    }
+
+    const scheduleUpdate = () => {
+      if (rafId !== 0) return
+      rafId = window.requestAnimationFrame(updateActiveFromScroll)
+    }
+
+    updateActiveFromScroll()
+    window.addEventListener('scroll', scheduleUpdate, { passive: true })
+    window.addEventListener('resize', scheduleUpdate, { passive: true })
+
+    return () => {
+      if (rafId !== 0) window.cancelAnimationFrame(rafId)
+      window.removeEventListener('scroll', scheduleUpdate)
+      window.removeEventListener('resize', scheduleUpdate)
+    }
+  }, [])
+
+  function handleToggle(id: string) {
+    manualLockScrollY.current = window.scrollY
+    setActiveId((prev) => (prev === id ? null : id))
+  }
 
   return (
     <div className="sa-container sa-subpage">
@@ -63,25 +137,53 @@ export function ClientsPage({ onNavigate }: { onNavigate: (route: string) => voi
         </p>
       </section>
 
-      <section className="sa-page-section">
-        <div className="sa-swiss-grid cols-2">
+      <section className="sa-page-section sa-client-section" aria-label="Client testimonials">
+        <p className="sa-client-hint">Scroll or tap a client to read their story</p>
+
+        <div className="sa-client-accordion">
           {TESTIMONIALS.map((item, idx) => {
-            const isFullWidthTail =
-              idx === TESTIMONIALS.length - 1 && TESTIMONIALS.length % 2 === 1
+            const isOpen = activeId === item.id
+            const num = `0${idx + 1}`
+            const triggerId = `client-trigger-${item.id}`
+            const panelId = `client-panel-${item.id}`
+
             return (
               <article
                 key={item.id}
-                className="sa-grid-cell sa-quote-cell"
-                style={isFullWidthTail ? { gridColumn: '1 / -1' } : undefined}
+                ref={(node) => {
+                  itemRefs.current[idx] = node
+                }}
+                className={`sa-client-item ${isOpen ? 'is-open' : ''}`}
               >
-                <div className="sa-quote-meta">
-                  <span className="sa-cell-num">0{idx + 1}</span>
-                  <span className="sa-quote-focus">{item.focus}</span>
-                </div>
-                <blockquote className="sa-quote-body">“{item.quote}”</blockquote>
-                <div className="sa-quote-author">
-                  <strong>{item.client}</strong>
-                  <span>{item.location}</span>
+                <button
+                  type="button"
+                  id={triggerId}
+                  className="sa-client-trigger"
+                  aria-expanded={isOpen}
+                  aria-controls={panelId}
+                  onClick={() => handleToggle(item.id)}
+                >
+                  <span className="sa-client-num">{num}</span>
+                  <span className="sa-client-identity">
+                    <strong className="sa-client-name">{item.client}</strong>
+                    <span className="sa-client-loc">{item.location}</span>
+                  </span>
+                  <span className="sa-client-focus">{item.focus}</span>
+                  <span className="sa-client-toggle" aria-hidden="true">
+                    {isOpen ? '\u2212' : '+'}
+                  </span>
+                </button>
+
+                <div
+                  id={panelId}
+                  role="region"
+                  aria-labelledby={triggerId}
+                  aria-hidden={!isOpen}
+                  className="sa-client-panel"
+                >
+                  <div className="sa-client-panel-inner">
+                    <blockquote className="sa-client-quote">“{item.quote}”</blockquote>
+                  </div>
                 </div>
               </article>
             )
