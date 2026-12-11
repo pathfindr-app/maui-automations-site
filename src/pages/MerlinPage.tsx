@@ -13,14 +13,13 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             height={56}
           />
           <div>
-            <span className="sa-index">What is Stay Automatic</span>
-            <h1>Merlin is not a chatbot. It is its own computer.</h1>
+            <span className="sa-index">How It Works · Merlin</span>
+            <h1>One business system with full ownership.</h1>
           </div>
         </div>
         <p className="sa-subhero-lede">
-          Running in the cloud or on a machine in your office, Merlin can do anything that happens
-          on a computer. We run Stay Automatic on Merlin too: it ends desktop alt-tabbing and mobile
-          app-switching by connecting your tools into one workspace backed by reliable, repeatable
+          At its core, Merlin is its own computer in the cloud or your office. We run Stay Automatic
+          on it ourselves. It connects your tools into one workspace built around your daily
           workflows.
         </p>
       </section>
@@ -29,44 +28,39 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
         <div className="sa-swiss-grid cols-2">
           <article className="sa-grid-cell">
             <span className="sa-cell-num">01</span>
-            <h2>Its own computer, with hands on the keyboard.</h2>
+            <h2>A dedicated computer that feels familiar.</h2>
             <p>
-              Eliminates alt-tabbing through desktop windows and app-switching on your phone. You
-              get the same familiar AI intelligence as ChatGPT or Claude, now executing reliable,
-              repeatable workflows directly on its own cloud or office computer, compatible with
-              cloud, free, or offline local models.
+              Talk to Merlin like ChatGPT, Claude, or Google Gemini while it handles real work
+              across your connected tools. Runs on cloud, free, or offline local setups you can move
+              anytime.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">02</span>
-            <h2>Connects your tools. Zero forced buy-in.</h2>
+            <h2>Connects your tools. Every account stays yours.</h2>
             <p>
-              Merlin connects directly to your finances, scheduling, inventory, and website manager
-              without disrupting anyone’s daily habits. Veteran staff can stay in spreadsheets
-              forever, nobody is forced onto a new app, and direct access to every account stays
-              yours.
+              Merlin plugs into your finances, scheduling, inventory, and website manager while your
+              team keeps using the tools they already know. Every login and account stays in your
+              name.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">03</span>
-            <h2>We build, safeguard, and monitor your system.</h2>
+            <h2>Built and safeguarded. Yours to expand.</h2>
             <p>
-              We directly empower you and your team to navigate your connected tools and expand your
-              own workflows over time, backed by ongoing system audits, monitoring, and workflow
-              vetting so every automation runs cleanly.
+              We set up and protect your core system, then show your team how to build new workflows
+              on your own. Optional monthly plans keep everything reviewed and tuned as you grow.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">04</span>
-            <h2>Ditch SaaS bloat. Own the entire stack.</h2>
+            <h2>You own the entire stack.</h2>
             <p>
-              You are never forced into replacing software that works, yet bloated $200/month
-              scheduling, CRM, or inventory subscriptions can be swapped for a lean custom tool
-              wrapped straight into Merlin. Everything transfers cleanly so you own the stack
-              anytime.
+              You own everything we build and can run it independently anytime. Optional monthly
+              plans ($50 to $600/mo) cover ongoing stack audits, guidance, and direct support.
             </p>
           </article>
         </div>
@@ -79,9 +73,8 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <h2>Guided by experts from discovery to daily operations.</h2>
           </div>
           <p className="sa-section-lede">
-            You can try wiring AI tools together on your own, but it is easy to miss a critical
-            piece or rebuild something an existing tool already does better. We listen first and
-            guide every decision.
+            Good automation starts with listening. We map your actual tools and goals first, then
+            build only what makes your week faster.
           </p>
         </div>
 
@@ -99,19 +92,17 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
             <span className="sa-cell-num">Step 02</span>
             <h3>Official Discovery &amp; Stack Map</h3>
             <p>
-              We gather every tool you use, listen closely to your goals and pain points, and map
-              out what to connect, what to keep, and what to replace so nothing critical gets
-              missed.
+              We audit every tool you use, review your goals, and map out what to connect, keep, and
+              simplify.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">Step 03</span>
-            <h3>Build, Safeguard &amp; Monitor</h3>
+            <h3>Build, Training &amp; Ongoing Support</h3>
             <p>
-              We build your connected setup and core automations, directly empower you to navigate
-              and expand your own workflows, and offer tiered monthly support ($50 to $600/mo) to
-              safeguard, monitor, and audit your system over time.
+              We build your connected workspace and core automations, train your team to create new
+              workflows, and stay available on monthly plans for stack reviews and rapid help.
             </p>
           </article>
         </div>

@@ -4,12 +4,12 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
   return (
     <div className="sa-container sa-subpage">
       <section className="sa-subhero">
-        <span className="sa-index">Pricing &amp; Packages · Free 30-Min Consultations Open Now</span>
-        <h1>Scoped to your business, built to last, and zero bloat.</h1>
+        <span className="sa-index">Pricing &amp; Packages · Free 30-Min Consultations</span>
+        <h1>Scoped to your business, built to last.</h1>
         <p className="sa-subhero-lede">
-          Every setup connects directly to your existing tools with zero forced buy-in, keeping
-          direct access and full ownership in your hands. Book a free 30-minute consultation to get
-          an exact quote.
+          Every setup plugs into your existing tools, keeps every account in your hands, and gives
+          you full ownership of what we build. Book a free 30-minute consultation for an exact
+          quote.
         </p>
       </section>
 
@@ -25,14 +25,13 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
             </div>
             <h2>Top-to-bottom tool connection &amp; custom workflows</h2>
             <p>
-              Inquire for a free quote tailored to your business. We connect your existing tools
-              without breaking how your team works, so veteran staff can keep their spreadsheets
-              without being forced to switch. We build, safeguard, and monitor your Merlin system
-              while empowering you to navigate and expand it yourself.
+              Scoped to your business and team size. We connect your tools, safeguard your Merlin
+              workspace, launch your core automations, and train your team to build new workflows on
+              your own.
             </p>
             <ul className="sa-price-list">
               <li>Free 30-minute consultation followed by official discovery</li>
-              <li>Direct connection to your existing tools (zero forced buy-in, full account access)</li>
+              <li>Direct connection to your existing tools (full account access)</li>
               <li>Initial repeatable workflows built, tested, and ready to run</li>
               <li>Full stack ownership with cloud, free, or offline local options</li>
             </ul>
@@ -46,9 +45,9 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
             </div>
             <h2>Continuous auditing, vetted workflows &amp; rapid support</h2>
             <p>
-              We build, safeguard, and monitor your system as your business grows. Every plan
-              audits your stack, vets new workflows you create yourself, recommends what works, and
-              delivers direct hands-on tuning whenever operations shift.
+              Keep your system sharp as your business grows. We review your stack, vet workflows
+              your team builds, guide new tool decisions, and step in whenever anything needs
+              tuning.
             </p>
             <div className="sa-tier-list">
               <div className="sa-tier-row">
@@ -74,15 +73,15 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
             </div>
             <h2>Top-to-bottom photography &amp; videography package</h2>
             <p>
-              Built for trades, local operators, and physical product businesses. I come out and
-              shoot your job sites, crew, space, and physical products, giving you a real visual
-              library for your website, Google listing, and branded content workflows for months.
+              Kyle shoots your business on location: your space, job sites, products, and team. You
+              get a real visual library built for your website, Google listing, and locked brand
+              templates.
             </p>
             <ul className="sa-price-list">
-              <li>Full on-location photography and video shoot across job sites, crew, space, and products</li>
-              <li>Locked brand kits covering your exact colors, fonts, layouts, and gradients</li>
-              <li>Trained custom product models so every physical item renders accurately from every angle</li>
-              <li>You own 100% of the finished assets, with motion design and CGI add-ons available</li>
+              <li>Full on-location photography and video shoot</li>
+              <li>You own 100% of the finished assets</li>
+              <li>Pairs directly with our composition guides and locked brand templates</li>
+              <li>Motion design and CGI add-ons available per project</li>
             </ul>
           </article>
 
@@ -92,17 +91,16 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
               <strong className="sa-price-fig">Custom Quote</strong>
               <span className="sa-price-term">Scoped to what you need</span>
             </div>
-            <h2>Replace expensive software you barely use</h2>
+            <h2>Streamline your stack with custom tools</h2>
             <p>
-              We never force software replacements. Yet when bloated $200/month+ scheduling,
-              inventory, or CRM subscriptions are draining cash, we build a lean custom version you
-              own and wrap it straight into Merlin.
+              We review your monthly software stack and build focused tools directly inside Merlin,
+              tailored to how your team actually works.
             </p>
             <ul className="sa-price-list">
-              <li>Line-by-line review of your current monthly software spend</li>
-              <li>Lean custom CRMs, scheduling apps, inventory tools, or internal portals wrapped into Merlin</li>
-              <li>Zero forced buy-in: keep what works and replace only the bloated subscriptions</li>
-              <li>Start with a free 30-minute consultation to see what you can cut</li>
+              <li>Line-by-line review of your current monthly software stack</li>
+              <li>Custom-built CRMs, inventory tools, quoting apps, or internal portals</li>
+              <li>Faster, cleaner, and built around how your team works</li>
+              <li>Start with a free 30-minute consultation to map what you can simplify</li>
             </ul>
           </article>
         </div>
@@ -110,14 +108,14 @@ export function PricingPage({ onNavigate }: { onNavigate: (route: string) => voi
 
       <section className="sa-page-cta">
         <div>
-          <h2>Book a free 30-minute consultation right now.</h2>
+          <h2>Book a free 30-minute consultation.</h2>
           <p>
             Reach out directly for a free quote and software review. No sales scripts, no pressure.
           </p>
         </div>
         <div className="sa-page-cta-actions">
           <button type="button" className="sa-btn-secondary" onClick={() => onNavigate('system')}>
-            What is Stay Automatic
+            How It Works
           </button>
           <a
             href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}

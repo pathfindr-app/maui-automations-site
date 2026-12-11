@@ -133,19 +133,13 @@ function App() {
                     <p className="sa-eyebrow">Stay Automatic · Built around Merlin</p>
                   </div>
 
-                  <h1>Merlin is not a chatbot. It is its own computer.</h1>
+                  <h1>One place to run every part of your business.</h1>
 
                   <p className="sa-hero-lede">
-                    Living in the cloud or on a machine in your office, <strong>Merlin</strong> can
-                    do anything that happens on a computer. It brings the same familiar AI
-                    intelligence as ChatGPT on your phone, now with hands on the keyboard, ending
-                    desktop alt-tabbing and mobile app-switching across your website manager,
-                    financial infrastructure, marketing, inventory, and scheduling.
-                  </p>
-
-                  <p className="sa-hero-lede">
-                    We build, safeguard, and monitor your system, directly empowering you to
-                    navigate and expand it yourself.
+                    At its core, <strong>Merlin</strong> is its own computer in the cloud or your
+                    office. We connect your website manager, financial infrastructure, marketing,
+                    inventory, and scheduling into one familiar workspace. We build and monitor it
+                    so you can run and expand it yourself.
                   </p>
 
                   <div className="sa-hero-actions">
@@ -206,13 +200,12 @@ function App() {
                 <div className="sa-close-card">
                   <div className="sa-close-copy">
                     <span className="sa-index">
-                      Free 30-Min Consultations · Custom Setup Quotes · Ongoing Support $50 - $600/mo
+                      Free 30-Min Consult · Custom Setup · Support $50 - $600/mo
                     </span>
-                    <h2>Direct access to the team that built your system.</h2>
+                    <h2>Direct access to who built it.</h2>
                     <p>
-                      Book a free 30-minute consultation directly with Kyle to map your daily
-                      workflow, cut bloated software costs, and take back the hours you spend on a
-                      computer after real work.
+                      Book a free 30-minute consultation directly with Kyle to review your workflow,
+                      streamline your software stack, and see how Stay Automatic fits your business.
                     </p>
                   </div>
                   <div className="sa-close-actions">
@@ -246,7 +239,7 @@ function App() {
                 navigate('system')
               }}
             >
-              What is Stay Automatic
+              How It Works
             </a>
             <a
               href="#/clients"

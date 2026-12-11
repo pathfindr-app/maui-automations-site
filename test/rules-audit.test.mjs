@@ -31,6 +31,7 @@ test('AGENTS.md, always-on rule, and brand-rules-auditor agent spec exist', asyn
     'AGENTS.md',
     '.agents/rules/stay-automatic-anti-slop.md',
     '.agents/agents/brand-rules-auditor.md',
+    '.agents/agents/qa-manager.md',
   ]) {
     const content = await fs.readFile(path.join(ROOT, rel), 'utf8')
     assert.ok(content.length > 200, `${rel} must be present and non-trivial`)
@@ -347,7 +348,14 @@ test('No forbidden framing ("runs alongside", "runs in parallel", "risky replace
     /\bruns?\s+(alongside|in\s+parallel)\b/i,
     /\bparallel\s+setup\b/i,
     /\brisky\s+(replacement|rip-and-replace)\b/i,
+    /\brip-and-replace\b/i,
     /\bglitch\b/i,
+    /\bbloated\b/i,
+    /\bpaying out the nose\b/i,
+    /\bbarely use\b/i,
+    /\bveteran team members\b/i,
+    /\balt-tabbing\b/i,
+    /\bhands on the keyboard\b/i,
   ]
   const violations = []
 

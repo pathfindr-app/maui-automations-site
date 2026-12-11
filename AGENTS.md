@@ -51,6 +51,7 @@ The entire pitch of Stay Automatic is that we do **not** hand businesses generic
   - NEVER render Blender animations locally on the user's Mac. Always render via Google Colab GPU (`scripts/colab_cycles_render.ipynb`).
 - **Research & Approval Before Major Redesigns:**
   - Before executing a visual or structural overhaul, research real-world non-AI design references, bring concrete visual options and a tight structural outline to the user, and get approval first.
-- **Mandatory Rules Audit Before Shipping:**
-  - Run `npm test` (which includes `test/rules-audit.test.mjs`) AND run the **`brand-rules-auditor`** subagent (`.agents/agents/brand-rules-auditor.md`) on every UI or copy change before declaring work complete or deploying to `gh-pages`.
+- **Mandatory Rules & Ruthless QA Gate Before Shipping:**
+  - Run `npm test` (which includes `test/rules-audit.test.mjs`), run the **`brand-rules-auditor`** subagent (`.agents/agents/brand-rules-auditor.md`), AND run the ruthless **`qa-manager`** subagent (`.agents/agents/qa-manager.md`) on every UI or copy change before declaring work complete or deploying to `gh-pages`.
+  - Never self-approve or skip `qa-manager`. Fix every clunky sentence, note-parroted phrase, negative signal (`risk`, `glitch`, `bug`, `bloated`, arbitrary SaaS dollar anchors like `$200/mo`), and wordy regression until `qa-manager` returns an honest `PASS`.
   - Keep `public/CNAME`, `.nojekyll`, `/food-trucks`, and `/maui-compass` untouched on `gh-pages`.

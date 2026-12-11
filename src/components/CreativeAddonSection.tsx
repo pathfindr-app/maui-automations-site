@@ -56,10 +56,9 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           <h2>Real photography, motion design, and CGI.</h2>
         </div>
         <p className="sa-section-lede">
-          We lock your brand identity across colors, fonts, layouts, and gradients, and train custom
-          models for your physical products so every angle renders accurately. Snap field shots with
-          our simple composition guides or bring us in directly for photography, motion design, and
-          CGI. Never outsourced UGC or fake AI imagery.
+          We lock in your real brand kit across colors, fonts, and layouts so every post looks
+          unmistakably yours. Shoot field photos with our quick guides or bring us on site for
+          photography, motion design, and CGI. Never generic stock or fake AI imagery.
         </p>
       </div>
 
@@ -95,8 +94,8 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           </div>
 
           <p className="sa-compare-caption">
-            One-prompt AI ads look fake, with janky windows, warped text, and houses your crew never
-            built. Customers spot it immediately and trust drops.
+            One-prompt AI ads use plastic stock mansions and generic slogans your crew never built.
+            Local customers spot it immediately.
           </p>
         </div>
 
@@ -150,9 +149,8 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
               <div className="sa-workflow-copy">
                 <span className="sa-workflow-label">03 · Locked Brand Output</span>
                 <p>
-                  Merlin applies the locked brand kit (colors, fonts, layouts, gradients) to the
-                  real photo, builds Meta ads and social posts, and asks for final approval before
-                  publishing.
+                  Merlin drops the real photo into your locked brand kit, sizes it for every
+                  channel, and waits for your approval before publishing.
                 </p>
               </div>
             </li>
@@ -298,8 +296,8 @@ export function CreativeAddonSection({ onNavigate }: { onNavigate: (route: strin
           </div>
 
           <p className="sa-compare-caption">
-            Snap field shots with our composition guide or book our $750 top-to-bottom business
-            media shoot, then publish every campaign inside your locked brand kit with one approval.{' '}
+            Combine your own job-site shots with our $750 full-business media shoot so every ad and
+            social post ships inside your real brand kit.{' '}
             <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
               Media package details →
             </button>

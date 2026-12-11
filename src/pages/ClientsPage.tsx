@@ -58,9 +58,8 @@ export function ClientsPage({ onNavigate }: { onNavigate: (route: string) => voi
         <span className="sa-index">Clients &amp; Partners</span>
         <h1>Real businesses using Stay Automatic to cut out daily friction.</h1>
         <p className="sa-subhero-lede">
-          We work closely with local Maui operators and partner businesses, learning how the
-          business and its people actually run and building reliable systems around their daily
-          operations.
+          We work directly with local Maui operators and partner businesses to build reliable
+          systems tailored to how they actually run.
         </p>
       </section>
 
@@ -107,7 +106,7 @@ export function ClientsPage({ onNavigate }: { onNavigate: (route: string) => voi
       <section className="sa-page-cta">
         <div>
           <h2>Want to see what we could take off your team’s plate?</h2>
-          <p>Book a free 30-minute consultation to talk through your workflow and tools.</p>
+          <p>Book a free 30-minute consultation to walk through your workflow.</p>
         </div>
         <div className="sa-page-cta-actions">
           <button type="button" className="sa-btn-secondary" onClick={() => onNavigate('pricing')}>

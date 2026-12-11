@@ -282,12 +282,12 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
       <div className="sa-section-head">
         <div className="sa-section-title">
           <span className="sa-index">01 · Meet Merlin</span>
-          <h2>See how Merlin clears daily busywork.</h2>
+          <h2>One system that clears busywork and keeps every tool connected.</h2>
         </div>
         <p className="sa-section-lede">
-          We run Stay Automatic on Merlin too. Watch how it replaces scattered tabs below, then
-          click through a live sample workspace to approve tasks, inspect connected tools, and check
-          your numbers.
+          We run Stay Automatic on Merlin too. Watch how it clears scattered daily tasks below, then
+          click through a sample workspace to approve actions, inspect connected tools, and check
+          performance.
         </p>
       </div>
 
@@ -549,28 +549,25 @@ export function MerlinSection({ onNavigate }: { onNavigate: (route: string) => v
         </div>
       </div>
 
-      {/* Concise 2-Column Tool Connection & SaaS Bloat Replacement Strip */}
+      {/* Concise 2-Column Tool Connection & Custom Software Strip */}
       <div className="sa-swiss-grid cols-2 sa-callout-strip">
         <div className="sa-grid-cell">
-          <span className="sa-cell-num">Connects Your Tools · Zero Forced Buy-In</span>
-          <h3>Connects to your tools without breaking how your team works.</h3>
+          <span className="sa-cell-num">Connects Your Tools · Full Ownership</span>
+          <h3>Direct access to every account, always yours.</h3>
           <p>
-            Merlin connects directly to your finances, scheduling, inventory, and website manager
-            while leaving every existing workflow intact. Veteran team members can stay in
-            spreadsheets forever with zero forced buy-in, and you keep direct access and full
-            ownership of every account.
+            Merlin connects straight into the tools your team already uses. Every login stays in
+            your name, and you own the entire stack.
           </p>
           <button type="button" className="sa-inline-link" onClick={() => onNavigate('system')}>
-            What is Stay Automatic →
+            See how it works →
           </button>
         </div>
         <div className="sa-grid-cell">
-          <span className="sa-cell-num">Ditch SaaS Bloat · Custom Builds</span>
-          <h3>Paying $200/month for bloated software you barely use?</h3>
+          <span className="sa-cell-num">Software Audit &amp; Custom Builds</span>
+          <h3>Build lean custom tools you own outright.</h3>
           <p>
-            We never force software replacements. When a bloated inventory, scheduling, or CRM
-            subscription is draining your budget, we build a lean custom version tailored to your
-            team and wrap it straight into Merlin.
+            We review your monthly software stack and build focused tools directly inside Merlin for
+            scheduling, inventory, or CRM, tailored to your team and owned by you.
           </p>
           <button type="button" className="sa-inline-link" onClick={() => onNavigate('pricing')}>
             See setup pricing &amp; consultation →
