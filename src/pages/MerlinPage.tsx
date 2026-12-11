@@ -14,14 +14,14 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
           />
           <div>
             <span className="sa-index">What is Stay Automatic</span>
-            <h1>One business system with no lock-in.</h1>
+            <h1>Merlin is not a chatbot. It is its own computer.</h1>
           </div>
         </div>
         <p className="sa-subhero-lede">
-          One business system to run your business. We run Stay Automatic on Merlin too: it brings
-          every feature you already know from ChatGPT or Claude into one connected workspace,
-          personally tuned to your apps and locked to reliable, repeatable workflows instead of
-          guesswork.
+          Running in the cloud or on a machine in your office, Merlin can do anything that happens
+          on a computer. We run Stay Automatic on Merlin too: it ends desktop alt-tabbing and mobile
+          app-switching by connecting your tools into one workspace backed by reliable, repeatable
+          workflows.
         </p>
       </section>
 
@@ -29,42 +29,44 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
         <div className="sa-swiss-grid cols-2">
           <article className="sa-grid-cell">
             <span className="sa-cell-num">01</span>
-            <h2>Familiar AI chat, locked to repeatable results.</h2>
+            <h2>Its own computer, with hands on the keyboard.</h2>
             <p>
-              Use the same simple chat workflow you already know from ChatGPT, Claude, or Google
-              Gemini, except Merlin is tuned directly to your business rules and locked to reliable,
-              repeatable steps. Works with cloud, free, or offline local models with zero vendor
-              lock-in.
+              Eliminates alt-tabbing through desktop windows and app-switching on your phone. You
+              get the same familiar AI intelligence as ChatGPT or Claude, now executing reliable,
+              repeatable workflows directly on its own cloud or office computer, compatible with
+              cloud, free, or offline local models.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">02</span>
-            <h2>Runs in parallel. Direct access guaranteed.</h2>
+            <h2>Connects your tools. Zero forced buy-in.</h2>
             <p>
-              Stay Automatic is not a risky rip-and-replace. It connects alongside your existing
-              accounts. If there is ever a bug or glitch, as long as Stripe, Square, Google, or your
-              other providers are online, you can log straight into them like you always have.
+              Merlin connects directly to your finances, scheduling, inventory, and website manager
+              without disrupting anyone’s daily habits. Veteran staff can stay in spreadsheets
+              forever, nobody is forced onto a new app, and direct access to every account stays
+              yours.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">03</span>
-            <h2>Build your own workflows (and we vet them).</h2>
+            <h2>We build, safeguard, and monitor your system.</h2>
             <p>
-              We do not just build your initial automations and walk away. Merlin empowers you and
-              your team to reliably navigate your apps and quickly spin up your own workflows, while
-              our monthly plans audit your stack and vet everything you build so it runs cleanly.
+              We directly empower you and your team to navigate your connected tools and expand your
+              own workflows over time, backed by ongoing system audits, monitoring, and workflow
+              vetting so every automation runs cleanly.
             </p>
           </article>
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">04</span>
-            <h2>You own the entire stack.</h2>
+            <h2>Ditch SaaS bloat. Own the entire stack.</h2>
             <p>
-              Everything we build can be handed off cleanly so you own it and can run it without us
-              anytime. Tiered monthly plans ($50 to $600/mo) exist for continuous stack audits,
-              recommendations, and rapid troubleshooting, never because you are trapped.
+              You are never forced into replacing software that works, yet bloated $200/month
+              scheduling, CRM, or inventory subscriptions can be swapped for a lean custom tool
+              wrapped straight into Merlin. Everything transfers cleanly so you own the stack
+              anytime.
             </p>
           </article>
         </div>
@@ -105,11 +107,11 @@ export function MerlinPage({ onNavigate }: { onNavigate: (route: string) => void
 
           <article className="sa-grid-cell">
             <span className="sa-cell-num">Step 03</span>
-            <h3>Build, Self-Serve Workflows &amp; Audits</h3>
+            <h3>Build, Safeguard &amp; Monitor</h3>
             <p>
-              We build your parallel setup and core automations, show you how to create your own
-              workflows, and offer tiered monthly support ($50 to $600/mo) for ongoing stack audits,
-              workflow vetting, and rapid fixes.
+              We build your connected setup and core automations, directly empower you to navigate
+              and expand your own workflows, and offer tiered monthly support ($50 to $600/mo) to
+              safeguard, monitor, and audit your system over time.
             </p>
           </article>
         </div>

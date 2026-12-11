@@ -340,18 +340,7 @@ ol {
   text-align: center;
 }
 
-/* Creative Add-On Owner Chat Prompt Example */
-.sa-chat-prompt-example {
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--accent);
-  background: var(--surface-alt);
-  display: grid;
-  grid-template-columns: 58px minmax(0, 1fr);
-  gap: 12px;
-  align-items: center;
-}
-
+/* Creative Add-On Field Photo Thumbnail */
 .sa-chat-photo-thumb {
   position: relative;
   width: 58px;
@@ -381,27 +370,6 @@ ol {
   letter-spacing: 0.06em;
   text-align: center;
   padding: 2px 0;
-}
-
-.sa-chat-prompt-copy {
-  min-width: 0;
-}
-
-.sa-chat-prompt-who {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.sa-chat-prompt-example p {
-  margin-top: 3px;
-  font-size: 0.8rem;
-  line-height: 1.44;
-  color: var(--ink);
 }
 
 .sa-chapter-btn {
@@ -1108,7 +1076,7 @@ ol {
   position: absolute;
   inset: auto 0 0 0;
   padding: 16px;
-  background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.84));
   color: #ffffff;
 }
 
@@ -1126,12 +1094,111 @@ ol {
   font-size: 1.05rem;
 }
 
+.sa-slop-audit {
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+  display: grid;
+}
+
+.sa-slop-row {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 10px;
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+
+.sa-slop-row:last-child {
+  border-bottom: 0;
+}
+
+.sa-slop-code {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--warn-ink);
+  padding-top: 1px;
+}
+
+.sa-slop-row-copy {
+  display: grid;
+  gap: 2px;
+}
+
+.sa-slop-row-copy strong {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.sa-slop-row-copy span {
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
+}
+
+/* 3-Step Field Workflow (Right Card) */
+.sa-field-workflow {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface-alt);
+  display: grid;
+}
+
+.sa-workflow-step {
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--line);
+}
+
+.sa-workflow-step:last-child {
+  border-bottom: 0;
+}
+
+.sa-workflow-step-photo {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 11px;
+  align-items: center;
+}
+
+.sa-workflow-copy {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.sa-workflow-label {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.sa-workflow-copy p {
+  font-size: 0.78rem;
+  line-height: 1.42;
+  color: var(--ink-muted);
+}
+
+.sa-workflow-copy .sa-workflow-quote {
+  color: var(--ink);
+  font-weight: 500;
+}
+
 .sa-brand-stage {
   border: 1px solid var(--line);
   background: var(--bg-subtle);
-  padding: 12px 14px 16px;
+  padding: 12px 14px 14px;
   display: grid;
-  gap: 12px;
+  gap: 10px;
 }
 
 .sa-brand-stage-meta {
@@ -1148,13 +1215,39 @@ ol {
   color: var(--ink-soft);
 }
 
+.sa-brand-kit-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink);
+}
+
+.sa-kit-chip {
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  border: 1px solid rgba(15, 15, 16, 0.28);
+}
+
+.sa-kit-pine {
+  background: #111c16;
+}
+
+.sa-kit-ochre {
+  background: #d9a441;
+}
+
+.sa-kit-stone {
+  background: #f6f2e9;
+}
+
 .sa-poster {
   position: relative;
   width: 100%;
   margin: 0 auto;
   overflow: hidden;
-  background: #16120f;
-  color: #faf7f0;
+  background: #111c16;
+  color: #f6f2e9;
   box-shadow: 0 12px 28px rgba(15, 15, 16, 0.14);
 }
 
@@ -1169,153 +1262,164 @@ ol {
 
 .sa-poster-brand {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: #faf7f0;
+  color: #f6f2e9;
 }
 
 .sa-poster-stamp {
   display: inline-block;
-  background: #e54d2e;
-  color: #ffffff;
+  background: #d9a441;
+  color: #111c16;
   font-family: var(--font-mono);
-  font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   padding: 3px 7px;
   line-height: 1.2;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-/* 1) Instagram 4:5 Editorial Poster */
-.sa-poster-ig {
+/* 1) Meta Ad 4:5 Locked Brand Poster */
+.sa-poster-meta {
   aspect-ratio: 4 / 5;
   max-width: 376px;
 }
 
-.sa-poster-ig .sa-poster-photo {
-  object-position: 50% 62%;
+.sa-poster-meta .sa-poster-photo {
+  object-position: 50% 56%;
 }
 
-.sa-poster-scrim-ig {
+.sa-poster-scrim-meta {
   position: absolute;
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(16, 13, 10, 0.72) 0%,
-    rgba(16, 13, 10, 0.1) 20%,
-    rgba(16, 13, 10, 0) 45%,
-    rgba(16, 13, 10, 0.45) 66%,
-    rgba(12, 10, 8, 0.92) 100%
+    rgba(13, 22, 17, 0.82) 0%,
+    rgba(13, 22, 17, 0.18) 22%,
+    rgba(13, 22, 17, 0.04) 44%,
+    rgba(13, 22, 17, 0.58) 65%,
+    rgba(11, 19, 14, 0.95) 100%
   );
 }
 
-.sa-poster-frame-ig {
+.sa-poster-frame-meta {
   position: absolute;
   inset: 14px;
-  border: 1px solid rgba(250, 247, 240, 0.34);
+  border: 1px solid rgba(246, 242, 233, 0.36);
   padding: 13px 15px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.sa-poster-top-ig {
+.sa-poster-top-meta {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
   padding-bottom: 10px;
-  border-bottom: 1px solid rgba(250, 247, 240, 0.24);
+  border-bottom: 1px solid rgba(246, 242, 233, 0.26);
 }
 
-.sa-poster-bottom-ig {
+.sa-poster-bottom-meta {
   display: grid;
-  gap: 11px;
+  gap: 10px;
 }
 
-.sa-poster-title-ig {
+.sa-poster-title-meta {
   display: grid;
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.3vw, 1.85rem);
   font-weight: 700;
-  line-height: 0.95;
+  line-height: 0.94;
   letter-spacing: -0.035em;
   text-transform: uppercase;
-  color: #faf7f0;
+  color: #f6f2e9;
 }
 
-.sa-poster-specs-ig {
+.sa-poster-specs-meta {
   display: grid;
-  grid-template-columns: auto 1fr auto;
-  gap: 12px;
-  padding-top: 10px;
-  border-top: 1px solid rgba(250, 247, 240, 0.3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(246, 242, 233, 0.3);
 }
 
-.sa-poster-specs-ig > div:nth-child(2) {
-  text-align: center;
-}
-
-.sa-poster-specs-ig > div:nth-child(3) {
+.sa-poster-specs-meta > div:nth-child(2) {
   text-align: right;
 }
 
-.sa-poster-specs-ig small {
+.sa-poster-specs-meta small {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.54rem;
+  font-size: 0.52rem;
   font-weight: 500;
   letter-spacing: 0.1em;
-  color: rgba(250, 247, 240, 0.68);
+  color: rgba(246, 242, 233, 0.72);
 }
 
-.sa-poster-specs-ig strong {
+.sa-poster-specs-meta strong {
   display: block;
   margin-top: 2px;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: #faf7f0;
+  color: #f6f2e9;
 }
 
-/* 2) TikTok 9:16 Vertical Cover */
-.sa-poster-tt {
+.sa-poster-cta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #d9a441;
+  color: #111c16;
+  padding: 7px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* 2) IG Story 9:16 Vertical Safe Zone */
+.sa-poster-story {
   aspect-ratio: 9 / 16;
   max-width: 266px;
 }
 
-.sa-poster-tt .sa-poster-photo {
-  object-position: 50% 51%;
+.sa-poster-story .sa-poster-photo {
+  object-position: 50% 52%;
 }
 
-.sa-poster-scrim-tt {
+.sa-poster-scrim-story {
   position: absolute;
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(14, 11, 9, 0.88) 0%,
-    rgba(14, 11, 9, 0.48) 28%,
-    rgba(14, 11, 9, 0) 47%,
-    rgba(14, 11, 9, 0.12) 68%,
-    rgba(12, 10, 8, 0.92) 100%
+    rgba(13, 22, 17, 0.9) 0%,
+    rgba(13, 22, 17, 0.52) 29%,
+    rgba(13, 22, 17, 0.04) 48%,
+    rgba(13, 22, 17, 0.18) 68%,
+    rgba(11, 19, 14, 0.94) 100%
   );
 }
 
-.sa-poster-frame-tt {
+.sa-poster-frame-story {
   position: absolute;
   inset: 12px;
-  border: 1px solid rgba(250, 247, 240, 0.28);
+  border: 1px solid rgba(246, 242, 233, 0.3);
   padding: 14px 12px 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.sa-poster-top-tt {
+.sa-poster-top-story {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1323,72 +1427,86 @@ ol {
   gap: 7px;
 }
 
-.sa-poster-tt-meta {
+.sa-poster-story-meta {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
 }
 
-.sa-poster-tt-dot {
+.sa-poster-story-dot {
   width: 4px;
   height: 4px;
-  background: #e54d2e;
+  background: #d9a441;
 }
 
-.sa-poster-title-tt {
+.sa-poster-title-story {
   display: grid;
   font-family: var(--font-display);
-  font-size: 1.42rem;
+  font-size: 1.38rem;
   font-weight: 700;
-  line-height: 0.96;
+  line-height: 0.95;
   letter-spacing: -0.035em;
   text-transform: uppercase;
-  color: #faf7f0;
+  color: #f6f2e9;
 }
 
-.sa-poster-bottom-tt {
+.sa-poster-bottom-story {
   display: grid;
   grid-template-columns: auto 1fr;
-  border: 1px solid rgba(250, 247, 240, 0.36);
-  background: rgba(15, 15, 16, 0.84);
+  border: 1px solid rgba(246, 242, 233, 0.38);
+  background: rgba(17, 28, 22, 0.9);
 }
 
-.sa-poster-price-box {
-  background: #e54d2e;
-  color: #ffffff;
-  padding: 9px 11px;
-  font-family: var(--font-display);
-  font-size: 1.12rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+.sa-poster-offer-box {
+  background: #d9a441;
+  color: #111c16;
+  padding: 8px 10px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  line-height: 1;
 }
 
-.sa-poster-tt-info {
+.sa-poster-offer-box strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sa-poster-offer-box small {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.sa-poster-story-info {
   padding: 8px 10px;
   display: grid;
   align-content: center;
   gap: 2px;
 }
 
-.sa-poster-tt-info strong {
+.sa-poster-story-info strong {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.62rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  color: #faf7f0;
+  letter-spacing: 0.04em;
+  color: #f6f2e9;
 }
 
-.sa-poster-tt-info span {
+.sa-poster-story-info span {
   font-family: var(--font-mono);
   font-size: 0.54rem;
-  letter-spacing: 0.05em;
-  color: rgba(250, 247, 240, 0.72);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #d9a441;
 }
 
-/* 3) Website 16:9 Menu Hero Banner */
+/* 3) Website 16:9 Hero Banner */
 .sa-poster-web {
   aspect-ratio: 16 / 9;
   width: 100%;
@@ -1398,10 +1516,10 @@ ol {
   position: absolute;
   top: 0;
   right: 0;
-  width: 64%;
+  width: 65%;
   height: 100%;
   object-fit: cover;
-  object-position: 38% 50%;
+  object-position: 45% 50%;
   display: block;
 }
 
@@ -1410,24 +1528,24 @@ ol {
   inset: 0;
   background: linear-gradient(
     90deg,
-    #16120f 0%,
-    #16120f 37%,
-    rgba(22, 18, 15, 0.92) 50%,
-    rgba(22, 18, 15, 0.24) 66%,
-    rgba(22, 18, 15, 0) 80%
+    #111c16 0%,
+    #111c16 38%,
+    rgba(17, 28, 22, 0.93) 52%,
+    rgba(17, 28, 22, 0.28) 68%,
+    rgba(17, 28, 22, 0) 82%
   );
 }
 
 .sa-poster-frame-web {
   position: absolute;
   inset: 12px;
-  border: 1px solid rgba(250, 247, 240, 0.26);
-  padding: 16px 18px;
+  border: 1px solid rgba(246, 242, 233, 0.28);
+  padding: 15px 17px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  gap: 8px;
+  gap: 7px;
 }
 
 .sa-poster-web-head {
@@ -1440,19 +1558,21 @@ ol {
 .sa-poster-title-web {
   display: grid;
   font-family: var(--font-display);
-  font-size: clamp(1.18rem, 2vw, 1.62rem);
+  font-size: clamp(1.16rem, 2vw, 1.6rem);
   font-weight: 700;
-  line-height: 0.96;
+  line-height: 0.95;
   letter-spacing: -0.035em;
   text-transform: uppercase;
-  color: #faf7f0;
+  color: #f6f2e9;
 }
 
 .sa-poster-web-sub {
-  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
   line-height: 1.4;
-  color: rgba(250, 247, 240, 0.8);
-  max-width: 24ch;
+  letter-spacing: 0.04em;
+  color: rgba(246, 242, 233, 0.84);
+  max-width: 28ch;
 }
 
 .sa-poster-web-foot {
@@ -1462,22 +1582,87 @@ ol {
   gap: 10px;
 }
 
-.sa-poster-web-price {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: #faf7f0;
-}
-
 .sa-poster-web-cta {
-  border: 1px solid rgba(250, 247, 240, 0.56);
-  background: rgba(22, 18, 15, 0.5);
-  padding: 4px 9px;
+  background: #d9a441;
+  color: #111c16;
+  padding: 5px 10px;
   font-family: var(--font-mono);
   font-size: 0.58rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.08em;
-  color: #faf7f0;
+}
+
+/* Interactive Approval Gate Strip */
+.sa-approval-strip {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.sa-approval-strip.is-approved {
+  background: #111c16;
+  border-color: #111c16;
+}
+
+.sa-approval-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sa-approval-led {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  background: var(--accent);
+}
+
+.sa-approval-strip.is-approved .sa-approval-led {
+  background: #d9a441;
+}
+
+.sa-approval-status p {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.sa-approval-strip.is-approved .sa-approval-status p {
+  color: #f6f2e9;
+}
+
+.sa-approval-btn {
+  flex-shrink: 0;
+  border: 1px solid var(--cta-bg);
+  border-radius: var(--radius-sm);
+  background: var(--cta-bg);
+  color: var(--cta-ink);
+  padding: 6px 11px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.14s ease, background-color 0.14s ease;
+}
+
+.sa-approval-btn:hover {
+  opacity: 0.88;
+}
+
+.sa-approval-btn.is-approved {
+  background: #d9a441;
+  border-color: #d9a441;
+  color: #111c16;
 }
 
 .sa-compare-caption {
@@ -1624,10 +1809,13 @@ ol {
 
   .sa-btn-primary,
   .sa-btn-secondary {
-    height: 40px;
-    padding: 0 12px;
+    min-height: 42px;
+    height: auto;
+    padding: 8px 12px;
     font-size: 0.82rem;
     width: 100%;
+    text-align: center;
+    white-space: nowrap;
   }
 
   .sa-section {
@@ -1737,21 +1925,39 @@ ol {
     text-align: center;
   }
 
+  .sa-workflow-step {
+    padding: 8px 9px;
+  }
+
+  .sa-workflow-step-photo {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 9px;
+  }
+
   .sa-brand-stage {
     padding: 10px 10px 12px;
   }
 
-  .sa-poster-frame-ig {
+  .sa-poster-frame-meta {
     inset: 10px;
     padding: 11px 12px;
   }
 
-  .sa-poster-specs-ig {
+  .sa-poster-title-meta {
+    font-size: 1.38rem;
+  }
+
+  .sa-poster-specs-meta {
     gap: 8px;
   }
 
-  .sa-poster-specs-ig strong {
-    font-size: 0.72rem;
+  .sa-poster-specs-meta strong {
+    font-size: 0.65rem;
+  }
+
+  .sa-poster-cta-bar {
+    padding: 6px 9px;
+    font-size: 0.58rem;
   }
 
   .sa-poster-frame-web {
@@ -1761,21 +1967,29 @@ ol {
   }
 
   .sa-poster-title-web {
-    font-size: 1.05rem;
+    font-size: 1.02rem;
   }
 
   .sa-poster-web-sub {
-    font-size: 0.64rem;
-    max-width: 22ch;
-  }
-
-  .sa-poster-web-price {
-    font-size: 0.96rem;
+    font-size: 0.56rem;
+    max-width: 24ch;
   }
 
   .sa-poster-web-cta {
-    padding: 3px 7px;
+    padding: 4px 8px;
     font-size: 0.52rem;
+  }
+
+  .sa-approval-strip {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .sa-approval-btn {
+    width: 100%;
+    text-align: center;
+    padding: 8px 10px;
   }
 
   .sa-close-section {

@@ -133,13 +133,19 @@ function App() {
                     <p className="sa-eyebrow">Stay Automatic · Built around Merlin</p>
                   </div>
 
-                  <h1>One place to run every part of your business.</h1>
+                  <h1>Merlin is not a chatbot. It is its own computer.</h1>
 
                   <p className="sa-hero-lede">
-                    We connect your apps, finances, inventory, website, and scheduling into{' '}
-                    <strong>Merlin</strong>: the same familiar chat experience as ChatGPT or Claude,
-                    personally tuned to your business with reliable, repeatable workflows. We build
-                    the system and empower you to navigate and expand it yourself.
+                    Living in the cloud or on a machine in your office, <strong>Merlin</strong> can
+                    do anything that happens on a computer. It brings the same familiar AI
+                    intelligence as ChatGPT on your phone, now with hands on the keyboard, ending
+                    desktop alt-tabbing and mobile app-switching across your website manager,
+                    financial infrastructure, marketing, inventory, and scheduling.
+                  </p>
+
+                  <p className="sa-hero-lede">
+                    We build, safeguard, and monitor your system, directly empowering you to
+                    navigate and expand it yourself.
                   </p>
 
                   <div className="sa-hero-actions">
@@ -147,7 +153,7 @@ function App() {
                       href={`mailto:${contactEmail}?subject=Free%2030-Minute%20Consultation`}
                       className="sa-btn-primary"
                     >
-                      Book a Free 30-Min Consult
+                      Free 30-Min Consult
                     </a>
                     <a
                       href="#merlin-live"
@@ -202,11 +208,11 @@ function App() {
                     <span className="sa-index">
                       Free 30-Min Consultations · Custom Setup Quotes · Ongoing Support $50 - $600/mo
                     </span>
-                    <h2>Small roster. Direct access to who built it.</h2>
+                    <h2>Direct access to the team that built your system.</h2>
                     <p>
-                      We aren’t scaling to thousands of generic accounts. Book a free 30-minute
-                      consultation directly with Kyle to review your workflow, cut bloated software
-                      costs, and see how Stay Automatic fits your business.
+                      Book a free 30-minute consultation directly with Kyle to map your daily
+                      workflow, cut bloated software costs, and take back the hours you spend on a
+                      computer after real work.
                     </p>
                   </div>
                   <div className="sa-close-actions">
